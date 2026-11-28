@@ -36,6 +36,7 @@
     <string name="omnijaws_activity_title">天氣</string>
     <!-- Settings -->
     <string name="omnijaws_weather_config_title">服務設定</string>
+    <string name="omnijaws_back">Back</string>
     <string name="omnijaws_category_general">一般</string>
     <string name="omnijaws_category_appearance">外觀</string>
     <string name="omnijaws_category_api">API</string>
