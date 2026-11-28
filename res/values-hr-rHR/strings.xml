@@ -38,6 +38,7 @@
     <string name="omnijaws_activity_title">Vrijeme</string>
     <!-- Settings -->
     <string name="omnijaws_weather_config_title">Service settings</string>
+    <string name="omnijaws_back">Back</string>
     <string name="omnijaws_category_general">Općenito</string>
     <string name="omnijaws_category_appearance">Izgled</string>
     <string name="omnijaws_category_api">API</string>
