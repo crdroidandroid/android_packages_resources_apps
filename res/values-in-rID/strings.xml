@@ -38,6 +38,7 @@ Opsi Tampilkan Mirror yang Tersedia akan menampilkan daftar mirror saat kamu men
     <string name="omnijaws_activity_title">Cuaca</string>
     <!-- Settings -->
     <string name="omnijaws_weather_config_title">Pengaturan layanan</string>
+    <string name="omnijaws_back">Back</string>
     <string name="omnijaws_category_general">Umum</string>
     <string name="omnijaws_category_appearance">Tampilan</string>
     <string name="omnijaws_category_api">API</string>
