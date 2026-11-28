@@ -70,12 +70,15 @@
     <string name="omnijaws_grant_background_location_title">始终允许位置权限</string>
     <string name="omnijaws_grant_background_location_summary">后台持续更新小组件及锁屏天气</string>
     <string name="omnijaws_weather_icon_pack_title">天气图标包</string>
+    <string name="omnijaws_weather_icon_pack_more">Get more</string>
     <string name="omnijaws_icon_theme_title">图标主题</string>
     <string name="omnijaws_widget_sub_locality_title">显示区域</string>
     <string name="omnijaws_widget_sub_locality_summary">在城市名称下方显示街区</string>
     <string name="omnijaws_theme_system">跟随系统</string>
     <string name="omnijaws_theme_light">浅色</string>
     <string name="omnijaws_theme_dark">深色</string>
+    <string name="omnijaws_icons_dark">Dark icons</string>
+    <string name="omnijaws_icons_light">Light icons</string>
     <!-- OWM / Pirate Weather / Visual Crossing API -->
     <string name="omnijaws_owm_key">自定义 OWM 密钥</string>
     <string name="omnijaws_pirate_weather_key">海盗天气 API 密钥</string>
