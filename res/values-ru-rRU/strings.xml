@@ -73,12 +73,15 @@
     <string name="omnijaws_grant_background_location_title">Разрешить постоянное определение местоположения</string>
     <string name="omnijaws_grant_background_location_summary">Необходимо, чтобы виджет и погода на экране блокировки обновлялись в фоновом режиме</string>
     <string name="omnijaws_weather_icon_pack_title">Набор значков погоды</string>
+    <string name="omnijaws_weather_icon_pack_more">Get more</string>
     <string name="omnijaws_icon_theme_title">Тема значка</string>
     <string name="omnijaws_widget_sub_locality_title">Показать район</string>
     <string name="omnijaws_widget_sub_locality_summary">Показывать район под названием города</string>
     <string name="omnijaws_theme_system">Как в системе</string>
     <string name="omnijaws_theme_light">Светлая</string>
     <string name="omnijaws_theme_dark">Тёмная</string>
+    <string name="omnijaws_icons_dark">Dark icons</string>
+    <string name="omnijaws_icons_light">Light icons</string>
     <!-- OWM / Pirate Weather / Visual Crossing API -->
     <string name="omnijaws_owm_key">Свой ключ OWM</string>
     <string name="omnijaws_pirate_weather_key">Ключ API Pirate Weather</string>
