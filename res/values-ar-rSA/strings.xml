@@ -41,6 +41,7 @@
     <string name="omnijaws_activity_title">الطقس</string>
     <!-- Settings -->
     <string name="omnijaws_weather_config_title">إعدادات الخدمة</string>
+    <string name="omnijaws_back">Back</string>
     <string name="omnijaws_category_general">العامة</string>
     <string name="omnijaws_category_appearance">المظهر</string>
     <string name="omnijaws_category_api">واجهة برمجة تطبيقات</string>
