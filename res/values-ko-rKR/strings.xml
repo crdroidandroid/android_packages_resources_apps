@@ -36,6 +36,7 @@
     <string name="omnijaws_activity_title">날씨</string>
     <!-- Settings -->
     <string name="omnijaws_weather_config_title">서비스 설정</string>
+    <string name="omnijaws_back">Back</string>
     <string name="omnijaws_category_general">일반</string>
     <string name="omnijaws_category_appearance">모양</string>
     <string name="omnijaws_category_api">API</string>
