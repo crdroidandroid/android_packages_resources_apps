@@ -71,12 +71,15 @@
     <string name="omnijaws_grant_background_location_title">Helyadatokhoz való hozzáférés engedélyezése mindig</string>
     <string name="omnijaws_grant_background_location_summary">Szükséges a widget és a zárolási képernyő időjárás-információinak háttérben történő frissítéséhez</string>
     <string name="omnijaws_weather_icon_pack_title">Időjárás-állapot ikoncsomag</string>
+    <string name="omnijaws_weather_icon_pack_more">Get more</string>
     <string name="omnijaws_icon_theme_title">Ikon téma</string>
     <string name="omnijaws_widget_sub_locality_title">Terület megjelenítése</string>
     <string name="omnijaws_widget_sub_locality_summary">A városnév alatt jelenítse meg a városrész nevét</string>
     <string name="omnijaws_theme_system">Rendszertéma követése</string>
     <string name="omnijaws_theme_light">Világos</string>
     <string name="omnijaws_theme_dark">Sötét</string>
+    <string name="omnijaws_icons_dark">Dark icons</string>
+    <string name="omnijaws_icons_light">Light icons</string>
     <!-- OWM / Pirate Weather / Visual Crossing API -->
     <string name="omnijaws_owm_key">Egyéni OWM-kulcs</string>
     <string name="omnijaws_pirate_weather_key">Pirate Weather API kulcs</string>
