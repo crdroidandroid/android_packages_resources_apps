@@ -70,12 +70,15 @@
     <string name="omnijaws_grant_background_location_title">Allow location all the time</string>
     <string name="omnijaws_grant_background_location_summary">Needed to keep the widget and lock screen weather updated in the background</string>
     <string name="omnijaws_weather_icon_pack_title">날씨 상태 아이콘 팩</string>
+    <string name="omnijaws_weather_icon_pack_more">Get more</string>
     <string name="omnijaws_icon_theme_title">아이콘 테마</string>
     <string name="omnijaws_widget_sub_locality_title">Show area</string>
     <string name="omnijaws_widget_sub_locality_summary">Show the neighbourhood below the city name</string>
     <string name="omnijaws_theme_system">Follow system</string>
     <string name="omnijaws_theme_light">밝은 테마</string>
     <string name="omnijaws_theme_dark">어두운 테마</string>
+    <string name="omnijaws_icons_dark">Dark icons</string>
+    <string name="omnijaws_icons_light">Light icons</string>
     <!-- OWM / Pirate Weather / Visual Crossing API -->
     <string name="omnijaws_owm_key">사용자 지정 OWM 키</string>
     <string name="omnijaws_pirate_weather_key">Pirate Weather API 키</string>
