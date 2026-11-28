@@ -37,6 +37,7 @@
     <string name="omnijaws_activity_title">آب و هوا</string>
     <!-- Settings -->
     <string name="omnijaws_weather_config_title">تنظیمات سرویس</string>
+    <string name="omnijaws_back">Back</string>
     <string name="omnijaws_category_general">عمومی</string>
     <string name="omnijaws_category_appearance">ظاهر</string>
     <string name="omnijaws_category_api">API</string>
