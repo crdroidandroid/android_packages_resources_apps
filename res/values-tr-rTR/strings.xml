@@ -37,6 +37,7 @@
     <string name="omnijaws_activity_title">Hava durumu</string>
     <!-- Settings -->
     <string name="omnijaws_weather_config_title">Servis ayarları</string>
+    <string name="omnijaws_back">Back</string>
     <string name="omnijaws_category_general">Genel</string>
     <string name="omnijaws_category_appearance">Görünüm</string>
     <string name="omnijaws_category_api">API</string>
