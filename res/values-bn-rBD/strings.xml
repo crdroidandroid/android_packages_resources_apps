@@ -37,6 +37,7 @@
     <string name="omnijaws_activity_title">আবহাওয়া</string>
     <!-- Settings -->
     <string name="omnijaws_weather_config_title">সার্ভিস সেটিংস</string>
+    <string name="omnijaws_back">Back</string>
     <string name="omnijaws_category_general">সাধারণ বিষয়</string>
     <string name="omnijaws_category_appearance">বাহ্যরূপ</string>
     <string name="omnijaws_category_api">এপিআই</string>
