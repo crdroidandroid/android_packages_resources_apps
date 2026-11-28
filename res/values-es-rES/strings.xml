@@ -71,12 +71,15 @@
     <string name="omnijaws_grant_background_location_title">Permitir el acceso a la ubicación todo el tiempo</string>
     <string name="omnijaws_grant_background_location_summary">Necesario para mantener actualizado en segundo plano el clima del widget y de la pantalla de bloqueo</string>
     <string name="omnijaws_weather_icon_pack_title">Paquete de iconos de clima</string>
+    <string name="omnijaws_weather_icon_pack_more">Get more</string>
     <string name="omnijaws_icon_theme_title">Tema del icono</string>
     <string name="omnijaws_widget_sub_locality_title">Mostrar área</string>
     <string name="omnijaws_widget_sub_locality_summary">Mostrar el vecindario debajo del nombre de la ciudad</string>
     <string name="omnijaws_theme_system">Seguir configuración del sistema</string>
     <string name="omnijaws_theme_light">Claro</string>
     <string name="omnijaws_theme_dark">Oscuro</string>
+    <string name="omnijaws_icons_dark">Dark icons</string>
+    <string name="omnijaws_icons_light">Light icons</string>
     <!-- OWM / Pirate Weather / Visual Crossing API -->
     <string name="omnijaws_owm_key">Código OWM personalizado</string>
     <string name="omnijaws_pirate_weather_key">Código API de Pirate Weather</string>
