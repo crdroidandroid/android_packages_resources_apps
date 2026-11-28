@@ -39,6 +39,7 @@
     <string name="omnijaws_activity_title">Pogoda</string>
     <!-- Settings -->
     <string name="omnijaws_weather_config_title">Ustawienia usługi</string>
+    <string name="omnijaws_back">Back</string>
     <string name="omnijaws_category_general">Ogólne</string>
     <string name="omnijaws_category_appearance">Wygląd</string>
     <string name="omnijaws_category_api">Interfejs API</string>
