@@ -72,12 +72,15 @@ Opsi Tampilkan Mirror yang Tersedia akan menampilkan daftar mirror saat kamu men
     <string name="omnijaws_grant_background_location_title">Izinkan akses lokasi setiap saat</string>
     <string name="omnijaws_grant_background_location_summary">Diperlukan agar widget dan informasi cuaca di layar kunci tetap diperbarui di latar belakang</string>
     <string name="omnijaws_weather_icon_pack_title">Paket ikon kondisi</string>
+    <string name="omnijaws_weather_icon_pack_more">Get more</string>
     <string name="omnijaws_icon_theme_title">Tema ikon</string>
     <string name="omnijaws_widget_sub_locality_title">Tampilkan area</string>
     <string name="omnijaws_widget_sub_locality_summary">Tampilkan nama lingkungan di bawah nama kota</string>
     <string name="omnijaws_theme_system">Ikuti pengaturan sistem</string>
     <string name="omnijaws_theme_light">Terang</string>
     <string name="omnijaws_theme_dark">Gelap</string>
+    <string name="omnijaws_icons_dark">Dark icons</string>
+    <string name="omnijaws_icons_light">Light icons</string>
     <!-- OWM / Pirate Weather / Visual Crossing API -->
     <string name="omnijaws_owm_key">Kunci OWM khusus</string>
     <string name="omnijaws_pirate_weather_key">Kunci API Pirate Weather</string>
