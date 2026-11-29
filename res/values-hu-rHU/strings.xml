@@ -37,18 +37,18 @@
     <string name="omnijaws_activity_title">Időjárás</string>
     <!-- Settings -->
     <string name="omnijaws_weather_config_title">Szolgáltatás beállítások</string>
-    <string name="omnijaws_back">Back</string>
+    <string name="omnijaws_back">Vissza</string>
     <string name="omnijaws_category_general">Általános</string>
     <string name="omnijaws_category_appearance">Megjelenés</string>
     <string name="omnijaws_category_api">API</string>
-    <string name="omnijaws_category_notifications">Notifications</string>
-    <string name="omnijaws_notify_forecast_title">Daily forecast</string>
-    <string name="omnijaws_notify_forecast_summary">Today\'s forecast in the morning and tomorrow\'s in the evening</string>
-    <string name="omnijaws_notify_ongoing_title">Persistent notification</string>
-    <string name="omnijaws_notify_ongoing_summary">Show the current weather in the notification shade</string>
-    <string name="omnijaws_channel_forecast">Daily forecast</string>
-    <string name="omnijaws_channel_ongoing">Current weather</string>
-    <string name="omnijaws_notification_precip_chance"><xliff:g id="percent" example="40">%1$d</xliff:g>%% chance of precipitation</string>
+    <string name="omnijaws_category_notifications">Értesítések</string>
+    <string name="omnijaws_notify_forecast_title">Napi előrejelzés</string>
+    <string name="omnijaws_notify_forecast_summary">A mai előrejelzés reggel, a holnapi pedig este</string>
+    <string name="omnijaws_notify_ongoing_title">Állandó értesítés</string>
+    <string name="omnijaws_notify_ongoing_summary">Jelenítse meg az aktuális időjárást az értesítési sávban</string>
+    <string name="omnijaws_channel_forecast">Napi előrejelzés</string>
+    <string name="omnijaws_channel_ongoing">Aktuális időjárás</string>
+    <string name="omnijaws_notification_precip_chance"><xliff:g id="percent" example="40">%1$d</xliff:g>% a csapadék valószínűsége</string>
     <string name="omnijaws_enable_title">Engedélyezés</string>
     <string name="omnijaws_provider_title">Időjárás szolgáltató</string>
     <string name="omnijaws_units_title">Egység</string>
@@ -71,15 +71,15 @@
     <string name="omnijaws_grant_background_location_title">Helyadatokhoz való hozzáférés engedélyezése mindig</string>
     <string name="omnijaws_grant_background_location_summary">Szükséges a widget és a zárolási képernyő időjárás-információinak háttérben történő frissítéséhez</string>
     <string name="omnijaws_weather_icon_pack_title">Időjárás-állapot ikoncsomag</string>
-    <string name="omnijaws_weather_icon_pack_more">Get more</string>
+    <string name="omnijaws_weather_icon_pack_more">Továbbiak beszerzése</string>
     <string name="omnijaws_icon_theme_title">Ikon téma</string>
     <string name="omnijaws_widget_sub_locality_title">Terület megjelenítése</string>
     <string name="omnijaws_widget_sub_locality_summary">A városnév alatt jelenítse meg a városrész nevét</string>
     <string name="omnijaws_theme_system">Rendszertéma követése</string>
     <string name="omnijaws_theme_light">Világos</string>
     <string name="omnijaws_theme_dark">Sötét</string>
-    <string name="omnijaws_icons_dark">Dark icons</string>
-    <string name="omnijaws_icons_light">Light icons</string>
+    <string name="omnijaws_icons_dark">Sötét ikonok</string>
+    <string name="omnijaws_icons_light">Világos ikonok</string>
     <!-- OWM / Pirate Weather / Visual Crossing API -->
     <string name="omnijaws_owm_key">Egyéni OWM-kulcs</string>
     <string name="omnijaws_pirate_weather_key">Pirate Weather API kulcs</string>
@@ -236,8 +236,8 @@
     <string name="omnijaws_weather_3200">Nem elérhető</string>
     <!-- HourlyForecastCard: label for the current hour column -->
     <string name="omnijaws_hourly_now">Most</string>
-    <string name="omnijaws_hourly_tab_temperature">Temperature</string>
-    <string name="omnijaws_hourly_tab_precipitation">Precipitation</string>
+    <string name="omnijaws_hourly_tab_temperature">Hőmérséklet</string>
+    <string name="omnijaws_hourly_tab_precipitation">Csapadék</string>
     <!-- DetailCards: visibility units -->
     <string name="omnijaws_unit_km">km</string>
     <string name="omnijaws_unit_mi">mérföld</string>
@@ -257,10 +257,10 @@
     <string name="omnijaws_action_choose_location">Hely kiválasztása</string>
     <string name="omnijaws_error_api_key_missing">API-kulcsra van szükség</string>
     <string name="omnijaws_error_api_key_missing_summary">A kiválasztott időjárás-szolgáltatóhoz API-kulcs szükséges. Adjon meg egyet a Beállításokban, vagy válasszon másik szolgáltatót.</string>
-    <string name="omnijaws_error_api_key_invalid">The API key was rejected</string>
-    <string name="omnijaws_error_api_key_invalid_summary">Check the API key and its plan in Settings, or choose another provider.</string>
-    <string name="omnijaws_error_rate_limited">Too many weather requests</string>
-    <string name="omnijaws_error_rate_limited_summary">The weather provider is limiting requests. Try again later.</string>
+    <string name="omnijaws_error_api_key_invalid">Az API-kulcsot elutasították</string>
+    <string name="omnijaws_error_api_key_invalid_summary">Ellenőrizze az API-kulcsot és a hozzá tartozó csomagot a Beállításokban, vagy válasszon másik szolgáltatót.</string>
+    <string name="omnijaws_error_rate_limited">Túl sok időjárás-lekérdezés</string>
+    <string name="omnijaws_error_rate_limited_summary">Az időjárási szolgáltató korlátozza a kéréseket. Próbálja meg később.</string>
     <!-- Omnistyle (QS header image picker) -->
     <string name="omnistyle_browse_header">Fejlécek</string>
     <string name="omnistyle_custom_header_image_notice">Fejléckép beállítás</string>
