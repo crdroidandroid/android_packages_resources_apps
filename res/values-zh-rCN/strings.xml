@@ -36,18 +36,18 @@
     <string name="omnijaws_activity_title">天气</string>
     <!-- Settings -->
     <string name="omnijaws_weather_config_title">服务设置</string>
-    <string name="omnijaws_back">Back</string>
+    <string name="omnijaws_back">返回</string>
     <string name="omnijaws_category_general">通用</string>
     <string name="omnijaws_category_appearance">外观</string>
     <string name="omnijaws_category_api">API</string>
-    <string name="omnijaws_category_notifications">Notifications</string>
-    <string name="omnijaws_notify_forecast_title">Daily forecast</string>
-    <string name="omnijaws_notify_forecast_summary">Today\'s forecast in the morning and tomorrow\'s in the evening</string>
-    <string name="omnijaws_notify_ongoing_title">Persistent notification</string>
-    <string name="omnijaws_notify_ongoing_summary">Show the current weather in the notification shade</string>
-    <string name="omnijaws_channel_forecast">Daily forecast</string>
-    <string name="omnijaws_channel_ongoing">Current weather</string>
-    <string name="omnijaws_notification_precip_chance"><xliff:g id="percent" example="40">%1$d</xliff:g>%% chance of precipitation</string>
+    <string name="omnijaws_category_notifications">通知通知</string>
+    <string name="omnijaws_notify_forecast_title">每日预报</string>
+    <string name="omnijaws_notify_forecast_summary">早晨显示今日预报，傍晚显示明日预报</string>
+    <string name="omnijaws_notify_ongoing_title">常驻通知</string>
+    <string name="omnijaws_notify_ongoing_summary">通知面板展示当前天气</string>
+    <string name="omnijaws_channel_forecast">每日预报</string>
+    <string name="omnijaws_channel_ongoing">当前天气</string>
+    <string name="omnijaws_notification_precip_chance">降水概率 <xliff:g id="percent" example="40">%1$d</xliff:g>%%</string>
     <string name="omnijaws_enable_title">启用</string>
     <string name="omnijaws_provider_title">天气数据源</string>
     <string name="omnijaws_units_title">单位</string>
@@ -70,15 +70,15 @@
     <string name="omnijaws_grant_background_location_title">始终允许位置权限</string>
     <string name="omnijaws_grant_background_location_summary">后台持续更新小组件及锁屏天气</string>
     <string name="omnijaws_weather_icon_pack_title">天气图标包</string>
-    <string name="omnijaws_weather_icon_pack_more">Get more</string>
+    <string name="omnijaws_weather_icon_pack_more">获取更多</string>
     <string name="omnijaws_icon_theme_title">图标主题</string>
     <string name="omnijaws_widget_sub_locality_title">显示区域</string>
     <string name="omnijaws_widget_sub_locality_summary">在城市名称下方显示街区</string>
     <string name="omnijaws_theme_system">跟随系统</string>
     <string name="omnijaws_theme_light">浅色</string>
     <string name="omnijaws_theme_dark">深色</string>
-    <string name="omnijaws_icons_dark">Dark icons</string>
-    <string name="omnijaws_icons_light">Light icons</string>
+    <string name="omnijaws_icons_dark">深色图标</string>
+    <string name="omnijaws_icons_light">浅色图标</string>
     <!-- OWM / Pirate Weather / Visual Crossing API -->
     <string name="omnijaws_owm_key">自定义 OWM 密钥</string>
     <string name="omnijaws_pirate_weather_key">海盗天气 API 密钥</string>
@@ -235,8 +235,8 @@
     <string name="omnijaws_weather_3200">暂不可用</string>
     <!-- HourlyForecastCard: label for the current hour column -->
     <string name="omnijaws_hourly_now">当前</string>
-    <string name="omnijaws_hourly_tab_temperature">Temperature</string>
-    <string name="omnijaws_hourly_tab_precipitation">Precipitation</string>
+    <string name="omnijaws_hourly_tab_temperature">温度</string>
+    <string name="omnijaws_hourly_tab_precipitation">降水量</string>
     <!-- DetailCards: visibility units -->
     <string name="omnijaws_unit_km">千米</string>
     <string name="omnijaws_unit_mi">英里</string>
@@ -256,10 +256,10 @@
     <string name="omnijaws_action_choose_location">选择位置</string>
     <string name="omnijaws_error_api_key_missing">需要 API 密钥</string>
     <string name="omnijaws_error_api_key_missing_summary">所选天气服务商需要 API 密钥，请在设置中添加密钥或更换服务商。</string>
-    <string name="omnijaws_error_api_key_invalid">The API key was rejected</string>
-    <string name="omnijaws_error_api_key_invalid_summary">Check the API key and its plan in Settings, or choose another provider.</string>
-    <string name="omnijaws_error_rate_limited">Too many weather requests</string>
-    <string name="omnijaws_error_rate_limited_summary">The weather provider is limiting requests. Try again later.</string>
+    <string name="omnijaws_error_api_key_invalid">API 密钥已被拒绝</string>
+    <string name="omnijaws_error_api_key_invalid_summary">请在设置中检查 API 密钥及其方案，或更换其他天气服务商。</string>
+    <string name="omnijaws_error_rate_limited">天气请求过于频繁</string>
+    <string name="omnijaws_error_rate_limited_summary">天气服务商限制了请求频次，请稍后重试。</string>
     <!-- Omnistyle (QS header image picker) -->
     <string name="omnistyle_browse_header">标题栏</string>
     <string name="omnistyle_custom_header_image_notice">标题栏图片已设置</string>
