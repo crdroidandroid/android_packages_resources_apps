@@ -36,7 +36,7 @@
     <string name="omnijaws_activity_title">天気</string>
     <!-- Settings -->
     <string name="omnijaws_weather_config_title">サービスの設定</string>
-    <string name="omnijaws_back">Back</string>
+    <string name="omnijaws_back">戻る</string>
     <string name="omnijaws_category_general">一般</string>
     <string name="omnijaws_category_appearance">外観</string>
     <string name="omnijaws_category_api">API</string>
@@ -70,15 +70,15 @@
     <string name="omnijaws_grant_background_location_title">位置情報を常に許可する</string>
     <string name="omnijaws_grant_background_location_summary">バックグラウンドでウィジェットとロック画面の天気を更新するために必要です</string>
     <string name="omnijaws_weather_icon_pack_title">天候のアイコンパック</string>
-    <string name="omnijaws_weather_icon_pack_more">Get more</string>
+    <string name="omnijaws_weather_icon_pack_more">もっと見る</string>
     <string name="omnijaws_icon_theme_title">アイコンテーマ</string>
     <string name="omnijaws_widget_sub_locality_title">エリアを表示</string>
     <string name="omnijaws_widget_sub_locality_summary">市町村名の下に地区を表示する</string>
     <string name="omnijaws_theme_system">システム設定に従う</string>
     <string name="omnijaws_theme_light">ライト</string>
     <string name="omnijaws_theme_dark">ダーク</string>
-    <string name="omnijaws_icons_dark">Dark icons</string>
-    <string name="omnijaws_icons_light">Light icons</string>
+    <string name="omnijaws_icons_dark">ダークアイコン</string>
+    <string name="omnijaws_icons_light">ライトアイコン</string>
     <!-- OWM / Pirate Weather / Visual Crossing API -->
     <string name="omnijaws_owm_key">カスタム OWM キー</string>
     <string name="omnijaws_pirate_weather_key">Pirate Weather APIキー</string>
