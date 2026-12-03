@@ -781,7 +781,7 @@
     <string name="matlog_scroll_to_top">Прокрутить вверх</string>
     <string name="matlog_scroll_to_bottom">Прокрутить вниз</string>
     <string name="matlog_search_by_item">%1$s: %2$s</string>
-    <string name="matlog_search_hint_log">Поиск журналов</string>
+    <string name="matlog_search_hint_log">Поиск в журнале</string>
     <string name="matlog_search_hint_kernel">Поиск журнала ядра</string>
     <string name="matlog_search_hint_file">Поиск %1$s</string>
 </resources>
