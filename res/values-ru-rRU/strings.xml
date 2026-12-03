@@ -615,10 +615,10 @@
     <string name="matlog_exception_count">×%1$d</string>
     <string name="matlog_exception_seen">Просмотрено %1$d раз · первый %2$s · последний %3$s</string>
     <string name="matlog_exception_tag">Тэг: %1$s</string>
-    <string name="matlog_exception_muted">Отключено</string>
+    <string name="matlog_exception_muted">Заглушено</string>
     <string name="matlog_exception_show_in_log">Показать в журнале</string>
-    <string name="matlog_exception_mute">Отключить</string>
-    <string name="matlog_exception_unmute">Включить</string>
+    <string name="matlog_exception_mute">Заглушить</string>
+    <string name="matlog_exception_unmute">Разблокировать</string>
     <string name="matlog_exception_exclude_tag">Исключеить тэг</string>
     <string name="matlog_exception_share_subject">Исключение в %1$s</string>
     <string name="matlog_pref_denial_monitor_title">Отслеживать запреты SELinux в фоне</string>
