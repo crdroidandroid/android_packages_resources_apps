@@ -35,13 +35,13 @@
     <string name="updater_download_speed">%1$s/с</string>
     <!-- Download notification: %1$s is the existing "ETA, speed" text, %2$s is e.g. "8 connections" -->
     <string name="updater_download_speed_with_connections">%1$s · %2$s</string>
-    <string name="updater_changelog_title">What\'s new in this update</string>
-    <string name="updater_changelog_loading">Loading recent changes…</string>
-    <string name="updater_changelog_failed">Recent changes are temporarily unavailable.</string>
-    <string name="updater_changelog_empty">No changelog was provided for this build.</string>
+    <string name="updater_changelog_title">Что нового в этом обновлении</string>
+    <string name="updater_changelog_loading">Загрузка последних изменений…</string>
+    <string name="updater_changelog_failed">Список изменений временно недоступен.</string>
+    <string name="updater_changelog_empty">Для этой сборки журнал изменений отсутствует.</string>
     <string name="updater_changelog_show_more">Больше</string>
     <string name="updater_changelog_show_less">Меньше</string>
-    <string name="updater_changelog_show_complete">Show complete changelog</string>
+    <string name="updater_changelog_show_complete">Полный список изменений</string>
     <!-- OmniJaws -->
     <string name="omnijaws_activity_title">Погода</string>
     <!-- Settings -->
