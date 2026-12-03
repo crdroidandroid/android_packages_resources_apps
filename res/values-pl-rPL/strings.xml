@@ -35,13 +35,13 @@
     <string name="updater_download_speed">%1$s/s</string>
     <!-- Download notification: %1$s is the existing "ETA, speed" text, %2$s is e.g. "8 connections" -->
     <string name="updater_download_speed_with_connections">%1$s · %2$s</string>
-    <string name="updater_changelog_title">What\'s new in this update</string>
-    <string name="updater_changelog_loading">Loading recent changes…</string>
-    <string name="updater_changelog_failed">Recent changes are temporarily unavailable.</string>
-    <string name="updater_changelog_empty">No changelog was provided for this build.</string>
+    <string name="updater_changelog_title">Co nowego w tej aktualizacji</string>
+    <string name="updater_changelog_loading">Ładowanie ostatnich zmian…</string>
+    <string name="updater_changelog_failed">Ostatnie zmiany są tymczasowo niedostępne.</string>
+    <string name="updater_changelog_empty">Nie podano listy zmian dla tej kompilacji.</string>
     <string name="updater_changelog_show_more">Pokaż więcej</string>
     <string name="updater_changelog_show_less">Pokaż mniej</string>
-    <string name="updater_changelog_show_complete">Show complete changelog</string>
+    <string name="updater_changelog_show_complete">Pokaż pełną listę zmian</string>
     <!-- OmniJaws -->
     <string name="omnijaws_activity_title">Pogoda</string>
     <!-- Settings -->
@@ -505,8 +505,8 @@
     <string name="matlog_log_level_verbose">Szczegółowy</string>
     <string name="matlog_log_level_warn">Ostrzeżenia</string>
     <string name="matlog_log_level_wtf">Poważne awarje</string>
-    <string name="matlog_add_filter">Add search</string>
-    <string name="matlog_add_filter_ellipsis">Add search…</string>
+    <string name="matlog_add_filter">Dodaj wyszukiwanie</string>
+    <string name="matlog_add_filter_ellipsis">Dodaj wyszukiwanie…</string>
     <string name="matlog_copy_to_clipboard">Kopiuj do schowka</string>
     <string name="matlog_default_in_parens">(Domyślnie)</string>
     <string name="matlog_delete">Usuń</string>
@@ -535,7 +535,7 @@
     <string name="matlog_pref_expanded_by_default_summary">Domyślnie wyświetla pełny tekst logu</string>
     <string name="matlog_pref_expanded_by_default_title">Rozwiń domyślnie</string>
     <string name="matlog_pref_log_line_period_error">Wprowadź liczbę całkowitą z przedziału od 1 do 1000</string>
-    <string name="matlog_pref_log_line_period_summary">When recording, save to storage every %1$d line(s) (default: %2$s).</string>
+    <string name="matlog_pref_log_line_period_summary">Podczas nagrywania zapisuj dane do pamięci co %1$d wiersz(y) (domyślnie: %2$s).</string>
     <string name="matlog_pref_log_line_period_title">Okres zapisu</string>
     <string name="matlog_pref_text_size_title">Rozmiar tekstu</string>
     <string name="matlog_record_log">Nagraj log</string>
@@ -564,19 +564,19 @@
         <item quantity="many">Zbyt duży log; pokazano ostatnich <xliff:g example="1" id="lines">%1$d</xliff:g> linii.</item>
         <item quantity="other">Zbyt duży log; pokazano ostatnich <xliff:g example="1" id="lines">%1$d</xliff:g> linii.</item>
     </plurals>
-    <string name="matlog_unable_to_save_log">Unable to save log</string>
+    <string name="matlog_unable_to_save_log">Nie można zapisać dziennika</string>
     <string name="matlog_clear">Wyczyść</string>
     <string name="matlog_expand_or_collapse_all">Rozwiń/Zwiń wszystko</string>
     <string name="matlog_search">Szukaj</string>
     <string name="matlog_scrubber">Pomijaj wrażliwe dane</string>
-    <string name="matlog_scrubber_summary">Hide email addresses, phone numbers, URLs, IP addresses and account details</string>
+    <string name="matlog_scrubber_summary">Ukrywaj adresy e-mail, numery telefonów, adresy URL, adresy IP i dane kont</string>
     <string name="matlog_save_log_zip">Zapisz zip</string>
     <string name="matlog_share_log">Udostępnij</string>
-    <string name="matlog_channel_name">Log recording</string>
-    <string name="matlog_message_filters">Tap a saved search to use it</string>
-    <string name="matlog_widget_status_recording">Recording</string>
-    <string name="matlog_pref_cat_crashes">Crash detection</string>
-    <string name="matlog_pref_crash_detection_title">Detect crashes</string>
+    <string name="matlog_channel_name">Rejestrowanie dziennika</string>
+    <string name="matlog_message_filters">Dotknij zapisanego wyszukiwania, aby z niego skorzystać</string>
+    <string name="matlog_widget_status_recording">Rejestrowanie</string>
+    <string name="matlog_pref_cat_crashes">Wykrywanie awarii</string>
+    <string name="matlog_pref_crash_detection_title">Wykrywanie awarii</string>
     <string name="matlog_pref_crash_detection_summary">Watch the log for app crashes, native crashes and ANRs</string>
     <string name="matlog_pref_crash_notifications_title">Crash notifications</string>
     <string name="matlog_pref_crash_notifications_summary">Notify when a new crash is detected</string>
