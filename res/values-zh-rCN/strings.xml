@@ -32,13 +32,13 @@
     <string name="updater_download_speed">%1$s/秒</string>
     <!-- Download notification: %1$s is the existing "ETA, speed" text, %2$s is e.g. "8 connections" -->
     <string name="updater_download_speed_with_connections">%1$s · %2$s</string>
-    <string name="updater_changelog_title">What\'s new in this update</string>
-    <string name="updater_changelog_loading">Loading recent changes…</string>
-    <string name="updater_changelog_failed">Recent changes are temporarily unavailable.</string>
-    <string name="updater_changelog_empty">No changelog was provided for this build.</string>
+    <string name="updater_changelog_title">本次更新内容</string>
+    <string name="updater_changelog_loading">正在加载最近更新…</string>
+    <string name="updater_changelog_failed">近期更新暂无法查看。</string>
+    <string name="updater_changelog_empty">此版本未提供更新日志。</string>
     <string name="updater_changelog_show_more">显示更多</string>
     <string name="updater_changelog_show_less">收起</string>
-    <string name="updater_changelog_show_complete">Show complete changelog</string>
+    <string name="updater_changelog_show_complete">查看完整更新日志</string>
     <!-- OmniJaws -->
     <string name="omnijaws_activity_title">天气</string>
     <!-- Settings -->
