@@ -4,6 +4,7 @@
      SPDX-License-Identifier: Apache-2.0
 -->
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <!-- Dolby Atmos -->
     <string name="dolby_title">Dolby Atmos</string>
     <string name="dolby_summary">Погрузитесь в мир звука</string>
     <string name="dolby_enable">Включить Dolby Atmos</string>
@@ -18,6 +19,7 @@
     <string name="dolby_save_preset">Сохранить настройку</string>
     <string name="dolby_equalizer_summary">Формируйте свой звук, частоту за частотой</string>
     <string name="dolby_advanced_summary">Настройте параметры прослушивания под себя</string>
+    <!-- Quick settings tile state; read aloud by screen readers -->
     <string name="dolby_category_settings">Тонкая настройка</string>
     <string name="dolby_category_adv_settings">Дополнительные настройки</string>
     <string name="dolby_adv_settings_footer">Выберите другой профиль, чтобы открыть дополнительные настройки.</string>
@@ -48,6 +50,7 @@
     <string name="dolby_notification_listener_label">Служба Dolby Atmos</string>
     <string name="dolby_loading">Загрузка…</string>
     <string name="dolby_read_only">Только чтение</string>
+    <!-- Dolby profiles -->
     <string name="dolby_profile_dynamic">Динамика</string>
     <string name="dolby_profile_dynamic_summary">Автоматически подстраивается под ваш звук</string>
     <string name="dolby_profile_video">Кино</string>
@@ -57,6 +60,7 @@
     <string name="dolby_profile_casual">Повседневный</string>
     <string name="dolby_profile_mood">Настроение</string>
     <string name="dolby_profile_custom">Свой шаблон</string>
+    <!-- Dolby equalizer presets -->
     <string name="dolby_preset_default">Без обработки</string>
     <string name="dolby_preset_rock">Рок</string>
     <string name="dolby_preset_jazz">Джаз</string>
@@ -81,6 +85,7 @@
     <string name="dolby_preset_custom">Свой шаблон</string>
     <string name="dolby_equalizer">Эквалайзер</string>
     <string name="dolby_home">Главная</string>
+    <!-- Dolby equalizer UI -->
     <string name="dolby_geq_slider_label_gain">Усиление</string>
     <string name="dolby_geq_preset">Шаблон</string>
     <string name="dolby_geq_preset_name">Название шаблона</string>
@@ -116,6 +121,7 @@
     <string name="dolby_band_tuner_decrement">−0.1 дБ</string>
     <string name="dolby_band_tuner_reset">0 дБ</string>
     <string name="dolby_band_tuner_increment">+0.1 дБ</string>
+    <!-- Dolby intelligent EQ -->
     <string name="dolby_ieq">Умный эквалайзер</string>
     <string name="dolby_balanced">Сбалансированный</string>
     <string name="dolby_warm">Тёплый</string>
@@ -124,6 +130,7 @@
     <string name="dolby_ieq_detailed_summary">Проявляет тонкие детали и чёткость.</string>
     <string name="dolby_ieq_balanced_summary">Поддержка баланса низких, средних и высоких частот.</string>
     <string name="dolby_ieq_warm_summary">Придаёт звуку более мягкий и тёплый характер.</string>
+    <!-- Per-App Audio Profiles -->
     <string name="dolby_app_profiles_title">Профили приложений</string>
     <string name="dolby_app_profiles_desc">Назначьте различные звуковые профили отдельным приложениям для оптимизации звучания в зависимости от типа контента</string>
     <string name="dolby_app_profiles_search_hint">Поиск…</string>
@@ -144,6 +151,7 @@
     <string name="dolby_app_profiles_change">Изменить</string>
     <string name="dolby_app_profiles_auto_switch">Автопереключение</string>
     <string name="dolby_app_profiles_show_toasts">Уведомления</string>
+    <!-- Preset Import/Export -->
     <string name="dolby_preset_import_export">Импорт/Экспорт шаблонов</string>
     <string name="dolby_preset_export_single">Экспортировать</string>
     <string name="dolby_preset_import_single">Импортировать</string>
@@ -156,12 +164,14 @@
     <string name="dolby_preset_import_success">Шаблон успешно импортирован</string>
     <string name="dolby_preset_export_failed">Экспорт не удался</string>
     <string name="dolby_preset_import_failed">Ошибка импорта</string>
+    <!-- Notification Access -->
     <string name="dolby_notification_access_required">Требуется доступ к уведомлениям</string>
     <string name="dolby_notification_access_required_desc">Разрешите доступ к уведомлениям для фоновой работы Dolby Atmos и автопереключения профилей.</string>
     <string name="dolby_enable_notification_access">Разрешить доступ</string>
     <string name="dolby_enable_notification_access_desc">Разрешите доступ к уведомлениям для фоновой работы Dolby Atmos и автопереключения профилей.</string>
     <string name="dolby_notification_access_permission_details">Это разрешение позволяет Dolby Atmos:\n\n• Работать постоянно в фоновом режиме\n• Автоматически переключать аудиопрофили\n• Отслеживать активные приложения\n\nВаши уведомления не читаются и не изменяются.</string>
     <string name="dolby_open_settings">Открыть настройки</string>
+    <!--import export -->
     <string name="dolby_import_export_presets">Импорт/Экспорт шаблонов</string>
     <string name="dolby_import_presets">Импорт шаблонов</string>
     <string name="dolby_import_presets_description">Импорт шаблонов из файлов или буфера обмена</string>
@@ -173,9 +183,11 @@
     <string name="dolby_batch_export">Пакетный экспорт</string>
     <string name="dolby_batch_export_description">Экспортировать все ваши шаблоны (%1$s) в один файл?</string>
     <string name="dolby_export_all">Экспортировать всё</string>
+    <!-- Dolby mid enhancer -->
     <string name="dolby_mid_enhancer">Усиление средних частот</string>
     <string name="dolby_mid_level">Уровень средних частот</string>
     <string name="dolby_mid_enhancer_summary">Улучшает средние частоты для более чёткого вокала и инструментов</string>
+    <!-- Per-device state memory -->
     <string name="dolby_device_state_memory_title">Помнить настройки устройств</string>
     <string name="dolby_device_state_memory_summary">Запоминать настройки Dolby для каждого аудиоустройства (наушники, динамики, Bluetooth)</string>
     <string name="dolby_device_state_memory_conflict_toast">Профили для каждого приложения отключены - несовместимы с настройками для каждого устройства</string>
@@ -183,6 +195,7 @@
     <string name="dolby_app_profile_conflict_toast">Запоминание для каждого устройства отключено - несовместимо с профилями для каждого приложения</string>
     <string name="dolby_app_profile_conflict_summary">⚠ Отключено, пока активны профили для каждого приложения - они конфликтуют</string>
     <string name="dolby_device_state_memory_section_title">Запоминание аудиоустройств</string>
+    <!-- AutoEQ Profile -->
     <string name="dolby_autoeq_title">Применить профиль AutoEQ</string>
     <string name="dolby_autoeq_applied">Применён профиль AutoEQ для %1$s</string>
     <string name="dolby_autoeq_preset_name">AutoEQ: %1$s</string>
