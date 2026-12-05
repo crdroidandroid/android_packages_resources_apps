@@ -4,6 +4,7 @@
      SPDX-License-Identifier: Apache-2.0
 -->
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <!-- Dolby Atmos -->
     <string name="dolby_title">Dolby Atmos</string>
     <string name="dolby_summary">Experiență audio imersiv</string>
     <string name="dolby_enable">Folosește Dolby Atmos</string>
@@ -18,6 +19,7 @@
     <string name="dolby_save_preset">Salvare prsetare</string>
     <string name="dolby_equalizer_summary">Formați sunetul, frecvența în funcție de frecvență</string>
     <string name="dolby_advanced_summary">Reglaţi fin detaliile experienţei dumneavoastră de ascultare</string>
+    <!-- Quick settings tile state; read aloud by screen readers -->
     <string name="dolby_category_settings">Reglaj audio</string>
     <string name="dolby_category_adv_settings">Parametri avansati</string>
     <string name="dolby_adv_settings_footer">Alegeți un profil diferit pentru a afișa setările avansate.</string>
@@ -48,6 +50,7 @@
     <string name="dolby_notification_listener_label">Serviciul Atmos Dolby</string>
     <string name="dolby_loading">Încărcare...</string>
     <string name="dolby_read_only">Doar citire</string>
+    <!-- Dolby profiles -->
     <string name="dolby_profile_dynamic">Dinamic</string>
     <string name="dolby_profile_dynamic_summary">Se adaptează automat la audio</string>
     <string name="dolby_profile_video">Film/Video</string>
@@ -57,6 +60,7 @@
     <string name="dolby_profile_casual">Ocazional</string>
     <string name="dolby_profile_mood">Stare de spirit</string>
     <string name="dolby_profile_custom">Personalizat</string>
+    <!-- Dolby equalizer presets -->
     <string name="dolby_preset_default">Plat (dezactivat)</string>
     <string name="dolby_preset_rock">Rock</string>
     <string name="dolby_preset_jazz">Jazz</string>
@@ -81,6 +85,7 @@
     <string name="dolby_preset_custom">Personalizat</string>
     <string name="dolby_equalizer">Egalizator</string>
     <string name="dolby_home">Acasă</string>
+    <!-- Dolby equalizer UI -->
     <string name="dolby_geq_slider_label_gain">Amplificare</string>
     <string name="dolby_geq_preset">Presetat</string>
     <string name="dolby_geq_preset_name">Nume presetat</string>
@@ -116,6 +121,7 @@
     <string name="dolby_band_tuner_decrement">–0,1 dB</string>
     <string name="dolby_band_tuner_reset">0 dB</string>
     <string name="dolby_band_tuner_increment">+0,1 dB</string>
+    <!-- Dolby intelligent EQ -->
     <string name="dolby_ieq">Egalizator inteligent</string>
     <string name="dolby_balanced">Echilibru</string>
     <string name="dolby_warm">Cald</string>
@@ -124,6 +130,7 @@
     <string name="dolby_ieq_detailed_summary">Oferă detalii subtile şi claritate.</string>
     <string name="dolby_ieq_balanced_summary">Mențineți jos, medii și înalte în echilibru.</string>
     <string name="dolby_ieq_warm_summary">Dă-i sunetului tău un caracter mai moale, mai cald.</string>
+    <!-- Per-App Audio Profiles -->
     <string name="dolby_app_profiles_title">Profiluri Audio Per-App</string>
     <string name="dolby_app_profiles_desc">Atribuie profiluri audio diferite aplicațiilor individuale pentru sunet optimizat bazat pe tipul de conținut</string>
     <string name="dolby_app_profiles_search_hint">Căutare aplicații...</string>
@@ -144,6 +151,7 @@
     <string name="dolby_app_profiles_change">Rest</string>
     <string name="dolby_app_profiles_auto_switch">Schimbare automată profiluri</string>
     <string name="dolby_app_profiles_show_toasts">Afişare toast</string>
+    <!-- Preset Import/Export -->
     <string name="dolby_preset_import_export">Importă/Exportă presetări</string>
     <string name="dolby_preset_export_single">Exportă presetarea</string>
     <string name="dolby_preset_import_single">Importă presetarea</string>
@@ -156,12 +164,14 @@
     <string name="dolby_preset_import_success">Presetare importată cu succes</string>
     <string name="dolby_preset_export_failed">Exportul a eșuat</string>
     <string name="dolby_preset_import_failed">Importare eșuată</string>
+    <!-- Notification Access -->
     <string name="dolby_notification_access_required">Acces la notificări obligatoriu</string>
     <string name="dolby_notification_access_required_desc">Permite accesul la notificări pentru a păstra Dolby Atmos rulează în fundal și permite comutarea automată a profilului.</string>
     <string name="dolby_enable_notification_access">Activează accesul la notificări</string>
     <string name="dolby_enable_notification_access_desc">Permite accesul la notificări pentru a păstra Dolby Atmos rulează în fundal și permite comutarea automată a profilului.</string>
     <string name="dolby_notification_access_permission_details">Această permisiune permite Dolby Atmos să:\n\n• Executați continuu în fundal\n• Schimbați automat profilurile audio\n• Monitorizați aplicațiile din prim-plan\n\nNotificările dvs. nu vor fi citite sau modificate.</string>
     <string name="dolby_open_settings">Deschide Setări</string>
+    <!--import export -->
     <string name="dolby_import_export_presets">Importă/Exportă presetări</string>
     <string name="dolby_import_presets">Importă presetări</string>
     <string name="dolby_import_presets_description">Importă presetări din fișiere sau clipboard</string>
@@ -173,9 +183,11 @@
     <string name="dolby_batch_export">Exportare Multiplă</string>
     <string name="dolby_batch_export_description">Exportă toate presetările %1$s într-un singur fișier?</string>
     <string name="dolby_export_all">Exportă toate</string>
+    <!-- Dolby mid enhancer -->
     <string name="dolby_mid_enhancer">Amplificator mediu</string>
     <string name="dolby_mid_level">Nivel mediu</string>
     <string name="dolby_mid_enhancer_summary">Îmbunătățește sunetele cu frecvență medie pentru vocea și instrumentele mai clare</string>
+    <!-- Per-device state memory -->
     <string name="dolby_device_state_memory_title">Memorie audio per-dispozitiv</string>
     <string name="dolby_device_state_memory_summary">Amintiţi-vă setările Dolby pentru fiecare dispozitiv audio (căşti, difuzoare, Bluetooth)</string>
     <string name="dolby_device_state_memory_conflict_toast">Profiluri Per-app dezactivate - incompatibile cu memoria per-dispozitiv</string>
@@ -183,6 +195,7 @@
     <string name="dolby_app_profile_conflict_toast">Memoria per-dispozitiv dezactivată - incompatibilă cu profilurile per-app</string>
     <string name="dolby_app_profile_conflict_summary">⚠️ Dezactivat în timp ce profilurile per-aplicație sunt active — ele intră în conflict</string>
     <string name="dolby_device_state_memory_section_title">Memorie dispozitiv audio</string>
+    <!-- AutoEQ Profile -->
     <string name="dolby_autoeq_title">Aplică Profil AutoEQ</string>
     <string name="dolby_autoeq_applied">Auto-EQ aplicat pentru %1$s</string>
     <string name="dolby_autoeq_preset_name">AutoEQ: %1$s</string>
