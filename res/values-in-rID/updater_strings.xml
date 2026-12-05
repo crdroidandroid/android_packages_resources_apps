@@ -4,18 +4,22 @@
      SPDX-License-Identifier: Apache-2.0
 -->
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <!-- Updater -->
     <string name="updater_link_telegram">Telegram</string>
     <string name="updater_link_donate">Donasi</string>
     <string name="updater_link_forum">Forum</string>
     <string name="updater_build_unofficial">Tidak resmi</string>
     <string name="updater_maintainer_by">oleh <xliff:g id="maintainer" example="neobuddy89">%1$s</xliff:g></string>
+    <!-- Preferences: parallel download connections -->
     <string name="updater_menu_download_connections">Koneksi Paralel</string>
+    <!-- %1$s is the formatted count, e.g. "8 connections" -->
     <string name="updater_menu_download_connections_summary">%1$s · Berlaku untuk unduhan baru</string>
     <string name="updater_download_connections_dialog_message">Mengunduh melalui beberapa koneksi sekaligus dapat mempercepat proses unduhan dari mirror yang lambat.
 Unduhan yang sudah dimulai atau sedang dijeda akan tetap menggunakan jumlah koneksi seperti saat unduhan tersebut dimulai. Nilai baru akan berlaku mulai unduhan berikutnya.</string>
     <plurals name="updater_download_connections_count">
         <item quantity="other">%d koneksi</item>
     </plurals>
+    <!-- Preferences: SourceForge download mirror -->
     <string name="updater_menu_download_mirror">Mirror Unduhan</string>
     <string name="updater_download_mirror_auto">Pilih Mirror yang Tersedia Secara Otomatis</string>
     <string name="updater_download_mirror_fastest">Uji dan Gunakan Mirror Tercepat</string>
@@ -25,7 +29,9 @@ Opsi Tampilkan Mirror yang Tersedia akan menampilkan daftar mirror saat kamu men
     <string name="updater_download_mirror_list_title">Mirror yang Tersedia</string>
     <string name="updater_download_mirror_loading">Memuat daftar mirror…</string>
     <string name="updater_download_mirror_list_failed">Tidak dapat memuat daftar mirror. Mengunduh dengan pemilihan otomatis.</string>
+    <!-- Download card: %1$s is a formatted size, e.g. "5.2 MB" -->
     <string name="updater_download_speed">%1$s/dtk</string>
+    <!-- Download notification: %1$s is the existing "ETA, speed" text, %2$s is e.g. "8 connections" -->
     <string name="updater_download_speed_with_connections">%1$s · %2$s</string>
     <string name="updater_changelog_title">What\'s new in this update</string>
     <string name="updater_changelog_loading">Loading recent changes…</string>

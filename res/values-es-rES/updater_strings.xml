@@ -4,18 +4,22 @@
      SPDX-License-Identifier: Apache-2.0
 -->
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <!-- Updater -->
     <string name="updater_link_telegram">Telegram</string>
     <string name="updater_link_donate">Donar</string>
     <string name="updater_link_forum">Foro</string>
     <string name="updater_build_unofficial">No oficial</string>
     <string name="updater_maintainer_by">por <xliff:g id="maintainer" example="neobuddy89">%1$s</xliff:g></string>
+    <!-- Preferences: parallel download connections -->
     <string name="updater_menu_download_connections">Conexiones paralelas</string>
+    <!-- %1$s is the formatted count, e.g. "8 connections" -->
     <string name="updater_menu_download_connections_summary">%1$s · Se aplica a las nuevas descargas</string>
     <string name="updater_download_connections_dialog_message">La descarga a través de varias conexiones simultáneas puede acelerar los servidores lentos. Una descarga que ya ha comenzado o está pausada mantiene el número de conexiones con el que se inició. El nuevo valor se aplica a partir de la siguiente descarga.</string>
     <plurals name="updater_download_connections_count">
         <item quantity="one">%d conexión</item>
         <item quantity="other">%d conexiones</item>
     </plurals>
+    <!-- Preferences: SourceForge download mirror -->
     <string name="updater_menu_download_mirror">Servidor de descarga</string>
     <string name="updater_download_mirror_auto">Seleccionar automáticamente el servidor disponible</string>
     <string name="updater_download_mirror_fastest">Probar y usar el servidor más rápido</string>
@@ -24,7 +28,9 @@
     <string name="updater_download_mirror_list_title">Servidores disponibles</string>
     <string name="updater_download_mirror_loading">Cargando servidores…</string>
     <string name="updater_download_mirror_list_failed">No se pudieron cargar los servidores. Se descargará utilizando la selección automática.</string>
+    <!-- Download card: %1$s is a formatted size, e.g. "5.2 MB" -->
     <string name="updater_download_speed">%1$s/s</string>
+    <!-- Download notification: %1$s is the existing "ETA, speed" text, %2$s is e.g. "8 connections" -->
     <string name="updater_download_speed_with_connections">%1$s · %2$s</string>
     <string name="updater_changelog_title">Qué novedades hay en esta actualización</string>
     <string name="updater_changelog_loading">Cargando cambios recientes…</string>
