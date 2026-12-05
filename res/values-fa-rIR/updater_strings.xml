@@ -4,18 +4,22 @@
      SPDX-License-Identifier: Apache-2.0
 -->
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <!-- Updater -->
     <string name="updater_link_telegram">تلگرام</string>
     <string name="updater_link_donate">اهدا</string>
     <string name="updater_link_forum">انجمن</string>
     <string name="updater_build_unofficial">غیر رسمی</string>
     <string name="updater_maintainer_by">توسط <xliff:g id="maintainer" example="neobuddy89">%1$s</xliff:g></string>
+    <!-- Preferences: parallel download connections -->
     <string name="updater_menu_download_connections">اتصالات موازی</string>
+    <!-- %1$s is the formatted count, e.g. "8 connections" -->
     <string name="updater_menu_download_connections_summary">%1$s · شامل دانلودهای جدید می‌شود</string>
     <string name="updater_download_connections_dialog_message">بارگیری از طریق چندین اتصال به‌طور همزمان می‌تواند سرعت سرورهای آینه‌ای کند را افزایش دهد. در مورد بارگیری‌هایی که از پیش آغاز شده یا متوقف شده‌اند، تعداد اتصالات همان مقداری باقی می‌ماند که در ابتدا تعیین شده بود. مقدار جدید از بارگیری بعدی اعمال خواهد شد.</string>
     <plurals name="updater_download_connections_count">
         <item quantity="one">%d اتصال</item>
         <item quantity="other">%d اتصال</item>
     </plurals>
+    <!-- Preferences: SourceForge download mirror -->
     <string name="updater_menu_download_mirror">آینه دانلود</string>
     <string name="updater_download_mirror_auto">انتخاب خودکار سرور آینه‌ای موجود</string>
     <string name="updater_download_mirror_fastest">سریع‌ترین سرور آینه‌ای را آزمایش و استفاده کنید</string>
@@ -24,7 +28,9 @@
     <string name="updater_download_mirror_list_title">آینه‌های موجود</string>
     <string name="updater_download_mirror_loading">در حال بارگذاری آینه‌ها…</string>
     <string name="updater_download_mirror_list_failed">بارگیری سرورهای جایگزین امکان‌پذیر نبود. دانلود با انتخاب خودکار انجام می‌شود.</string>
+    <!-- Download card: %1$s is a formatted size, e.g. "5.2 MB" -->
     <string name="updater_download_speed">%1$s/ثانیه</string>
+    <!-- Download notification: %1$s is the existing "ETA, speed" text, %2$s is e.g. "8 connections" -->
     <string name="updater_download_speed_with_connections">%1$s · %2$s</string>
     <string name="updater_changelog_title">What\'s new in this update</string>
     <string name="updater_changelog_loading">Loading recent changes…</string>
