@@ -32,13 +32,13 @@
     <string name="updater_download_speed">%1$s /秒</string>
     <!-- Download notification: %1$s is the existing "ETA, speed" text, %2$s is e.g. "8 connections" -->
     <string name="updater_download_speed_with_connections">%1$s / %2$s</string>
-    <string name="updater_changelog_title">What\'s new in this update</string>
-    <string name="updater_changelog_loading">Loading recent changes…</string>
-    <string name="updater_changelog_failed">Recent changes are temporarily unavailable.</string>
-    <string name="updater_changelog_empty">No changelog was provided for this build.</string>
+    <string name="updater_changelog_title">このアップデートの新機能</string>
+    <string name="updater_changelog_loading">最近の変更点を読み込み中…</string>
+    <string name="updater_changelog_failed">最近の変更点を一時的に取得できません。</string>
+    <string name="updater_changelog_empty">このビルドの変更履歴はありません。</string>
     <string name="updater_changelog_show_more">さらに表示</string>
     <string name="updater_changelog_show_less">表示を減らす</string>
-    <string name="updater_changelog_show_complete">Show complete changelog</string>
+    <string name="updater_changelog_show_complete">すべての変更履歴を表示</string>
     <!-- OmniJaws -->
     <string name="omnijaws_activity_title">天気</string>
     <!-- Settings -->
@@ -499,8 +499,8 @@
     <string name="matlog_log_level_verbose">詳細</string>
     <string name="matlog_log_level_warn">警告</string>
     <string name="matlog_log_level_wtf">なんとひどい失敗だ</string>
-    <string name="matlog_add_filter">Add search</string>
-    <string name="matlog_add_filter_ellipsis">Add search…</string>
+    <string name="matlog_add_filter">検索条件を追加</string>
+    <string name="matlog_add_filter_ellipsis">検索条件を追加…</string>
     <string name="matlog_copy_to_clipboard">クリップボードにコピー</string>
     <string name="matlog_default_in_parens">(既定)</string>
     <string name="matlog_delete">削除</string>
@@ -529,7 +529,7 @@
     <string name="matlog_pref_expanded_by_default_summary">既定で全てのログテキストを表示する</string>
     <string name="matlog_pref_expanded_by_default_title">既定で展開</string>
     <string name="matlog_pref_log_line_period_error">1から1000の間の整数を入力して下さい。</string>
-    <string name="matlog_pref_log_line_period_summary">When recording, save to storage every %1$d line(s) (default: %2$s).</string>
+    <string name="matlog_pref_log_line_period_summary">記録中、%1$d 行ごとにストレージへ保存します（デフォルト: \%2$s）。</string>
     <string name="matlog_pref_log_line_period_title">書き込み時間</string>
     <string name="matlog_pref_text_size_title">文字サイズ</string>
     <string name="matlog_record_log">ログを記録</string>
@@ -555,16 +555,16 @@
     <plurals name="matlog_toast_log_truncated">
         <item quantity="other">ログが大きすぎます。最後の<xliff:g example="1" id="lines">%1$d</xliff:g>行を表示します。</item>
     </plurals>
-    <string name="matlog_unable_to_save_log">Unable to save log</string>
+    <string name="matlog_unable_to_save_log">ログを保存できませんでした</string>
     <string name="matlog_clear">消去</string>
     <string name="matlog_expand_or_collapse_all">全て展開/折り畳む</string>
     <string name="matlog_search">検索</string>
     <string name="matlog_scrubber">機密情報を省略</string>
-    <string name="matlog_scrubber_summary">Hide email addresses, phone numbers, URLs, IP addresses and account details</string>
+    <string name="matlog_scrubber_summary">メールアドレス、電話番号、URL、IPアドレス、アカウント情報を隠す</string>
     <string name="matlog_save_log_zip">ZIP を保存</string>
     <string name="matlog_share_log">共有</string>
-    <string name="matlog_channel_name">Log recording</string>
-    <string name="matlog_message_filters">Tap a saved search to use it</string>
+    <string name="matlog_channel_name">ログの記録</string>
+    <string name="matlog_message_filters">保存された検索をタップして使用する</string>
     <string name="matlog_widget_status_recording">記録中です</string>
     <string name="matlog_pref_cat_crashes">Crash detection</string>
     <string name="matlog_pref_crash_detection_title">Detect crashes</string>
