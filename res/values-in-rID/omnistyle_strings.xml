@@ -4,12 +4,15 @@
      SPDX-License-Identifier: Apache-2.0
 -->
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <!-- Omnistyle (QS header image picker) -->
     <string name="omnistyle_browse_header">Header</string>
     <string name="omnistyle_custom_header_image_notice">Gambar Header Berhasil Ditetapkan</string>
     <string name="omnistyle_browse_theme_header">Header Tema</string>
     <string name="omnistyle_pick_header">Pilih Gambar Header</string>
+    <!-- Header picker (Compose) -->
     <string name="omnistyle_navigate_up">Kembali ke Folder Sebelumnya</string>
     <string name="omnistyle_header_current">Header Saat Ini</string>
+    <!-- %1$s: header count, e.g. "24 headers"; %2$s: pack creator -->
     <string name="omnistyle_header_pack_summary"><xliff:g xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2" id="count">%1$s</xliff:g> · oleh <xliff:g xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2" id="creator">%2$s</xliff:g></string>
     <plurals name="omnistyle_header_count">
         <item quantity="other"><xliff:g xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2" id="count">%d</xliff:g> header</item>
