@@ -4,12 +4,15 @@
      SPDX-License-Identifier: Apache-2.0
 -->
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <!-- Omnistyle (QS header image picker) -->
     <string name="omnistyle_browse_header">Fejlécek</string>
     <string name="omnistyle_custom_header_image_notice">Fejléckép beállítás</string>
     <string name="omnistyle_browse_theme_header">Fejléc témák</string>
     <string name="omnistyle_pick_header">Fejléckép kiválasztása</string>
+    <!-- Header picker (Compose) -->
     <string name="omnistyle_navigate_up">Felfele mozgás</string>
     <string name="omnistyle_header_current">Aktuális fejléc</string>
+    <!-- %1$s: header count, e.g. "24 headers"; %2$s: pack creator -->
     <string name="omnistyle_header_pack_summary"><xliff:g xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2" id="count">%1$s</xliff:g> · készítette: <xliff:g xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2" id="creator">%2$s</xliff:g></string>
     <plurals name="omnistyle_header_count">
         <item quantity="one"><xliff:g xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2" id="count">%d</xliff:g> fejléc</item>
