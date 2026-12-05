@@ -4,6 +4,7 @@
      SPDX-License-Identifier: Apache-2.0
 -->
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <!-- Matlog -->
     <string name="matlog_log_level_debug">Debug</string>
     <string name="matlog_log_level_error">Errore</string>
     <string name="matlog_log_level_info">Info</string>
