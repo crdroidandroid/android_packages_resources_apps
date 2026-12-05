@@ -4,6 +4,7 @@
      SPDX-License-Identifier: Apache-2.0
 -->
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <!-- Dolby Atmos -->
     <string name="dolby_title">Dolby Atmos</string>
     <string name="dolby_summary">Éld át a magával ragadó hangzást</string>
     <string name="dolby_enable">Használjon Dolby Atmos-t</string>
@@ -18,6 +19,7 @@
     <string name="dolby_save_preset">Hangzás mentése</string>
     <string name="dolby_equalizer_summary">Formálja hangzását, frekvenciáról frekvenciára</string>
     <string name="dolby_advanced_summary">Finomhangolja zenehallgatási élmény részleteit</string>
+    <!-- Quick settings tile state; read aloud by screen readers -->
     <string name="dolby_category_settings">Hangolás</string>
     <string name="dolby_category_adv_settings">Haladó beállítások</string>
     <string name="dolby_adv_settings_footer">Válasszon másik profilt a speciális beállítások megjelenítéséhez.</string>
@@ -48,6 +50,7 @@
     <string name="dolby_notification_listener_label">Dolby Atmos szolgáltatás</string>
     <string name="dolby_loading">Betöltés...</string>
     <string name="dolby_read_only">Csak olvasható</string>
+    <!-- Dolby profiles -->
     <string name="dolby_profile_dynamic">Dinamikus</string>
     <string name="dolby_profile_dynamic_summary">Automatikusan alkalmazkodik a hanganyaghoz</string>
     <string name="dolby_profile_video">Film/Videó</string>
@@ -57,6 +60,7 @@
     <string name="dolby_profile_casual">Alkalmi</string>
     <string name="dolby_profile_mood">Hangulat</string>
     <string name="dolby_profile_custom">Egyéni</string>
+    <!-- Dolby equalizer presets -->
     <string name="dolby_preset_default">Lapos (kikapcsolva)</string>
     <string name="dolby_preset_rock">Rock</string>
     <string name="dolby_preset_jazz">Jazz</string>
@@ -81,6 +85,7 @@
     <string name="dolby_preset_custom">Egyéni</string>
     <string name="dolby_equalizer">Hangszínszabályzó</string>
     <string name="dolby_home">Kezdőlap</string>
+    <!-- Dolby equalizer UI -->
     <string name="dolby_geq_slider_label_gain">Erősítés</string>
     <string name="dolby_geq_preset">Előbeállítás</string>
     <string name="dolby_geq_preset_name">Előbeállítás neve</string>
@@ -116,6 +121,7 @@
     <string name="dolby_band_tuner_decrement">−0.1 dB</string>
     <string name="dolby_band_tuner_reset">0 dB</string>
     <string name="dolby_band_tuner_increment">+0.1 dB</string>
+    <!-- Dolby intelligent EQ -->
     <string name="dolby_ieq">Intelligens hangszínszabályozó</string>
     <string name="dolby_balanced">Kiegyensúlyozott</string>
     <string name="dolby_warm">Meleg</string>
@@ -124,6 +130,7 @@
     <string name="dolby_ieq_detailed_summary">Hozza elő a finom részleteket és a tisztaságot.</string>
     <string name="dolby_ieq_balanced_summary">Tartsa egyensúlyban a mély, a közép- és a magas frekvenciákat.</string>
     <string name="dolby_ieq_warm_summary">Kölcsönözzön lágyabb, melegebb karaktert a hangzásnak.</string>
+    <!-- Per-App Audio Profiles -->
     <string name="dolby_app_profiles_title">Alkalmazásonkénti hangprofilok</string>
     <string name="dolby_app_profiles_desc">Rendeljen különböző hangprofilokat az egyes alkalmazásokhoz, hogy a tartalom típusának megfelelően optimalizált hangzást érje el</string>
     <string name="dolby_app_profiles_search_hint">Alkalmazások keresése...</string>
@@ -144,6 +151,7 @@
     <string name="dolby_app_profiles_change">Módosítás</string>
     <string name="dolby_app_profiles_auto_switch">Profilok automatikus váltása</string>
     <string name="dolby_app_profiles_show_toasts">Értesítések megjelenítése</string>
+    <!-- Preset Import/Export -->
     <string name="dolby_preset_import_export">Előbeállítások importálása/exportálása</string>
     <string name="dolby_preset_export_single">Előbeállítás exportálása</string>
     <string name="dolby_preset_import_single">Előbeállítás importálása</string>
@@ -156,12 +164,14 @@
     <string name="dolby_preset_import_success">Az előbeállítás sikeresen importálva</string>
     <string name="dolby_preset_export_failed">Exportálás sikertelen</string>
     <string name="dolby_preset_import_failed">Az importálás sikertelen</string>
+    <!-- Notification Access -->
     <string name="dolby_notification_access_required">Értesítés hozzáférés szükséges</string>
     <string name="dolby_notification_access_required_desc">Engedélyezze az értesítésekhez való hozzáférést, hogy a Dolby Atmos a háttérben is működhessen, és lehetővé váljon a profilok automatikus váltása.</string>
     <string name="dolby_enable_notification_access">Értesítés hozzáférés engedélyezése</string>
     <string name="dolby_enable_notification_access_desc">Engedélyezd az értesítésekhez való hozzáférést, hogy a Dolby Atmos a háttérben is működhessen, és lehetővé váljon a profilok automatikus váltása.</string>
     <string name="dolby_notification_access_permission_details">Ez az engedély lehetővé teszi a Dolby Atmos számára, hogy:\n\n• Folyamatosan fusson a háttérben\n• Automatikusan váltson hangprofilokat\n• Figyelje az előtérben futó alkalmazásokat\n\nAz értesítéseit a rendszer nem olvassa be és nem módosítja.</string>
     <string name="dolby_open_settings">Beállítások megnyitása</string>
+    <!--import export -->
     <string name="dolby_import_export_presets">Előbeállítások importálása/exportálása</string>
     <string name="dolby_import_presets">Előbeállítás importálása</string>
     <string name="dolby_import_presets_description">Előbeállítások importálása fájlokból vagy a vágólapról</string>
@@ -173,9 +183,11 @@
     <string name="dolby_batch_export">Kötegelt exportálás</string>
     <string name="dolby_batch_export_description">Exportálja az összes %1$s egyéni előbeállítást egyetlen fájlba?</string>
     <string name="dolby_export_all">Összes exportálása</string>
+    <!-- Dolby mid enhancer -->
     <string name="dolby_mid_enhancer">Középtartomány-kiemelő</string>
     <string name="dolby_mid_level">Középhangok szintje</string>
     <string name="dolby_mid_enhancer_summary">Kiemeli a középfrekvenciás hangokat az énekhangok és hangszerek tisztább megszólalása érdekében</string>
+    <!-- Per-device state memory -->
     <string name="dolby_device_state_memory_title">Eszközönkénti hangmemória</string>
     <string name="dolby_device_state_memory_summary">Dolby-beállítások megjegyzése minden egyes hangeszközhöz (fejhallgató, hangszórók, Bluetooth)</string>
     <string name="dolby_device_state_memory_conflict_toast">Alkalmazásonkénti profilok letiltva – nem kompatibilis az eszközönkénti memóriával</string>
@@ -183,6 +195,7 @@
     <string name="dolby_app_profile_conflict_toast">Eszközönkénti memória letiltva – nem kompatibilis az alkalmazásonkénti profilokkal</string>
     <string name="dolby_app_profile_conflict_summary">⚠ Letiltva, amíg alkalmazásonkénti profilok vannak érvényben – ütköznek egymással</string>
     <string name="dolby_device_state_memory_section_title">Hangeszköz-memória</string>
+    <!-- AutoEQ Profile -->
     <string name="dolby_autoeq_title">AutoEQ-profil alkalmazása</string>
     <string name="dolby_autoeq_applied">AutoEQ alkalmazva a következőre: %1$s</string>
     <string name="dolby_autoeq_preset_name">AutoEQ: %1$s</string>
