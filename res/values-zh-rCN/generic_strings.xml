@@ -23,14 +23,14 @@
     <string name="generic_on">开启</string>
     <string name="generic_off">关闭</string>
     <string name="generic_unknown">未知</string>
-    <string name="generic_export">Export</string>
+    <string name="generic_export">导出</string>
     <string name="generic_sort">排序</string>
     <string name="generic_retry">重试</string>
     <string name="generic_import">导入</string>
-    <string name="generic_rename">Rename</string>
-    <string name="generic_refresh">Refresh</string>
-    <string name="generic_select_all">Select all</string>
+    <string name="generic_rename">重命名</string>
+    <string name="generic_refresh">刷新</string>
+    <string name="generic_select_all">全选</string>
     <string name="generic_pause">Pause</string>
-    <string name="generic_resume">Resume</string>
-    <string name="generic_stop">Stop</string>
+    <string name="generic_resume">继续</string>
+    <string name="generic_stop">停止</string>
 </resources>
