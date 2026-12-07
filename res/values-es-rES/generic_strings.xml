@@ -23,13 +23,13 @@
     <string name="generic_on">Activado</string>
     <string name="generic_off">Desactivado</string>
     <string name="generic_unknown">Desconocida</string>
-    <string name="generic_export">Export</string>
+    <string name="generic_export">Exportar</string>
     <string name="generic_sort">Ordenar</string>
     <string name="generic_retry">Reintentar</string>
-    <string name="generic_import">Import</string>
+    <string name="generic_import">Importar</string>
     <string name="generic_rename">Renombrar</string>
     <string name="generic_refresh">Actualizar</string>
-    <string name="generic_select_all">Select all</string>
+    <string name="generic_select_all">Seleccionar todo</string>
     <string name="generic_pause">Pausa</string>
     <string name="generic_resume">Reanudar</string>
     <string name="generic_stop">Detener</string>
