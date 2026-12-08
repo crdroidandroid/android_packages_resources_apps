@@ -54,7 +54,7 @@
     <string name="omnijaws_notify_ongoing_summary">通知パネルに現在の天気を表示します</string>
     <string name="omnijaws_channel_forecast">今日の天気予報</string>
     <string name="omnijaws_channel_ongoing">現在の天気</string>
-    <string name="omnijaws_notification_precip_chance">降水確率 <xliff:g id="percent" example="40">%1$d</xliff:g>%%</string>
+    <string name="omnijaws_notification_precip_chance">降水確率 <xliff:g id="percent" example="40">%1$d</xliff:g>%</string>
     <string name="omnijaws_enable_title">有効</string>
     <string name="omnijaws_provider_title">天気プロバイダー</string>
     <string name="omnijaws_units_title">単位</string>
