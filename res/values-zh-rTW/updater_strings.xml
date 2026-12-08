@@ -4,17 +4,21 @@
      SPDX-License-Identifier: Apache-2.0
 -->
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <!-- Updater -->
     <string name="updater_link_telegram">電報</string>
     <string name="updater_link_donate">捐贈</string>
     <string name="updater_link_forum">論壇</string>
     <string name="updater_build_unofficial">非官方</string>
     <string name="updater_maintainer_by">來自 <xliff:g id="maintainer" example="neobuddy89">%1$s</xliff:g></string>
+    <!-- Preferences: parallel download connections -->
     <string name="updater_menu_download_connections">平行連線數</string>
+    <!-- %1$s is the formatted count, e.g. "8 connections" -->
     <string name="updater_menu_download_connections_summary">%1$s · 適用於新下載</string>
     <string name="updater_download_connections_dialog_message">同時透過多個連線下載可以加快慢速鏡像的速度。已開始或已暫停的下載會保留連線數。</string>
     <plurals name="updater_download_connections_count">
         <item quantity="other">%d 個連線</item>
     </plurals>
+    <!-- Preferences: SourceForge download mirror -->
     <string name="updater_menu_download_mirror">下載鏡像</string>
     <string name="updater_download_mirror_auto">自動選擇可用鏡像</string>
     <string name="updater_download_mirror_fastest">測試並使用最快鏡像</string>
@@ -23,7 +27,9 @@
     <string name="updater_download_mirror_list_title">可用鏡像</string>
     <string name="updater_download_mirror_loading">載入鏡像中…</string>
     <string name="updater_download_mirror_list_failed">無法載入鏡像。使用自動選擇下載。</string>
+    <!-- Download card: %1$s is a formatted size, e.g. "5.2 MB" -->
     <string name="updater_download_speed">%1$s/s</string>
+    <!-- Download notification: %1$s is the existing "ETA, speed" text, %2$s is e.g. "8 connections" -->
     <string name="updater_download_speed_with_connections">%1$s · %2$s</string>
     <string name="updater_changelog_title">What\'s new in this update</string>
     <string name="updater_changelog_loading">Loading recent changes…</string>

@@ -4,6 +4,7 @@
      SPDX-License-Identifier: Apache-2.0
 -->
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <!-- Dolby Atmos -->
     <string name="dolby_title">Dolby Atmos</string>
     <string name="dolby_summary">没入感あふれるオーディオを体験</string>
     <string name="dolby_enable">Dolby Atmos を使用</string>
@@ -18,6 +19,7 @@
     <string name="dolby_save_preset">プリセットの保存</string>
     <string name="dolby_equalizer_summary">周波数ごとに、サウンドを形作る</string>
     <string name="dolby_advanced_summary">リスニング体験の細部を微調整する</string>
+    <!-- Quick settings tile state; read aloud by screen readers -->
     <string name="dolby_category_settings">オーディオのチューニング</string>
     <string name="dolby_category_adv_settings">高度な設定</string>
     <string name="dolby_adv_settings_footer">詳細設定を表示するには、別のプロファイルを選択してください。</string>
@@ -48,6 +50,7 @@
     <string name="dolby_notification_listener_label">Dolby Atmos サービス</string>
     <string name="dolby_loading">読み込み中...</string>
     <string name="dolby_read_only">読み取り専用</string>
+    <!-- Dolby profiles -->
     <string name="dolby_profile_dynamic">ダイナミック</string>
     <string name="dolby_profile_dynamic_summary">自動的にオーディオに適応します</string>
     <string name="dolby_profile_video">映画/動画</string>
@@ -57,6 +60,7 @@
     <string name="dolby_profile_casual">カジュアル</string>
     <string name="dolby_profile_mood">ムード</string>
     <string name="dolby_profile_custom">カスタム</string>
+    <!-- Dolby equalizer presets -->
     <string name="dolby_preset_default">フラット (オフ)</string>
     <string name="dolby_preset_rock">ロック</string>
     <string name="dolby_preset_jazz">ジャズ</string>
@@ -81,6 +85,7 @@
     <string name="dolby_preset_custom">カスタム</string>
     <string name="dolby_equalizer">イコライザー</string>
     <string name="dolby_home">ホーム</string>
+    <!-- Dolby equalizer UI -->
     <string name="dolby_geq_slider_label_gain">増加</string>
     <string name="dolby_geq_preset">プリセット</string>
     <string name="dolby_geq_preset_name">プリセット名</string>
@@ -116,6 +121,7 @@
     <string name="dolby_band_tuner_decrement">-0.1dB</string>
     <string name="dolby_band_tuner_reset">0 dB</string>
     <string name="dolby_band_tuner_increment">+0.1 dB</string>
+    <!-- Dolby intelligent EQ -->
     <string name="dolby_ieq">インテリジェント イコライザー</string>
     <string name="dolby_balanced">バランス</string>
     <string name="dolby_warm">ウォーム</string>
@@ -124,6 +130,7 @@
     <string name="dolby_ieq_detailed_summary">繊細なディテールとクリアさを引き出します。</string>
     <string name="dolby_ieq_balanced_summary">低音、中音、高音のバランスを保ちます。</string>
     <string name="dolby_ieq_warm_summary">より柔らかく、温かみのあるサウンドにします。</string>
+    <!-- Per-App Audio Profiles -->
     <string name="dolby_app_profiles_title">アプリ別のオーディオプロファイル</string>
     <string name="dolby_app_profiles_desc">アプリごとに異なるオーディオプロファイルを設定し、コンテンツの種類に合わせた最適なサウンドにする</string>
     <string name="dolby_app_profiles_search_hint">アプリを検索...</string>
@@ -144,6 +151,7 @@
     <string name="dolby_app_profiles_change">変更</string>
     <string name="dolby_app_profiles_auto_switch">プロファイルの自動切り替え</string>
     <string name="dolby_app_profiles_show_toasts">トーストを表示</string>
+    <!-- Preset Import/Export -->
     <string name="dolby_preset_import_export">プリセットのインポート/エクスポート</string>
     <string name="dolby_preset_export_single">プリセットをエクスポート</string>
     <string name="dolby_preset_import_single">プリセットをインポート</string>
@@ -156,12 +164,14 @@
     <string name="dolby_preset_import_success">プリセットが正常にインポートされました</string>
     <string name="dolby_preset_export_failed">エクスポートに失敗しました</string>
     <string name="dolby_preset_import_failed">インポートに失敗しました</string>
+    <!-- Notification Access -->
     <string name="dolby_notification_access_required">通知アクセスが必要です</string>
     <string name="dolby_notification_access_required_desc">通知へのアクセスを有効にすると、Dolby Atmosをバックグラウンドで動作させ続け、プロファイルを自動的に切り替えられるようになります。</string>
     <string name="dolby_enable_notification_access">通知アクセスを有効にする</string>
     <string name="dolby_enable_notification_access_desc">通知へのアクセスを有効にすると、Dolby Atmosをバックグラウンドで動作させ続け、プロファイルを自動的に切り替えられるようになります。</string>
     <string name="dolby_notification_access_permission_details">この権限を許可すると、Dolby Atmosで以下の動作ができるようになるよ:\n\n• バックグラウンドでの常時実行\n• オーディオプロファイルの自動切り替え\n• フォアグラウンドアプリの監視\n\n通知の内容が読み取られたり、変更されたりすることはないよ。</string>
     <string name="dolby_open_settings">設定を開く</string>
+    <!--import export -->
     <string name="dolby_import_export_presets">プリセットのインポート/エクスポート</string>
     <string name="dolby_import_presets">プリセットをインポート</string>
     <string name="dolby_import_presets_description">プリセットをファイルまたはクリップボードからインポート</string>
@@ -173,9 +183,11 @@
     <string name="dolby_batch_export">一括エクスポート</string>
     <string name="dolby_batch_export_description">すべての %1$s カスタムプリセットを 1 つのファイルにエクスポートしますか?</string>
     <string name="dolby_export_all">全てエクスポート</string>
+    <!-- Dolby mid enhancer -->
     <string name="dolby_mid_enhancer">ミッドエンハンサー</string>
     <string name="dolby_mid_level">中音レベル</string>
     <string name="dolby_mid_enhancer_summary">中音域を強調し、ボーカルや楽器の音をよりクリアにする</string>
+    <!-- Per-device state memory -->
     <string name="dolby_device_state_memory_title">デバイス別オーディオメモリ</string>
     <string name="dolby_device_state_memory_summary">オーディオデバイス（ヘッドホン、スピーカー、Bluetooth）ごとにDolbyの設定を記憶する</string>
     <string name="dolby_device_state_memory_conflict_toast">アプリ別プロファイルが無効化されました – デバイス別メモリと互換性がありません</string>
@@ -183,6 +195,7 @@
     <string name="dolby_app_profile_conflict_toast">デバイス別メモリが無効化されました – アプリ別プロファイルと互換性がありません</string>
     <string name="dolby_app_profile_conflict_summary">⚠️ アプリ別プロファイルが有効な間は無効になります（競合するため）</string>
     <string name="dolby_device_state_memory_section_title">オーディオデバイスのメモリ</string>
+    <!-- AutoEQ Profile -->
     <string name="dolby_autoeq_title">AutoEQ プロファイルの適用</string>
     <string name="dolby_autoeq_applied">%1$s に適用されたAutoEQ</string>
     <string name="dolby_autoeq_preset_name">AutoEQ: %1$s</string>

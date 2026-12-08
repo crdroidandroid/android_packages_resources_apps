@@ -4,6 +4,7 @@
      SPDX-License-Identifier: Apache-2.0
 -->
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <!-- Dolby Atmos -->
     <string name="dolby_title">Dolby Atmos</string>
     <string name="dolby_summary">Experiencia de audio envolvente</string>
     <string name="dolby_enable">Usar Dolby Atmos</string>
@@ -18,6 +19,7 @@
     <string name="dolby_save_preset">Guardar preset</string>
     <string name="dolby_equalizer_summary">Forma tu sonido, frecuencia por frecuencia</string>
     <string name="dolby_advanced_summary">Ajuste los detalles de su experiencia auditiva</string>
+    <!-- Quick settings tile state; read aloud by screen readers -->
     <string name="dolby_category_settings">Ajuste de audio</string>
     <string name="dolby_category_adv_settings">Ajustes avanzados</string>
     <string name="dolby_adv_settings_footer">Elija un perfil diferente para mostrar los ajustes avanzados.</string>
@@ -48,6 +50,7 @@
     <string name="dolby_notification_listener_label">Servicio Dolby Atmos</string>
     <string name="dolby_loading">Cargando...</string>
     <string name="dolby_read_only">Solo lectura</string>
+    <!-- Dolby profiles -->
     <string name="dolby_profile_dynamic">Dinámico</string>
     <string name="dolby_profile_dynamic_summary">Se adapta automáticamente al audio</string>
     <string name="dolby_profile_video">Películas/Vídeos</string>
@@ -57,6 +60,7 @@
     <string name="dolby_profile_casual">Informal</string>
     <string name="dolby_profile_mood">Estado de ánimo</string>
     <string name="dolby_profile_custom">Personalizado</string>
+    <!-- Dolby equalizer presets -->
     <string name="dolby_preset_default">Plano (desactivado)</string>
     <string name="dolby_preset_rock">Rock</string>
     <string name="dolby_preset_jazz">Jazz</string>
@@ -81,6 +85,7 @@
     <string name="dolby_preset_custom">Personalizado</string>
     <string name="dolby_equalizer">Ecualizador</string>
     <string name="dolby_home">Inicio</string>
+    <!-- Dolby equalizer UI -->
     <string name="dolby_geq_slider_label_gain">Ganancia</string>
     <string name="dolby_geq_preset">Preajuste</string>
     <string name="dolby_geq_preset_name">Nombre del preajuste</string>
@@ -116,6 +121,7 @@
     <string name="dolby_band_tuner_decrement">−0,1 dB</string>
     <string name="dolby_band_tuner_reset">0 dB</string>
     <string name="dolby_band_tuner_increment">+0.1 dB</string>
+    <!-- Dolby intelligent EQ -->
     <string name="dolby_ieq">Ecualizador inteligente</string>
     <string name="dolby_balanced">Equilibrado</string>
     <string name="dolby_warm">Cálido</string>
@@ -124,6 +130,7 @@
     <string name="dolby_ieq_detailed_summary">Resalta los detalles sutiles y la claridad.</string>
     <string name="dolby_ieq_balanced_summary">Mantén los graves, medios y agudos equilibrados.</string>
     <string name="dolby_ieq_warm_summary">Da a tu sonido un carácter más suave y cálido.</string>
+    <!-- Per-App Audio Profiles -->
     <string name="dolby_app_profiles_title">Perfiles de audio por aplicación</string>
     <string name="dolby_app_profiles_desc">Asigna diferentes perfiles de audio a cada aplicación para optimizar el sonido según el tipo de contenido</string>
     <string name="dolby_app_profiles_search_hint">Buscar aplicaciones...</string>
@@ -144,6 +151,7 @@
     <string name="dolby_app_profiles_change">Cambiar</string>
     <string name="dolby_app_profiles_auto_switch">Cambiar perfiles automáticamente</string>
     <string name="dolby_app_profiles_show_toasts">Mostrar notificaciones emergentes</string>
+    <!-- Preset Import/Export -->
     <string name="dolby_preset_import_export">Importar/Exportar preajustes</string>
     <string name="dolby_preset_export_single">Exportar preajuste</string>
     <string name="dolby_preset_import_single">Importar preajuste</string>
@@ -156,12 +164,14 @@
     <string name="dolby_preset_import_success">Preajuste importado correctamente</string>
     <string name="dolby_preset_export_failed">Error al exportar</string>
     <string name="dolby_preset_import_failed">Error al importar</string>
+    <!-- Notification Access -->
     <string name="dolby_notification_access_required">Se requiere acceso a las notificaciones</string>
     <string name="dolby_notification_access_required_desc">Habilita el acceso a las notificaciones para mantener Dolby Atmos en segundo plano y permitir el cambio automático de perfiles.</string>
     <string name="dolby_enable_notification_access">Habilitar acceso a las notificaciones</string>
     <string name="dolby_enable_notification_access_desc">Habilita el acceso a las notificaciones para mantener Dolby Atmos en segundo plano y permitir el cambio automático de perfiles.</string>
     <string name="dolby_notification_access_permission_details">Este permiso permite que Dolby Atmos:\\n\\n• Se ejecute continuamente en segundo plano\\n• Cambie automáticamente los perfiles de audio\\n• Supervise las aplicaciones en primer plano\\n\\nTus notificaciones no serán leídas ni modificadas.</string>
     <string name="dolby_open_settings">Abrir ajustes</string>
+    <!--import export -->
     <string name="dolby_import_export_presets">Importar/Exportar preajustes</string>
     <string name="dolby_import_presets">Importar preajustes</string>
     <string name="dolby_import_presets_description">Importar preajustes desde archivos o portapapeles</string>
@@ -173,9 +183,11 @@
     <string name="dolby_batch_export">Exportación por lotes</string>
     <string name="dolby_batch_export_description">¿Exportar todos los preajustes personalizados de %1$s a un solo archivo?</string>
     <string name="dolby_export_all">Exportar todo</string>
+    <!-- Dolby mid enhancer -->
     <string name="dolby_mid_enhancer">Realzador de medios</string>
     <string name="dolby_mid_level">Nivel de medios</string>
     <string name="dolby_mid_enhancer_summary">Realza los sonidos de frecuencias medias para obtener voces e instrumentos más claros</string>
+    <!-- Per-device state memory -->
     <string name="dolby_device_state_memory_title">Memoria de audio por dispositivo</string>
     <string name="dolby_device_state_memory_summary">Recordar los ajustes de Dolby para cada dispositivo de audio (auriculares, altavoces, Bluetooth)</string>
     <string name="dolby_device_state_memory_conflict_toast">Perfiles por aplicación desactivados — incompatibles con la memoria por dispositivo</string>
@@ -183,6 +195,7 @@
     <string name="dolby_app_profile_conflict_toast">Memoria por dispositivo desactivada: incompatible con los perfiles por aplicación</string>
     <string name="dolby_app_profile_conflict_summary">⚠ Desactivado mientras los perfiles por aplicación estén activos — son incompatibles</string>
     <string name="dolby_device_state_memory_section_title">Memoria de dispositivos de audio</string>
+    <!-- AutoEQ Profile -->
     <string name="dolby_autoeq_title">Aplicar perfil AutoEQ</string>
     <string name="dolby_autoeq_applied">AutoEQ aplicado para %1$s</string>
     <string name="dolby_autoeq_preset_name">AutoEQ: %1$s</string>
