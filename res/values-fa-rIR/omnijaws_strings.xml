@@ -204,20 +204,20 @@
     <string name="omnijaws_hourly_tab_temperature">دما</string>
     <string name="omnijaws_hourly_tab_precipitation">بارندگی</string>
     <!-- DetailCards: visibility units -->
-    <string name="omnijaws_unit_km">km</string>
-    <string name="omnijaws_unit_mi">mi</string>
+    <string name="omnijaws_unit_km">کیلومتر</string>
+    <string name="omnijaws_unit_mi">مایل</string>
     <!-- WeatherDashboardScreen: specific failure reasons -->
-    <string name="omnijaws_error_network">Could not reach the weather service</string>
-    <string name="omnijaws_error_location">Your location is not available</string>
-    <string name="omnijaws_error_disabled">The weather service is turned off</string>
-    <string name="omnijaws_error_location_services_off">Location is turned off</string>
-    <string name="omnijaws_error_location_services_off_summary">Turn on location to see the weather where you are, or pick a location manually</string>
-    <string name="omnijaws_error_location_permission">Location access is needed</string>
-    <string name="omnijaws_error_location_permission_summary">Allow location access to see the weather where you are, or pick a location manually</string>
-    <string name="omnijaws_action_open_location_settings">Open location settings</string>
-    <string name="omnijaws_action_grant_location_permission">Allow location access</string>
-    <string name="omnijaws_action_pick_location">Pick a location manually</string>
-    <string name="omnijaws_error_custom_location_missing">No location selected</string>
+    <string name="omnijaws_error_network">امکان برقراری ارتباط با سرویس هواشناسی وجود نداشت</string>
+    <string name="omnijaws_error_location">موقعیت مکانی شما در دسترس نیست</string>
+    <string name="omnijaws_error_disabled">سرویس هواشناسی غیرفعال شده است</string>
+    <string name="omnijaws_error_location_services_off">مکان خاموش است</string>
+    <string name="omnijaws_error_location_services_off_summary">برای مشاهده وضعیت آب‌وهوای محل حضور خود، مکان‌یابی را روشن یا مکانی را به‌صورت دستی انتخاب نمایید</string>
+    <string name="omnijaws_error_location_permission">دسترسی به موقعیت مکانی مورد نیاز است</string>
+    <string name="omnijaws_error_location_permission_summary">برای مشاهده وضعیت آب‌وهوای محل حضور خود، اجازه دسترسی به موقعیت مکانی را بدهید یا مکانی را به‌صورت دستی انتخاب کنید</string>
+    <string name="omnijaws_action_open_location_settings">باز کردن تنظیمات موقعیت مکانی</string>
+    <string name="omnijaws_action_grant_location_permission">اجازه دسترسی به موقعیت مکانی</string>
+    <string name="omnijaws_action_pick_location">مکان را به‌صورت دستی انتخاب کنید</string>
+    <string name="omnijaws_error_custom_location_missing">مکانی انتخاب نشده است</string>
     <string name="omnijaws_error_custom_location_missing_summary">Choose a location to see its weather, or turn off custom location in settings</string>
     <string name="omnijaws_action_choose_location">Choose location</string>
     <string name="omnijaws_error_api_key_missing">An API key is needed</string>
