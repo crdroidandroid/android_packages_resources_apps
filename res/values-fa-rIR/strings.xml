@@ -33,29 +33,29 @@
     <string name="updater_download_speed">%1$s/ثانیه</string>
     <!-- Download notification: %1$s is the existing "ETA, speed" text, %2$s is e.g. "8 connections" -->
     <string name="updater_download_speed_with_connections">%1$s · %2$s</string>
-    <string name="updater_changelog_title">What\'s new in this update</string>
-    <string name="updater_changelog_loading">Loading recent changes…</string>
-    <string name="updater_changelog_failed">Recent changes are temporarily unavailable.</string>
-    <string name="updater_changelog_empty">No changelog was provided for this build.</string>
+    <string name="updater_changelog_title">چه چیزی در این به‌روزرسانی جدید است</string>
+    <string name="updater_changelog_loading">در حال بارگذاری تغییرات اخیر…</string>
+    <string name="updater_changelog_failed">تغییرات اخیر موقتاً در دسترس نیستند.</string>
+    <string name="updater_changelog_empty">برای این نسخه، فهرست تغییراتی ارائه نشده است.</string>
     <string name="updater_changelog_show_more">نمایش بیشتر</string>
     <string name="updater_changelog_show_less">نمایش کمتر</string>
-    <string name="updater_changelog_show_complete">Show complete changelog</string>
+    <string name="updater_changelog_show_complete">نمایش تاریخچه تغییرات کامل</string>
     <!-- OmniJaws -->
     <string name="omnijaws_activity_title">آب و هوا</string>
     <!-- Settings -->
     <string name="omnijaws_weather_config_title">تنظیمات سرویس</string>
-    <string name="omnijaws_back">Back</string>
+    <string name="omnijaws_back">بازگشت</string>
     <string name="omnijaws_category_general">عمومی</string>
     <string name="omnijaws_category_appearance">ظاهر</string>
     <string name="omnijaws_category_api">API</string>
-    <string name="omnijaws_category_notifications">Notifications</string>
-    <string name="omnijaws_notify_forecast_title">Daily forecast</string>
-    <string name="omnijaws_notify_forecast_summary">Today\'s forecast in the morning and tomorrow\'s in the evening</string>
-    <string name="omnijaws_notify_ongoing_title">Persistent notification</string>
-    <string name="omnijaws_notify_ongoing_summary">Show the current weather in the notification shade</string>
-    <string name="omnijaws_channel_forecast">Daily forecast</string>
-    <string name="omnijaws_channel_ongoing">Current weather</string>
-    <string name="omnijaws_notification_precip_chance"><xliff:g id="percent" example="40">%1$d</xliff:g>%% chance of precipitation</string>
+    <string name="omnijaws_category_notifications">اعلانات</string>
+    <string name="omnijaws_notify_forecast_title">پیش‌بینی روزانه</string>
+    <string name="omnijaws_notify_forecast_summary">پیش‌بینی امروز برای صبح و پیش‌بینی فردا برای عصر</string>
+    <string name="omnijaws_notify_ongoing_title">اطلاع رسانی مداوم</string>
+    <string name="omnijaws_notify_ongoing_summary">وضعیت فعلی آب‌وهوا را در پنل اعلان‌ها نمایش بده</string>
+    <string name="omnijaws_channel_forecast">پیش‌بینی روزانه</string>
+    <string name="omnijaws_channel_ongoing">وضعیت فعلی آب‌وهوا</string>
+    <string name="omnijaws_notification_precip_chance">احتمال <xliff:g id="percent" example="40">%1$d</xliff:g>%% بارش</string>
     <string name="omnijaws_enable_title">فعال سازی</string>
     <string name="omnijaws_provider_title">ارائه دهنده آب و هوا</string>
     <string name="omnijaws_units_title">واحد</string>
@@ -78,15 +78,15 @@
     <string name="omnijaws_grant_background_location_title">اجازه همیشگی موقعیت مکانی</string>
     <string name="omnijaws_grant_background_location_summary">برای به‌روزرسانی وضعیت آب‌وهوا در ویجت و صفحه قفل در پس‌زمینه، مورد نیاز است</string>
     <string name="omnijaws_weather_icon_pack_title">بسته آیکون وضعیت</string>
-    <string name="omnijaws_weather_icon_pack_more">Get more</string>
+    <string name="omnijaws_weather_icon_pack_more">بیشتر بگیرید</string>
     <string name="omnijaws_icon_theme_title">نمایه آیکون</string>
-    <string name="omnijaws_widget_sub_locality_title">Show area</string>
-    <string name="omnijaws_widget_sub_locality_summary">Show the neighbourhood below the city name</string>
+    <string name="omnijaws_widget_sub_locality_title">نمایش منطقه</string>
+    <string name="omnijaws_widget_sub_locality_summary">محله را در زیر نام شهر نمایش دهید</string>
     <string name="omnijaws_theme_system">پیروی از سیستم</string>
     <string name="omnijaws_theme_light">روشن</string>
     <string name="omnijaws_theme_dark">تاریک</string>
-    <string name="omnijaws_icons_dark">Dark icons</string>
-    <string name="omnijaws_icons_light">Light icons</string>
+    <string name="omnijaws_icons_dark">نماد‌های تاریک</string>
+    <string name="omnijaws_icons_light">نماد‌های روشن</string>
     <!-- OWM / Pirate Weather / Visual Crossing API -->
     <string name="omnijaws_owm_key">کلید OWM سفارشی</string>
     <string name="omnijaws_pirate_weather_key">کلید API غیرقانونی هواشناسی</string>
@@ -107,11 +107,11 @@
     <string name="omnijaws_forecast_show_more">نمایش بیشتر</string>
     <string name="omnijaws_forecast_show_less">نمایش کمتر</string>
     <string name="omnijaws_forecast_today">امروز</string>
-    <string name="omnijaws_forecast_yesterday">Yesterday</string>
-    <string name="omnijaws_forecast_tomorrow">Tomorrow</string>
+    <string name="omnijaws_forecast_yesterday">دیروز</string>
+    <string name="omnijaws_forecast_tomorrow">فردا</string>
     <!-- Multi-day forecast view toggle -->
-    <string name="omnijaws_forecast_view_line">Line</string>
-    <string name="omnijaws_forecast_view_list">List</string>
+    <string name="omnijaws_forecast_view_line">خط</string>
+    <string name="omnijaws_forecast_view_list">لیست</string>
     <!-- Detail card titles -->
     <string name="omnijaws_detail_feels_like">حس می‌شود</string>
     <string name="omnijaws_detail_uv_index">شاخص فرابنفش</string>
@@ -121,7 +121,7 @@
     <string name="omnijaws_detail_visibility">قابل مشاهده</string>
     <string name="omnijaws_detail_sunrise_sunset">طلوع و غروب خورشید</string>
     <string name="omnijaws_detail_dew_point">شبنم</string>
-    <string name="omnijaws_detail_air_quality">Air quality</string>
+    <string name="omnijaws_detail_air_quality">کیفیت هوا</string>
     <!-- UV index levels -->
     <string name="omnijaws_uv_level_low">پایین</string>
     <string name="omnijaws_uv_level_moderate">متوسط</string>
@@ -132,18 +132,18 @@
     <string name="omnijaws_aqi_level_good">خوب</string>
     <string name="omnijaws_aqi_level_moderate">متوسط</string>
     <!-- Air quality levels, US AQI -->
-    <string name="omnijaws_aqi_level_sensitive">Unhealthy for sensitive groups</string>
-    <string name="omnijaws_aqi_level_unhealthy">Unhealthy</string>
-    <string name="omnijaws_aqi_level_very_unhealthy">Very unhealthy</string>
-    <string name="omnijaws_aqi_level_hazardous">Hazardous</string>
+    <string name="omnijaws_aqi_level_sensitive">ناسالم برای گروه‌های حساس</string>
+    <string name="omnijaws_aqi_level_unhealthy">ناسالم</string>
+    <string name="omnijaws_aqi_level_very_unhealthy">بسیار ناسالم</string>
+    <string name="omnijaws_aqi_level_hazardous">خطرناک</string>
     <!-- Air quality levels, India National AQI -->
-    <string name="omnijaws_aqi_level_satisfactory">Satisfactory</string>
+    <string name="omnijaws_aqi_level_satisfactory">رضایت‌بخش</string>
     <string name="omnijaws_aqi_level_poor">ضعیف</string>
-    <string name="omnijaws_aqi_level_very_poor">Very poor</string>
-    <string name="omnijaws_aqi_level_severe">Severe</string>
+    <string name="omnijaws_aqi_level_very_poor">بسیار ضعیف</string>
+    <string name="omnijaws_aqi_level_severe">شدید</string>
     <!-- Particulate concentrations in micrograms per cubic metre. %1$d = value -->
-    <string name="omnijaws_aqi_pm25_format">PM2.5 %1$d \u00b5g/m\u00b3</string>
-    <string name="omnijaws_aqi_pm10_format">PM10 %1$d \u00b5g/m\u00b3</string>
+    <string name="omnijaws_aqi_pm25_format">ذرات معلق ۲٫۵ میکرومتر %1$d \u00b5گرم/م‌مکعب3\u00b3</string>
+    <string name="omnijaws_aqi_pm10_format">ذرات معلق ۱۰ میکرومتر %1$d \u00b5گرم/م‌مکعب3\u00b3</string>
     <!-- Visibility levels -->
     <string name="omnijaws_visibility_level_clear">شفاف</string>
     <string name="omnijaws_visibility_level_good">خوب</string>
@@ -179,7 +179,7 @@
     <string name="omnijaws_weather_widget">ویجت هواشناسی</string>
     <string name="omnijaws_weather_widget_desc">"وضعیت هوای الان و پیش‌بینی چند روز آینده"</string>
     <string name="omnijaws_weather_pebble_widget">سنگ هواشناسی</string>
-    <string name="omnijaws_weather_pebble_widget_desc">Current temperature and condition</string>
+    <string name="omnijaws_weather_pebble_widget_desc">دما و وضعیت فعلی</string>
     <string name="omnijaws_service_disabled">سرویس غیرفعال</string>
     <string name="omnijaws_service_error_long">خطا در بارگذاری اطلاعات هواشناسی</string>
     <string name="omnijaws_service_error_location">هیچ مکانی در دسترس نیست</string>
@@ -242,9 +242,9 @@
     <string name="omnijaws_weather_47">باران و رعد و برق منطقه ای</string>
     <string name="omnijaws_weather_3200">در دسترس نیست</string>
     <!-- HourlyForecastCard: label for the current hour column -->
-    <string name="omnijaws_hourly_now">Now</string>
-    <string name="omnijaws_hourly_tab_temperature">Temperature</string>
-    <string name="omnijaws_hourly_tab_precipitation">Precipitation</string>
+    <string name="omnijaws_hourly_now">اکنون</string>
+    <string name="omnijaws_hourly_tab_temperature">دما</string>
+    <string name="omnijaws_hourly_tab_precipitation">بارندگی</string>
     <!-- DetailCards: visibility units -->
     <string name="omnijaws_unit_km">km</string>
     <string name="omnijaws_unit_mi">mi</string>
@@ -628,7 +628,7 @@
     <string name="matlog_denial_copy_rule">Copy rule</string>
     <string name="matlog_denial_copy_log">Copy log</string>
     <string name="matlog_denial_share_subject">SELinux denials of %1$s</string>
-    <string name="matlog_back">Back</string>
+    <string name="matlog_back">بازگشت</string>
     <string name="matlog_more_options">More options</string>
     <string name="matlog_saved_searches">Saved searches</string>
     <string name="matlog_filters">Filters</string>
