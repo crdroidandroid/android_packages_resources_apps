@@ -5,8 +5,8 @@
 -->
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <!-- Omnistyle (QS header image picker) -->
-    <string name="omnistyle_browse_header">Headers</string>
-    <string name="omnistyle_custom_header_image_notice">Header image set</string>
+    <string name="omnistyle_browse_header">سربرگ</string>
+    <string name="omnistyle_custom_header_image_notice">تنظیم کردن تصویر سربرگ</string>
     <string name="omnistyle_browse_theme_header">Theme headers</string>
     <string name="omnistyle_pick_header">Select header image</string>
     <!-- Header picker (Compose) -->
