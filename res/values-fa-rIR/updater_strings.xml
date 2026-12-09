@@ -32,9 +32,9 @@
     <string name="updater_download_speed">%1$s/ثانیه</string>
     <!-- Download notification: %1$s is the existing "ETA, speed" text, %2$s is e.g. "8 connections" -->
     <string name="updater_download_speed_with_connections">%1$s · %2$s</string>
-    <string name="updater_changelog_title">What\'s new in this update</string>
-    <string name="updater_changelog_loading">Loading recent changes…</string>
-    <string name="updater_changelog_failed">Recent changes are temporarily unavailable.</string>
-    <string name="updater_changelog_empty">No changelog was provided for this build.</string>
-    <string name="updater_changelog_show_complete">Show complete changelog</string>
+    <string name="updater_changelog_title">چه چیزی در این به‌روزرسانی جدید است</string>
+    <string name="updater_changelog_loading">در حال بارگذاری تغییرات اخیر…</string>
+    <string name="updater_changelog_failed">تغییرات اخیر موقتاً در دسترس نیستند.</string>
+    <string name="updater_changelog_empty">برای این نسخه، فهرست تغییراتی ارائه نشده است.</string>
+    <string name="updater_changelog_show_complete">نمایش تاریخچه تغییرات کامل</string>
 </resources>
