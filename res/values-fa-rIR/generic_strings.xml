@@ -6,7 +6,7 @@
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <!-- DO NOT TRANSLATE Empty summary for dynamic preferences -->
     <!-- Generic -->
-    <string name="generic_back">Back</string>
+    <string name="generic_back">بازگشت</string>
     <string name="generic_delete">Delete</string>
     <string name="generic_share">Share</string>
     <string name="generic_copy">Copy</string>
