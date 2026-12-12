@@ -33,4 +33,5 @@
     <string name="generic_pause">Пауза</string>
     <string name="generic_resume">Продолжить</string>
     <string name="generic_stop">Стоп</string>
+    <string name="generic_close">Close</string>
 </resources>
