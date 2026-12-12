@@ -33,4 +33,5 @@
     <string name="generic_pause">مکث</string>
     <string name="generic_resume">ازسرگیری</string>
     <string name="generic_stop">توقف</string>
+    <string name="generic_close">Close</string>
 </resources>
