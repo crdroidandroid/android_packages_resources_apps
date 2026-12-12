@@ -33,4 +33,5 @@
     <string name="generic_pause">Wstrzymaj</string>
     <string name="generic_resume">Wznów</string>
     <string name="generic_stop">Zatrzymaj</string>
+    <string name="generic_close">Close</string>
 </resources>
