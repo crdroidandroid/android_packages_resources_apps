@@ -5,10 +5,10 @@
 -->
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <!-- LMOFreeform -->
-    <string name="freeform_pin">Pin</string>
-    <string name="freeform_maximize">Maximize</string>
-    <string name="freeform_screenshot">Screenshot</string>
-    <string name="freeform_app_info">App info</string>
-    <string name="freeform_restart_app">Restart app</string>
-    <string name="freeform_force_close">Force close</string>
+    <string name="freeform_pin">Закрепить</string>
+    <string name="freeform_maximize">Развернуть</string>
+    <string name="freeform_screenshot">Снимок экрана</string>
+    <string name="freeform_app_info">О приложении</string>
+    <string name="freeform_restart_app">Перезапустить</string>
+    <string name="freeform_force_close">Закрыть принудительно</string>
 </resources>
