@@ -649,7 +649,7 @@
     <string name="matlog_filter_including">Pokazuje tylko pasujące linie</string>
     <string name="matlog_filter_excluding">Ukrywa pasujące linie</string>
     <string name="matlog_filter_levels">Poziom dziennika</string>
-    <string name="matlog_filter_tag">Tagu</string>
+    <string name="matlog_filter_tag">Znaczniku</string>
     <string name="matlog_filter_content">Wiadomość zawiera</string>
     <string name="matlog_filter_package">Pakiet</string>
     <string name="matlog_filter_uid">UID</string>
@@ -730,7 +730,7 @@
     <string name="matlog_filter_until">Do</string>
     <string name="matlog_filter_time_any">Dowolny czas</string>
     <string name="matlog_filter_bad_range">Czas rozpoczęcia przypada po czasie zakończenia</string>
-    <string name="matlog_filter_clear">Pogodnie</string>
+    <string name="matlog_filter_clear">Wyczyść</string>
     <string name="matlog_filter_pick_app">Wybierz aplikację</string>
     <string name="matlog_filter_pick_apps">Wybierz aplikacje</string>
     <string name="matlog_filter_system_app">Aplikacja systemowa</string>
