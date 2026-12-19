@@ -1,0 +1,187 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: crDroid Android Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <!-- Common -->
+    <string name="themestore_download_only">Download, install later</string>
+    <string name="themestore_download_done">%1$s downloaded</string>
+    <string name="themestore_download_deleted">%1$s deleted</string>
+    <string name="themestore_download_size">Download · %1$s</string>
+    <string name="themestore_downloaded_size">Downloaded · %1$s</string>
+    <string name="themestore_applying">Applying %1$s…</string>
+    <string name="themestore_installing">Installation%1$s...</string>
+    <string name="themestore_apply_restart_later">Appliquer et redémarrer plus tard</string>
+    <string name="themestore_apply_reboot_now">Appliquer et redémarrer</string>
+    <string name="themestore_apply_reboot_later">Appliquer et redémarrer plus tard</string>
+    <string name="themestore_apply_restart_systemui_now">Appliquer et redémarrer l\'interface utilisateur</string>
+    <string name="themestore_apply_restart_now">Apply and restart</string>
+    <string name="themestore_install_reboot_now">Installer et redémarrer</string>
+    <string name="themestore_install_reboot_later">Appliquer et redémarrer plus tard</string>
+    <string name="themestore_install_restart_now">Install and restart</string>
+    <string name="themestore_install_restart_later">Install, restart later</string>
+    <string name="themestore_remove_restart_now">Remove and restart</string>
+    <string name="themestore_remove_restart_later">Remove, restart later</string>
+    <string name="themestore_pending_reboot_title">Redémarrer pour terminer</string>
+    <string name="themestore_pending_reboot_body">%1$s is set. Some apps keep the previous style until you reboot.</string>
+    <string name="themestore_pending_systemui_title">Redémarrez SystemUI pour terminer</string>
+    <string name="themestore_on_device_section">On this device</string>
+    <string name="themestore_available_section">Available to download</string>
+    <string name="themestore_all_installed">Every style from the theme repository is already on this device.</string>
+    <string name="themestore_downloading">Downloading %1$s…</string>
+    <string name="themestore_removing">Removing %1$s…</string>
+    <string name="themestore_update_available">Update available</string>
+    <string name="themestore_install_message">The style stays installed on the device, so you can switch back to it any time without downloading it again.</string>
+    <string name="themestore_install_apply">Install and apply</string>
+    <string name="themestore_install_only">Install, apply later</string>
+    <string name="themestore_remove_title">Remove %1$s?</string>
+    <string name="themestore_remove_message">This uninstalls the style. If it is in use, the default comes back. You can download it again at any time.</string>
+    <string name="themestore_download_failed">Couldn\'t download this style. Check your connection and try again.</string>
+    <string name="themestore_install_failed">Couldn\'t install this style.</string>
+    <string name="themestore_apply_failed">Couldn\'t apply this style.</string>
+    <string name="themestore_remove_failed">Couldn\'t remove this style.</string>
+    <string name="themestore_catalog_error">Couldn\'t load the styles. Check your connection.</string>
+    <!-- Fonts -->
+    <string name="themestore_font_title">Style de police</string>
+    <string name="themestore_font_add">Add font</string>
+    <string name="themestore_font_apply_failed">Failed to apply font</string>
+    <string name="themestore_font_invalid_file">Invalid font file</string>
+    <string name="themestore_font_preview_quote">The quick brown fox jumps over the lazy dog.</string>
+    <string name="themestore_font_sample_glyphs">Aa</string>
+    <string name="themestore_font_sample_short">The quick brown fox</string>
+    <string name="themestore_font_sample_alphabet">ABCDEFGHIJKLM abcdefghijklm</string>
+    <string name="themestore_font_current">Taille de police actuelle</string>
+    <string name="themestore_font_system_section">Polices de caractères du système</string>
+    <string name="themestore_font_custom_section">Personnaliser la police</string>
+    <string name="themestore_font_replace_custom">Installer une autre police de caractères</string>
+    <string name="themestore_font_reading">Lecture du fichier de police…</string>
+    <string name="themestore_font_install_failed">Impossible d\'installer la police (erreur %1$d)</string>
+    <string name="themestore_font_apply_systemui_message">Les applications changent pour %1$s juste après. La barre d\'état, l\'écran de verrouillage et les réglages rapides changeront après que SystemUI ait redémarré.</string>
+    <string name="themestore_font_apply_reboot_message">Cela supprimera votre police personnalisée et passera à %1$s. Un redémarrage est nécessaire avant que chaque application n\'utilise la nouvelle police.</string>
+    <string name="themestore_font_install_message">Cette police est utilisée pour le texte du système et de l\'application jusqu\'à ce que vous choisissiez une autre police. Seul le style de ce fichier est installé, donc du texte en gras et en italique sera généré depuis celui-ci. Le style de police est réglé sur Default, et un redémarrage est nécessaire pour l\'appliquer partout.</string>
+    <string name="themestore_font_pending_systemui_body">%1$s est défini. La barre d\'état, l\'écran de verrouillage et les paramètres rapides conserveront la police précédente jusqu\'à ce que SystemUI redémarre.</string>
+    <string name="themestore_font_footer">Font styles provided by the system are listed above. To use your own, tap Add font and choose a .ttf or .otf file of up to 64 MB. You can also download one from Google Fonts under Online fonts. A custom font is used for all system and app text that uses the standard UI fonts.</string>
+    <string name="themestore_font_error_title">Impossible de modifier la police</string>
+    <string name="themestore_font_error_updater_disabled">Les polices personnalisées ne sont pas disponibles sur cet appareil. Elles ont besoin du support fs-verity dans le noyau et sur la partition de données.</string>
+    <string name="themestore_font_error_invalid_file">Ce fichier n\'est pas une police que le système peut utiliser. Seules les polices OpenType (.ttf, .otf) jusqu\'à 64 Mo sont supportées.</string>
+    <string name="themestore_font_error_invalid_name">Cette fonte n\'a pas de nom PostScript, donc le système ne peut pas l\'enregistrer.</string>
+    <string name="themestore_font_error_downgrading">Le système a déjà une version plus récente de cette police.</string>
+    <string name="themestore_font_error_verification">Le système n\'a pas pu protéger le fichier de police avec fs-verity, donc il n\'a pas été installé.</string>
+    <string name="themestore_font_error_storage">Le système n\'a pas pu enregistrer la police. Vérifiez qu\'il reste de l\'espace de stockage libre et réessayez.</string>
+    <!-- Online fonts (Google Fonts) -->
+    <string name="themestore_online_fonts_title">Online fonts</string>
+    <string name="themestore_online_fonts_browse">Browse Google Fonts</string>
+    <string name="themestore_online_fonts_browse_summary">Explore 1,800+ free fonts from Google and give your phone a whole new look</string>
+    <string name="themestore_online_fonts_search">Search fonts</string>
+    <string name="themestore_online_fonts_sort_name">A–Z</string>
+    <string name="themestore_online_fonts_category_sans">Sans serif</string>
+    <string name="themestore_online_fonts_category_serif">Serif</string>
+    <string name="themestore_online_fonts_category_display">Affichage</string>
+    <string name="themestore_online_fonts_category_handwriting">Handwriting</string>
+    <string name="themestore_online_fonts_category_mono">Monospace</string>
+    <plurals name="themestore_online_fonts_styles">
+        <item quantity="one">%d style</item>
+        <item quantity="other">%d styles</item>
+    </plurals>
+    <string name="themestore_online_fonts_empty_title">No fonts found</string>
+    <string name="themestore_online_fonts_empty_body">Try another name or category.</string>
+    <string name="themestore_online_fonts_downloading_progress">Downloading… %1$d%%</string>
+    <string name="themestore_online_fonts_download_failed">Couldn\'t download this style.</string>
+    <string name="themestore_online_fonts_footer">Fonts come from Google Fonts and are free to use. Tap one to see it in full before installing, or download it to install later. Downloaded fonts are listed first and work without a connection. Only the chosen style is installed, and a reboot is needed to apply it everywhere.</string>
+    <string name="themestore_online_fonts_offline">You\'re offline. Showing your downloaded fonts.</string>
+    <string name="themestore_font_weight_thin">Fine</string>
+    <string name="themestore_font_weight_extra_light">Extra light</string>
+    <string name="themestore_font_weight_light">Clair</string>
+    <string name="themestore_font_weight_regular">A gauche</string>
+    <string name="themestore_font_weight_medium">Medium</string>
+    <string name="themestore_font_weight_semi_bold">Semi bold</string>
+    <string name="themestore_font_weight_bold">Bold</string>
+    <string name="themestore_font_weight_extra_bold">Extra bold</string>
+    <string name="themestore_font_weight_black">Black</string>
+    <string name="themestore_font_variant_italic">Italic</string>
+    <string name="themestore_font_variant_weight_italic">%1$s italic</string>
+    <string name="themestore_font_overlay_reset_failed">Police personnalisée installée, mais le style de police n\'a pas pu être remis en tant que \"par défaut\"</string>
+    <!-- System emoji -->
+    <string name="themestore_emoji_title">System emoji</string>
+    <string name="themestore_emoji_presets_section">Emoji styles</string>
+    <string name="themestore_emoji_downloading">Downloading %1$s… %2$d%%</string>
+    <string name="themestore_emoji_download_only">Download, apply later</string>
+    <string name="themestore_emoji_error_download">Couldn\'t download the emoji font. Check your connection and try again.</string>
+    <string name="themestore_emoji_error_checksum">The downloaded emoji font didn\'t match the expected file. Try again later.</string>
+    <string name="themestore_emoji_custom_section">Custom emoji</string>
+    <string name="themestore_emoji_replace_custom">Install another emoji font</string>
+    <string name="themestore_emoji_current">Current emoji</string>
+    <string name="themestore_emoji_add">Choose custom emoji font</string>
+    <string name="themestore_emoji_removing">Removing custom emoji…</string>
+    <string name="themestore_emoji_updating_apps">Updating emoji in apps…</string>
+    <string name="themestore_emoji_install_message">These emoji replace the system emoji in every app that uses the system font. Restarting now restarts SystemUI and closes all running apps so they pick up the new emoji. If you restart later, each app switches the next time it starts.</string>
+    <string name="themestore_emoji_remove_title">Remove custom emoji?</string>
+    <string name="themestore_emoji_remove_message">The system emoji come back once SystemUI and apps restart. Restarting now closes all running apps. Emoji fonts copied into apps are deleted so those apps fetch their own again, and affected apps are force stopped.</string>
+    <string name="themestore_emoji_pending_systemui_body">%1$s emoji are set. SystemUI and running apps keep the previous emoji until they restart. Restarting closes all running apps.</string>
+    <string name="themestore_emoji_apps_section">Third-party apps</string>
+    <string name="themestore_emoji_apps_summary">Some apps ship or download their own emoji (Facebook, Messenger, and apps using Google\'s downloadable emoji). Resetting them copies your emoji font over theirs.</string>
+    <string name="themestore_emoji_apps_reset">Reset third-party apps</string>
+    <string name="themestore_emoji_apps_confirm">This copies your emoji font over every emoji font stored in app data, stops Facebook and Messenger from downloading their own, clears the caches of those apps and Gboard, and turns off the Google Play services font provider. Affected apps are force stopped. Run it again after those apps update.</string>
+    <string name="themestore_emoji_apps_restore_summary">If apps such as Gboard, Facebook or Messenger still show emoji from a font you removed, restoring them deletes the copied emoji fonts so each app fetches its own again.</string>
+    <string name="themestore_emoji_apps_restore">Restore third-party apps</string>
+    <string name="themestore_emoji_apps_restore_confirm">This deletes every emoji font stored in app data, lets Facebook and Messenger download their own again, clears the caches of those apps and Gboard, and turns the Google Play services font provider back on. Affected apps are force stopped.</string>
+    <string name="themestore_emoji_apps_restored">Apps that had a copied emoji font now fetch their own again.</string>
+    <plurals name="themestore_emoji_apps_done">
+        <item quantity="one">Replaced %1$d emoji font in app data. Apps that use downloadable emoji now fall back to the system emoji.</item>
+        <item quantity="other">Replaced %1$d emoji fonts in app data. Apps that use downloadable emoji now fall back to the system emoji.</item>
+    </plurals>
+    <string name="themestore_emoji_footer">Emoji styles are downloaded from crDroid\'s theme repository and kept on the device, so you can switch between them without downloading again. You can also add your own .ttf emoji font of up to 128 MB, for example from an emoji Magisk module (system/fonts/NotoColorEmoji.ttf). Any emoji a font lacks still come from the system emoji.</string>
+    <string name="themestore_emoji_error_title">Couldn\'t change the emoji</string>
+    <string name="themestore_emoji_error_invalid_file">This file isn\'t an emoji font the system can use. Choose a .ttf font of up to 128 MB that contains color emoji.</string>
+    <string name="themestore_emoji_error_not_installed">Install a custom emoji font first.</string>
+    <string name="themestore_emoji_error_generic">Couldn\'t change the emoji (error %1$d)</string>
+    <!-- Clock style -->
+    <string name="themestore_clock_title">Style d\'horloge personnalisé</string>
+    <string name="themestore_clock_swipe_hint">Balayez vers la gauche ou la droite pour prévisualiser les styles d\'horloge</string>
+    <string name="themestore_clock_browse_all">Browse All Clocks</string>
+    <string name="themestore_clock_applied"><xliff:g id="clock_name" example="OnePlus Clock">%1$s</xliff:g> applied</string>
+    <string name="themestore_clock_font_title">Police de l\'horloge</string>
+    <string name="themestore_clock_color_mode_title">Couleur de l\'horloge personnalisée</string>
+    <string name="themestore_clock_opacity_title">Opacité de l\'horloge personnalisée</string>
+    <string name="themestore_clock_opacity_summary">Ajuster la transparence du style d\'horloge personnalisé</string>
+    <string name="themestore_clock_size_title">Taille de l’horloge</string>
+    <string name="themestore_clock_size_summary">Mettre à l\'échelle l\'horloge de l\'écran de verrouillage</string>
+    <string name="themestore_clock_dynamic_size_title">Dynamic clock size</string>
+    <string name="themestore_clock_dynamic_size_summary">Enlarge the clock when there are no notifications or media on the lock screen. Very large clock styles keep their size</string>
+    <string name="themestore_clock_margin_top_title">Hauteur d\'horloge personnalisée</string>
+    <string name="themestore_clock_margin_top_summary">Ajustez la hauteur du style d\'horloge personnalisé</string>
+    <string name="themestore_clock_aod_anim_title">Animation de l\'horloge AOD personnalisée</string>
+    <string name="themestore_clock_aod_anim_summary">Définir l\'animation AOD pour le style d\'horloge personnalisé</string>
+    <string name="themestore_clock_footer">Le style d\'horloge personnalisé remplace les styles d\'horloge AOSP par des horloges personnalisées. Smartspace sera désactivé. Vous pouvez activer et utiliser une météo personnalisée à la place.</string>
+    <!-- Color picker -->
+    <string name="themestore_color_picker_title">Choisir une couleur</string>
+    <string name="themestore_color_picker_hex_rgb">Hexadécimal (#RRGGBB)</string>
+    <string name="themestore_color_picker_hex_invalid">Entrez une couleur hexadécimale valide</string>
+    <string name="themestore_color_picker_presets">Préréglages</string>
+    <string name="themestore_color_picker_reset">Réinitialiser</string>
+    <!-- Signal icons -->
+    <string name="themestore_signal_title">Style de l\'icône réseau</string>
+    <string name="themestore_signal_current">Current signal icons</string>
+    <string name="themestore_signal_footer">Signal icon styles change the mobile network bars in the status bar and quick settings. They come from crDroid\'s theme repository: install one right away, or download it to install later without a connection. Touch and hold an installed style to remove it.</string>
+    <!-- Wi-Fi icons -->
+    <string name="themestore_wifi_title">Style de l\'icône Wifi</string>
+    <string name="themestore_wifi_current">Current Wi-Fi icons</string>
+    <string name="themestore_wifi_footer">Wi-Fi icon styles change the Wi-Fi signal icons in the status bar and quick settings. They come from crDroid\'s theme repository: install one right away, or download it to install later without a connection. Touch and hold an installed style to remove it.</string>
+    <!-- Icon packs -->
+    <string name="themestore_iconpack_title">Pack d\'icônes</string>
+    <string name="themestore_iconpack_current">Current icon pack</string>
+    <string name="themestore_iconpack_footer">Icon packs change the system icons in quick settings, the status bar and Settings. They come from crDroid\'s theme repository: install one right away, or download it to install later without a connection. Touch and hold an installed pack to remove it.</string>
+    <!-- Battery styles -->
+    <string name="themestore_battery_title">Battery icon theme</string>
+    <string name="themestore_battery_current">Current battery icon</string>
+    <string name="themestore_battery_footer">Battery icon themes redraw the status bar battery icon. While one is applied, it replaces the battery style chosen in the status bar settings. They come from crDroid\'s theme repository: install one right away, or download it to install later without a connection. Touch and hold an installed theme to remove it.</string>
+    <!-- Charging animations -->
+    <string name="themestore_charging_title">Animation de charge</string>
+    <string name="themestore_charging_current">Current charging animation</string>
+    <string name="themestore_charging_footer">Charging animations play when the device is plugged in. They come from crDroid\'s theme repository: install one right away, or download it to install later without a connection. Touch and hold an installed animation to remove it.</string>
+    <!-- Back gestures -->
+    <string name="themestore_backgesture_title">Back gesture arrow style</string>
+    <string name="themestore_backgesture_current">Current arrow style</string>
+    <string name="themestore_backgesture_footer">Arrow styles change the arrow shown while swiping back from the screen edge. They come from crDroid\'s theme repository: install one right away, or download it to install later without a connection. Touch and hold an installed style to remove it.</string>
+</resources>
