@@ -34,4 +34,23 @@
     <string name="generic_resume">继续</string>
     <string name="generic_stop">停止</string>
     <string name="generic_close">关闭</string>
+    <string name="generic_default">默认</string>
+    <string name="generic_selected">已选择</string>
+    <string name="generic_custom">自定义</string>
+    <string name="generic_replace">替换</string>
+    <string name="generic_remove">移除</string>
+    <string name="generic_all">全部</string>
+    <string name="generic_downloading">下载中…</string>
+    <string name="generic_downloaded">已下载</string>
+    <string name="generic_delete_download">删除下载文件</string>
+    <string name="generic_reset">重置</string>
+    <string name="generic_restore">恢复</string>
+    <string name="generic_clear_search">清除搜索内容</string>
+    <string name="generic_reboot_now">立即重启</string>
+    <string name="generic_restart_systemui">重启系统界面</string>
+    <string name="generic_systemui_restarting">正在重启系统界面以应用更改……</string>
+    <string name="generic_apply">应用</string>
+    <string name="generic_select">选择</string>
+    <string name="generic_accent_color">配色方案</string>
+    <string name="generic_custom_color">自定义颜色</string>
 </resources>
