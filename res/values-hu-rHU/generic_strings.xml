@@ -34,4 +34,23 @@
     <string name="generic_resume">Folytatás</string>
     <string name="generic_stop">Megállítás</string>
     <string name="generic_close">Bezárás</string>
+    <string name="generic_default">Alapértelmezett</string>
+    <string name="generic_selected">Kiválasztva</string>
+    <string name="generic_custom">Egyéni</string>
+    <string name="generic_replace">Csere</string>
+    <string name="generic_remove">Eltávolítás</string>
+    <string name="generic_all">Az összes</string>
+    <string name="generic_downloading">Letöltés…</string>
+    <string name="generic_downloaded">Letöltve</string>
+    <string name="generic_delete_download">Letöltés törlése</string>
+    <string name="generic_reset">Visszaállítás</string>
+    <string name="generic_restore">Visszaállítás</string>
+    <string name="generic_clear_search">Keresőmező törlése</string>
+    <string name="generic_reboot_now">Újraindítás most</string>
+    <string name="generic_restart_systemui">Rendszer újraindítása</string>
+    <string name="generic_systemui_restarting">Rendszerfelület-újraindítás a változások életbe léptetéséhez...</string>
+    <string name="generic_apply">Alkalmazás</string>
+    <string name="generic_select">Kiválasztás</string>
+    <string name="generic_accent_color">Kiemelőszín</string>
+    <string name="generic_custom_color">Egyéni szín</string>
 </resources>
