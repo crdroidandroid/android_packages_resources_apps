@@ -1,0 +1,187 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: crDroid Android Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <!-- Common -->
+    <string name="themestore_download_only">Download, later installeren</string>
+    <string name="themestore_download_done">%1$s gedownload</string>
+    <string name="themestore_download_deleted">%1$s verwijderd</string>
+    <string name="themestore_download_size">Downloaden · %1$s</string>
+    <string name="themestore_downloaded_size">Gedownload · %1$s</string>
+    <string name="themestore_applying">Toepassen %1$s…</string>
+    <string name="themestore_installing">%1$s installeren…</string>
+    <string name="themestore_apply_restart_later">Toepassing, later herstarten</string>
+    <string name="themestore_apply_reboot_now">Toepassen en opnieuw opstarten</string>
+    <string name="themestore_apply_reboot_later">Toepassen, later opnieuw opstarten</string>
+    <string name="themestore_apply_restart_systemui_now">SysteemUI toepassen en herstarten</string>
+    <string name="themestore_apply_restart_now">Toepassen en opnieuw starten</string>
+    <string name="themestore_install_reboot_now">Installeren en opnieuw opstarten</string>
+    <string name="themestore_install_reboot_later">Installeren, later opnieuw opstarten</string>
+    <string name="themestore_install_restart_now">Installeren en herstarten</string>
+    <string name="themestore_install_restart_later">Installeren, later herstarten</string>
+    <string name="themestore_remove_restart_now">Verwijderen en opnieuw starten</string>
+    <string name="themestore_remove_restart_later">Verwijderen, later herstarten</string>
+    <string name="themestore_pending_reboot_title">Herstarten om te voltooien</string>
+    <string name="themestore_pending_reboot_body">%1$s is set. Some apps keep the previous style until you reboot.</string>
+    <string name="themestore_pending_systemui_title">Herstart SystemUI om te voltooien</string>
+    <string name="themestore_on_device_section">On this device</string>
+    <string name="themestore_available_section">Available to download</string>
+    <string name="themestore_all_installed">Every style from the theme repository is already on this device.</string>
+    <string name="themestore_downloading">Downloading %1$s…</string>
+    <string name="themestore_removing">Removing %1$s…</string>
+    <string name="themestore_update_available">Update available</string>
+    <string name="themestore_install_message">The style stays installed on the device, so you can switch back to it any time without downloading it again.</string>
+    <string name="themestore_install_apply">Install and apply</string>
+    <string name="themestore_install_only">Install, apply later</string>
+    <string name="themestore_remove_title">Remove %1$s?</string>
+    <string name="themestore_remove_message">This uninstalls the style. If it is in use, the default comes back. You can download it again at any time.</string>
+    <string name="themestore_download_failed">Couldn\'t download this style. Check your connection and try again.</string>
+    <string name="themestore_install_failed">Couldn\'t install this style.</string>
+    <string name="themestore_apply_failed">Couldn\'t apply this style.</string>
+    <string name="themestore_remove_failed">Couldn\'t remove this style.</string>
+    <string name="themestore_catalog_error">Couldn\'t load the styles. Check your connection.</string>
+    <!-- Fonts -->
+    <string name="themestore_font_title">Lettertype</string>
+    <string name="themestore_font_add">Lettertype toevoegen</string>
+    <string name="themestore_font_apply_failed">Kon lettertype niet toepassen</string>
+    <string name="themestore_font_invalid_file">Ongeldig lettertype bestand</string>
+    <string name="themestore_font_preview_quote">The quick brown fox jumps over the lazy dog.</string>
+    <string name="themestore_font_sample_glyphs">Aa</string>
+    <string name="themestore_font_sample_short">The quick brown fox</string>
+    <string name="themestore_font_sample_alphabet">ABCDEFGHIJKLM abcdefghijklm</string>
+    <string name="themestore_font_current">Huidig lettertype</string>
+    <string name="themestore_font_system_section">Systeem lettertypen</string>
+    <string name="themestore_font_custom_section">Aangepaste lettertypen</string>
+    <string name="themestore_font_replace_custom">Installeer een ander lettertype</string>
+    <string name="themestore_font_reading">Lees lettertype bestand ...</string>
+    <string name="themestore_font_install_failed">Kon lettertype niet installeren (fout %1$d)</string>
+    <string name="themestore_font_apply_systemui_message">Apps schakelen meteen naar %1$s. De statusbalk, vergrendelingsscherm en snelle instellingen schakelen na een herstart van de SysteemUI.</string>
+    <string name="themestore_font_apply_reboot_message">Dit verwijdert je aangepaste lettertype en schakelt over naar %1$s. Een herstart is nodig voordat elke app het nieuwe lettertype gebruikt.</string>
+    <string name="themestore_font_install_message">Dit lettertype wordt gebruikt voor systeem- en app-tekst totdat u een ander lettertype kiest. Alleen de stijl van dit bestand is geïnstalleerd, dus dikgedrukte en cursieve tekst wordt hierdoor gegenereerd. De lettertype stijl is weer ingesteld op standaard en een herstart is nodig om deze overal toe te passen.</string>
+    <string name="themestore_font_pending_systemui_body">%1$s is ingesteld. De statusbalk, vergrendelingsscherm en snelle instellingen houden het vorige lettertype bij tot de SysteemUI opnieuw opstart.</string>
+    <string name="themestore_font_footer">Tekenstijlen van het systeem worden hierboven weergegeven. Om je eigen lettertype te gebruiken, tik je op het toevoegen en kies een .ttf of .otf bestand van maximaal 64 MB. U kunt ook een via Google lettertypen downloaden via Online lettertypen. Een aangepast lettertype wordt gebruikt voor alle systeem- en app-tekst die de standaard lettertypen van de UI gebruikt.</string>
+    <string name="themestore_font_error_title">Kan lettertype niet wijzigen</string>
+    <string name="themestore_font_error_updater_disabled">Aangepaste lettertypen zijn niet beschikbaar op dit apparaat. Ze hebben ondersteuning nodig in de kernel en op de data-partitie.</string>
+    <string name="themestore_font_error_invalid_file">Dit bestand is geen lettertype dat het systeem kan gebruiken. Alleen OpenType lettertypen (.ttf, .otf) van maximaal 64 MB worden ondersteund.</string>
+    <string name="themestore_font_error_invalid_name">Dit lettertype heeft geen PostScript-naam, dus het systeem kan het niet registreren.</string>
+    <string name="themestore_font_error_downgrading">Het systeem heeft al een nieuwere versie van dit lettertje.</string>
+    <string name="themestore_font_error_verification">Het systeem kon het lettertypebestand niet beschermen met omheindheid, het is dus niet geïnstalleerd.</string>
+    <string name="themestore_font_error_storage">Het systeem kan het lettertype niet opslaan. Controleer of er gratis opslag is en probeer het opnieuw.</string>
+    <!-- Online fonts (Google Fonts) -->
+    <string name="themestore_online_fonts_title">Online lettertypen</string>
+    <string name="themestore_online_fonts_browse">Blader door Google Fonts</string>
+    <string name="themestore_online_fonts_browse_summary">Ontdek 1.800+ gratis lettertypen van Google en geef je telefoon een hele nieuwe look</string>
+    <string name="themestore_online_fonts_search">Zoek Fonts</string>
+    <string name="themestore_online_fonts_sort_name">A-Z</string>
+    <string name="themestore_online_fonts_category_sans">Sans serif</string>
+    <string name="themestore_online_fonts_category_serif">Serif</string>
+    <string name="themestore_online_fonts_category_display">Weergave</string>
+    <string name="themestore_online_fonts_category_handwriting">Handschrift</string>
+    <string name="themestore_online_fonts_category_mono">Monospace</string>
+    <plurals name="themestore_online_fonts_styles">
+        <item quantity="one">%d stijl</item>
+        <item quantity="other">%d stijlen</item>
+    </plurals>
+    <string name="themestore_online_fonts_empty_title">Geen lettertypen gevonden</string>
+    <string name="themestore_online_fonts_empty_body">Probeer een andere naam of categorie.</string>
+    <string name="themestore_online_fonts_downloading_progress">Downloaden… %1$d%%</string>
+    <string name="themestore_online_fonts_download_failed">Kan deze stijl niet downloaden.</string>
+    <string name="themestore_online_fonts_footer">Lettertypen komen van Google Fonts en zijn gratis te gebruiken. Tik op een lettertype om het volledig te bekijken voordat u het installeert, of download het om het later te installeren. Gedownloade lettertypen worden als eerste vermeld en werken zonder verbinding. Alleen de gekozen stijl is geïnstalleerd en een herstart is nodig om het overal toe te passen.</string>
+    <string name="themestore_online_fonts_offline">U bent offline. Laat uw gedownloade lettertypen zien.</string>
+    <string name="themestore_font_weight_thin">Dun</string>
+    <string name="themestore_font_weight_extra_light">Extra licht</string>
+    <string name="themestore_font_weight_light">Licht</string>
+    <string name="themestore_font_weight_regular">Normaal</string>
+    <string name="themestore_font_weight_medium">Medium</string>
+    <string name="themestore_font_weight_semi_bold">Semi vet</string>
+    <string name="themestore_font_weight_bold">Vetgedrukt</string>
+    <string name="themestore_font_weight_extra_bold">Extra vet</string>
+    <string name="themestore_font_weight_black">Zwart</string>
+    <string name="themestore_font_variant_italic">Cursief</string>
+    <string name="themestore_font_variant_weight_italic">%1$s italic</string>
+    <string name="themestore_font_overlay_reset_failed">Aangepast lettertype geïnstalleerd, maar de lettertype stijl kon niet worden teruggezet naar de standaard</string>
+    <!-- System emoji -->
+    <string name="themestore_emoji_title">Systeem emoji</string>
+    <string name="themestore_emoji_presets_section">Emoji styles</string>
+    <string name="themestore_emoji_downloading">Downloaden %1$s… %2$d%%</string>
+    <string name="themestore_emoji_download_only">Download, pas later toe</string>
+    <string name="themestore_emoji_error_download">Kan de emoji lettertype niet downloaden. Controleer je verbinding en probeer het opnieuw.</string>
+    <string name="themestore_emoji_error_checksum">Het gedownloade emoji lettertype komt niet overeen met het verwachte bestand. Probeer het later opnieuw.</string>
+    <string name="themestore_emoji_custom_section">Aangepaste emoji</string>
+    <string name="themestore_emoji_replace_custom">Installeer een ander emoji lettertype</string>
+    <string name="themestore_emoji_current">Huidige emoji</string>
+    <string name="themestore_emoji_add">Kies eigen emoji lettertype</string>
+    <string name="themestore_emoji_removing">Verwijderen van emoji...</string>
+    <string name="themestore_emoji_updating_apps">Updaten van emoji in apps…</string>
+    <string name="themestore_emoji_install_message">Deze emoji vervangen de systeem emoji in elke app die het systeem lettertype gebruikt. Herstart nu de SysteemUI en sluit alle actieve apps zodat ze de nieuwe emoji oppakken. Als u later herstart, schakelt elke app de volgende keer wanneer hij begint.</string>
+    <string name="themestore_emoji_remove_title">Aangepaste emoji verwijderen?</string>
+    <string name="themestore_emoji_remove_message">De systeememoji komt terug zodra SysteemUI en apps opnieuw opstarten. Herstarten sluit nu alle actieve apps. Emoji-lettertypen die worden gekopieerd naar apps worden verwijderd, zodat de apps hun eigen apps opnieuw ophalen en beïnvloede apps gedwongen worden gestopt.</string>
+    <string name="themestore_emoji_pending_systemui_body">%1$s emoji is ingesteld. SysteemUI en actieve apps houden de vorige emoji bij totdat ze opnieuw opstarten. Herstart sluit alle actieve apps.</string>
+    <string name="themestore_emoji_apps_section">Apps van derden</string>
+    <string name="themestore_emoji_apps_summary">Sommige apps verzenden of downloaden hun eigen emoji (Facebook, Messenger en apps met behulp van Google\'s downloadbare emoji). Door ze te resetten kopieert ze je emoji lettertype over hun zelf.</string>
+    <string name="themestore_emoji_apps_reset">Apps van derden resetten</string>
+    <string name="themestore_emoji_apps_confirm">Dit kopieert je emoji lettertype op elk emoji lettertype dat is opgeslagen in app-gegevens, voorkomt dat Facebook en Messenger hun eigen downloaden wis de caches van die apps en het bord en schakelt de Google Play services font provider uit. Betreffende apps worden geforceerd gestopt. Voer het opnieuw uit na het bijwerken van deze apps.</string>
+    <string name="themestore_emoji_apps_restore_summary">Als apps zoals Gboard, Facebook of Messenger nog steeds emoji tonen uit een lettertype dat je hebt verwijderd, terugzetten ervan verwijdert de gekopieerde emoji lettertypen, zodat elke app zijn eigen emoji weer ophaalt.</string>
+    <string name="themestore_emoji_apps_restore">Apps van derden herstellen</string>
+    <string name="themestore_emoji_apps_restore_confirm">Dit verwijdert elk lettertype emoji dat is opgeslagen in app-gegevens, laat Facebook en Messenger hun eigen lettertype opnieuw downloaden. verwijdert de caches van die apps en Gboard, en zet de Google Play services lettertype provider weer aan. Betreffende apps worden geforceerd gestopt.</string>
+    <string name="themestore_emoji_apps_restored">Apps die een gekopieerd emoji lettertype hadden ophalen nu hun eigen lettertype opnieuw.</string>
+    <plurals name="themestore_emoji_apps_done">
+        <item quantity="one">Vervangen %1$d emoji lettertype in app data. Apps die downloadbare emoji gebruiken, vallen nu terug op de emoji van het systeem.</item>
+        <item quantity="other">Vervangen %1$d emoji lettertypen in app data. Apps die downloadbare emoji gebruiken, vallen nu terug op de emoji van het systeem.</item>
+    </plurals>
+    <string name="themestore_emoji_footer">Emoji stijlen worden gedownload van crDroid\'s thema repository en op het apparaat bewaard, zodat je kan schakelen tussen deze stijlen zonder opnieuw te downloaden. U kunt ook uw eigen toevoegen . tf emoji lettertype van maximaal 128 MB, bijvoorbeeld van een emoji Magisk module (system/fonts/NotoColorEmoji. tf). Elke emoji die een lettertype bevat komt nog steeds niet uit de systeem emoji.</string>
+    <string name="themestore_emoji_error_title">Kan de emoji niet wijzigen</string>
+    <string name="themestore_emoji_error_invalid_file">Dit bestand is geen emoji lettertype dat het systeem kan gebruiken. Kies een .ttf lettertype van maximaal 128 MB dat kleuremoji bevat.</string>
+    <string name="themestore_emoji_error_not_installed">Installeer eerst een eigen emoji lettertype.</string>
+    <string name="themestore_emoji_error_generic">Kan de emoji niet wijzigen (fout %1$d)</string>
+    <!-- Clock style -->
+    <string name="themestore_clock_title">Aangepaste klok stijl</string>
+    <string name="themestore_clock_swipe_hint">Veeg naar links of rechts om klokstijlen te bekijken</string>
+    <string name="themestore_clock_browse_all">Blader door alle klokken</string>
+    <string name="themestore_clock_applied"><xliff:g id="clock_name" example="OnePlus Clock">%1$s</xliff:g> toegepast</string>
+    <string name="themestore_clock_font_title">Klok lettertype</string>
+    <string name="themestore_clock_color_mode_title">Aangepaste klok kleurmodus</string>
+    <string name="themestore_clock_opacity_title">Aangepaste klok doorzichtigheid</string>
+    <string name="themestore_clock_opacity_summary">Pas de transparantie van aangepaste klokstijl aan</string>
+    <string name="themestore_clock_size_title">Grootte klok</string>
+    <string name="themestore_clock_size_summary">Schaal de vergrendelscherm klok</string>
+    <string name="themestore_clock_dynamic_size_title">Dynamische klok grootte</string>
+    <string name="themestore_clock_dynamic_size_summary">Vergroot de klok wanneer er geen meldingen of media op het vergrendelscherm zijn. Zeer grote klok stijlen houden hun grootte</string>
+    <string name="themestore_clock_margin_top_title">Aangepaste klok hoogte</string>
+    <string name="themestore_clock_margin_top_summary">Pas de hoogte van aangepaste klok stijl aan</string>
+    <string name="themestore_clock_aod_anim_title">Aangepaste AOD klok animatie</string>
+    <string name="themestore_clock_aod_anim_summary">AOD animatie instellen voor aangepaste klok stijl</string>
+    <string name="themestore_clock_footer">Aangepaste klok stijl vervangt AOSP klok stijlen met aangepaste klokken. Smartspace zal worden uitgeschakeld. U kunt aangepaste weer inschakelen en gebruiken.</string>
+    <!-- Color picker -->
+    <string name="themestore_color_picker_title">Selecteer kleur</string>
+    <string name="themestore_color_picker_hex_rgb">Hex (#RRGGBB)</string>
+    <string name="themestore_color_picker_hex_invalid">Voer een geldige hex kleur in</string>
+    <string name="themestore_color_picker_presets">Voorkeursinstellingen</string>
+    <string name="themestore_color_picker_reset">Terugzetten naar standaard</string>
+    <!-- Signal icons -->
+    <string name="themestore_signal_title">Signaal pictogram stijl</string>
+    <string name="themestore_signal_current">Current signal icons</string>
+    <string name="themestore_signal_footer">Signal icon styles change the mobile network bars in the status bar and quick settings. They come from crDroid\'s theme repository: install one right away, or download it to install later without a connection. Touch and hold an installed style to remove it.</string>
+    <!-- Wi-Fi icons -->
+    <string name="themestore_wifi_title">WiFi pictogram stijl</string>
+    <string name="themestore_wifi_current">Current Wi-Fi icons</string>
+    <string name="themestore_wifi_footer">Wi-Fi icon styles change the Wi-Fi signal icons in the status bar and quick settings. They come from crDroid\'s theme repository: install one right away, or download it to install later without a connection. Touch and hold an installed style to remove it.</string>
+    <!-- Icon packs -->
+    <string name="themestore_iconpack_title">Pictogrammenpakket</string>
+    <string name="themestore_iconpack_current">Current icon pack</string>
+    <string name="themestore_iconpack_footer">Icon packs change the system icons in quick settings, the status bar and Settings. They come from crDroid\'s theme repository: install one right away, or download it to install later without a connection. Touch and hold an installed pack to remove it.</string>
+    <!-- Battery styles -->
+    <string name="themestore_battery_title">Battery icon theme</string>
+    <string name="themestore_battery_current">Current battery icon</string>
+    <string name="themestore_battery_footer">Battery icon themes redraw the status bar battery icon. While one is applied, it replaces the battery style chosen in the status bar settings. They come from crDroid\'s theme repository: install one right away, or download it to install later without a connection. Touch and hold an installed theme to remove it.</string>
+    <!-- Charging animations -->
+    <string name="themestore_charging_title">Oplaad animatie</string>
+    <string name="themestore_charging_current">Current charging animation</string>
+    <string name="themestore_charging_footer">Charging animations play when the device is plugged in. They come from crDroid\'s theme repository: install one right away, or download it to install later without a connection. Touch and hold an installed animation to remove it.</string>
+    <!-- Back gestures -->
+    <string name="themestore_backgesture_title">Back gesture arrow style</string>
+    <string name="themestore_backgesture_current">Current arrow style</string>
+    <string name="themestore_backgesture_footer">Arrow styles change the arrow shown while swiping back from the screen edge. They come from crDroid\'s theme repository: install one right away, or download it to install later without a connection. Touch and hold an installed style to remove it.</string>
+</resources>
