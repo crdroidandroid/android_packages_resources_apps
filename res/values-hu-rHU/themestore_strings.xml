@@ -24,32 +24,32 @@
     <string name="themestore_remove_restart_now">Eltávolítás és újraindítás</string>
     <string name="themestore_remove_restart_later">Eltávolítás, újraindítás később</string>
     <string name="themestore_pending_reboot_title">Az újraindítás befejezi a folyamatot</string>
-    <string name="themestore_pending_reboot_body">%1$s is set. Some apps keep the previous style until you reboot.</string>
+    <string name="themestore_pending_reboot_body">A(z) %1$s be van állítva. Egyes alkalmazások az újraindításig megtartják az előző stílust.</string>
     <string name="themestore_pending_systemui_title">A befejezéshez indítsd újra a Rendszert</string>
-    <string name="themestore_on_device_section">On this device</string>
-    <string name="themestore_available_section">Available to download</string>
-    <string name="themestore_all_installed">Every style from the theme repository is already on this device.</string>
-    <string name="themestore_downloading">Downloading %1$s…</string>
-    <string name="themestore_removing">Removing %1$s…</string>
-    <string name="themestore_update_available">Update available</string>
-    <string name="themestore_install_message">The style stays installed on the device, so you can switch back to it any time without downloading it again.</string>
-    <string name="themestore_install_apply">Install and apply</string>
-    <string name="themestore_install_only">Install, apply later</string>
-    <string name="themestore_remove_title">Remove %1$s?</string>
-    <string name="themestore_remove_message">This uninstalls the style. If it is in use, the default comes back. You can download it again at any time.</string>
-    <string name="themestore_download_failed">Couldn\'t download this style. Check your connection and try again.</string>
-    <string name="themestore_install_failed">Couldn\'t install this style.</string>
-    <string name="themestore_apply_failed">Couldn\'t apply this style.</string>
-    <string name="themestore_remove_failed">Couldn\'t remove this style.</string>
-    <string name="themestore_catalog_error">Couldn\'t load the styles. Check your connection.</string>
+    <string name="themestore_on_device_section">Ezen az eszközön</string>
+    <string name="themestore_available_section">Letölthető</string>
+    <string name="themestore_all_installed">A tématárolóból származó összes stílus már megtalálható ezen az eszközön.</string>
+    <string name="themestore_downloading">%1$s letöltése…</string>
+    <string name="themestore_removing">%1$s eltávolítása…</string>
+    <string name="themestore_update_available">Frissítés érhető el</string>
+    <string name="themestore_install_message">A stílus megmarad az eszközön, így bármikor visszaválthatsz rá anélkül, hogy újra le kellene töltened.</string>
+    <string name="themestore_install_apply">Telepítés és alkalmazás</string>
+    <string name="themestore_install_only">Telepítés, alkalmazás később</string>
+    <string name="themestore_remove_title">Eltávolítja a(z) %1$s stílust?</string>
+    <string name="themestore_remove_message">Ez eltávolítja a stílust. Ha éppen használatban van, az alapértelmezett stílus lép a helyébe. Bármikor újra letöltheti.</string>
+    <string name="themestore_download_failed">Nem sikerült letölteni ezt a stílust. Ellenőrizze a kapcsolatot, majd próbálja újra.</string>
+    <string name="themestore_install_failed">Nem sikerült telepíteni ezt a stílust.</string>
+    <string name="themestore_apply_failed">Nem sikerült alkalmazni ezt a stílust.</string>
+    <string name="themestore_remove_failed">Nem sikerült eltávolítani ezt a stílust.</string>
+    <string name="themestore_catalog_error">Nem sikerült betölteni a stílusokat. Ellenőrizze a kapcsolatot.</string>
     <!-- Fonts -->
     <string name="themestore_font_title">Betűstílus</string>
     <string name="themestore_font_add">Betűtípus hozzáadása</string>
     <string name="themestore_font_apply_failed">Nem sikerült beállítani a betűkészletet</string>
     <string name="themestore_font_invalid_file">Hibás betűkészlet-fájl</string>
-    <string name="themestore_font_preview_quote">The quick brown fox jumps over the lazy dog.</string>
+    <string name="themestore_font_preview_quote">Egy hűtlen vejét fülöncsípő, dühös mexikói úr Wesselényinél mázol Quitóban.</string>
     <string name="themestore_font_sample_glyphs">Aa</string>
-    <string name="themestore_font_sample_short">The quick brown fox</string>
+    <string name="themestore_font_sample_short">Árvíztűrő tükörfúrógép</string>
     <string name="themestore_font_sample_alphabet">ABCDEFGHIJKLM abcdefghijklm</string>
     <string name="themestore_font_current">Jelenlegi betűtípus</string>
     <string name="themestore_font_system_section">Rendszer betűtípusok</string>
@@ -162,11 +162,11 @@
     <string name="themestore_color_picker_reset">Visszaállítás alaphelyzetbe</string>
     <!-- Signal icons -->
     <string name="themestore_signal_title">Térerőkijelzési-stílus</string>
-    <string name="themestore_signal_current">Current signal icons</string>
-    <string name="themestore_signal_footer">Signal icon styles change the mobile network bars in the status bar and quick settings. They come from crDroid\'s theme repository: install one right away, or download it to install later without a connection. Touch and hold an installed style to remove it.</string>
+    <string name="themestore_signal_current">Jelenlegi térerő ikonok</string>
+    <string name="themestore_signal_footer">A térerőikon-stílusok az állapotsorban és a gyorsbeállításokban megjelenő mobilhálózati térerőjelzőket módosítják. Ezek a crDroid tématárából származnak: telepíthet egyet azonnal, vagy letöltheti, hogy később – akár internetkapcsolat nélkül – telepítse. A már telepített stílusokat hosszan megérintve távolíthatja el.</string>
     <!-- Wi-Fi icons -->
     <string name="themestore_wifi_title">WiFi-jelerősség-stílus</string>
-    <string name="themestore_wifi_current">Current Wi-Fi icons</string>
+    <string name="themestore_wifi_current">Jelenlegi Wi-Fi ikonok</string>
     <string name="themestore_wifi_footer">Wi-Fi icon styles change the Wi-Fi signal icons in the status bar and quick settings. They come from crDroid\'s theme repository: install one right away, or download it to install later without a connection. Touch and hold an installed style to remove it.</string>
     <!-- Icon packs -->
     <string name="themestore_iconpack_title">Ikoncsomag</string>
