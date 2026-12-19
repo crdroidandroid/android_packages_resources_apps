@@ -1,0 +1,185 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: crDroid Android Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <!-- Common -->
+    <string name="themestore_download_only">Download, install later</string>
+    <string name="themestore_download_done">%1$s selesai diunduh</string>
+    <string name="themestore_download_deleted">%1$s deleted</string>
+    <string name="themestore_download_size">Download · %1$s</string>
+    <string name="themestore_downloaded_size">Diunduh · %1$s</string>
+    <string name="themestore_applying">Menerapkan %1$s…</string>
+    <string name="themestore_installing">Installing %1$s…</string>
+    <string name="themestore_apply_restart_later">Terapkan, mulai ulang nanti</string>
+    <string name="themestore_apply_reboot_now">Terapkan dan mulai ulang perangkat</string>
+    <string name="themestore_apply_reboot_later">Terapkan, mulai ulang perangkat nanti</string>
+    <string name="themestore_apply_restart_systemui_now">Terapkan dan mulai ulang SystemUI</string>
+    <string name="themestore_apply_restart_now">Terapkan dan mulai ulang</string>
+    <string name="themestore_install_reboot_now">Pasang dan mulai ulang perangkat</string>
+    <string name="themestore_install_reboot_later">Pasang, mulai ulang perangkat nanti</string>
+    <string name="themestore_install_restart_now">Pasang dan mulai ulang</string>
+    <string name="themestore_install_restart_later">Pasang, mulai ulang nanti</string>
+    <string name="themestore_remove_restart_now">Hapus dan mulai ulang</string>
+    <string name="themestore_remove_restart_later">Hapus, mulai ulang nanti</string>
+    <string name="themestore_pending_reboot_title">Mulai ulang untuk menyelesaikan</string>
+    <string name="themestore_pending_reboot_body">%1$s is set. Some apps keep the previous style until you reboot.</string>
+    <string name="themestore_pending_systemui_title">Mulai ulang SystemUI untuk menyelesaikan</string>
+    <string name="themestore_on_device_section">On this device</string>
+    <string name="themestore_available_section">Available to download</string>
+    <string name="themestore_all_installed">Every style from the theme repository is already on this device.</string>
+    <string name="themestore_downloading">Downloading %1$s…</string>
+    <string name="themestore_removing">Removing %1$s…</string>
+    <string name="themestore_update_available">Update available</string>
+    <string name="themestore_install_message">The style stays installed on the device, so you can switch back to it any time without downloading it again.</string>
+    <string name="themestore_install_apply">Install and apply</string>
+    <string name="themestore_install_only">Install, apply later</string>
+    <string name="themestore_remove_title">Remove %1$s?</string>
+    <string name="themestore_remove_message">This uninstalls the style. If it is in use, the default comes back. You can download it again at any time.</string>
+    <string name="themestore_download_failed">Couldn\'t download this style. Check your connection and try again.</string>
+    <string name="themestore_install_failed">Couldn\'t install this style.</string>
+    <string name="themestore_apply_failed">Couldn\'t apply this style.</string>
+    <string name="themestore_remove_failed">Couldn\'t remove this style.</string>
+    <string name="themestore_catalog_error">Couldn\'t load the styles. Check your connection.</string>
+    <!-- Fonts -->
+    <string name="themestore_font_title">Gaya font</string>
+    <string name="themestore_font_add">Tambahkan font</string>
+    <string name="themestore_font_apply_failed">Gagal menerapkan font</string>
+    <string name="themestore_font_invalid_file">File font tidak valid</string>
+    <string name="themestore_font_preview_quote">The quick brown fox jumps over the lazy dog.</string>
+    <string name="themestore_font_sample_glyphs">Aa</string>
+    <string name="themestore_font_sample_short">The quick brown fox</string>
+    <string name="themestore_font_sample_alphabet">ABCDEFGHIJKLM abcdefghijklm</string>
+    <string name="themestore_font_current">Font saat ini</string>
+    <string name="themestore_font_system_section">Font sistem</string>
+    <string name="themestore_font_custom_section">Font kustom</string>
+    <string name="themestore_font_replace_custom">Pasang font lain</string>
+    <string name="themestore_font_reading">Membaca file font…</string>
+    <string name="themestore_font_install_failed">Gagal memasang font (kesalahan %1$d)</string>
+    <string name="themestore_font_apply_systemui_message">Aplikasi langsung beralih ke %1$s. Bilah status, layar kunci, dan Setelan Cepat akan ikut berubah setelah SystemUI dimulai ulang.</string>
+    <string name="themestore_font_apply_reboot_message">Font kustom akan dihapus dan sistem beralih ke %1$s. Perangkat perlu dimulai ulang agar semua aplikasi menggunakan font baru.</string>
+    <string name="themestore_font_install_message">Font ini akan digunakan untuk teks sistem dan aplikasi sampai kamu memilih font lain. Hanya gaya dari file ini yang dipasang, jadi teks tebal dan miring akan dibuat dari font tersebut. Gaya font akan dikembalikan ke Bawaan. Mulai ulang perangkat diperlukan agar perubahan diterapkan di semua bagian.</string>
+    <string name="themestore_font_pending_systemui_body">%1$s sudah dipilih. Bilah status, layar kunci, dan Setelan Cepat masih menggunakan font sebelumnya sampai SystemUI dimulai ulang.</string>
+    <string name="themestore_font_footer">Font styles provided by the system are listed above. To use your own, tap Add font and choose a .ttf or .otf file of up to 64 MB. You can also download one from Google Fonts under Online fonts. A custom font is used for all system and app text that uses the standard UI fonts.</string>
+    <string name="themestore_font_error_title">Tidak dapat mengubah font</string>
+    <string name="themestore_font_error_updater_disabled">Font kustom tidak tersedia di perangkat ini. Fitur ini memerlukan dukungan fs-verity pada kernel dan partisi data.</string>
+    <string name="themestore_font_error_invalid_file">File ini bukan font yang didukung sistem. Hanya font OpenType (.ttf, .otf) dengan ukuran maksimal 64 MB yang didukung.</string>
+    <string name="themestore_font_error_invalid_name">Font ini tidak memiliki nama PostScript, sehingga sistem tidak dapat mendaftarkannya.</string>
+    <string name="themestore_font_error_downgrading">Sistem sudah memiliki versi font yang lebih baru.</string>
+    <string name="themestore_font_error_verification">Sistem tidak dapat melindungi file font dengan fs-verity, sehingga font tidak dipasang.</string>
+    <string name="themestore_font_error_storage">Sistem tidak dapat menyimpan font. Pastikan ruang penyimpanan masih tersedia, lalu coba lagi.</string>
+    <!-- Online fonts (Google Fonts) -->
+    <string name="themestore_online_fonts_title">Online fonts</string>
+    <string name="themestore_online_fonts_browse">Browse Google Fonts</string>
+    <string name="themestore_online_fonts_browse_summary">Explore 1,800+ free fonts from Google and give your phone a whole new look</string>
+    <string name="themestore_online_fonts_search">Search fonts</string>
+    <string name="themestore_online_fonts_sort_name">A–Z</string>
+    <string name="themestore_online_fonts_category_sans">Sans serif</string>
+    <string name="themestore_online_fonts_category_serif">Serif</string>
+    <string name="themestore_online_fonts_category_display">Tampilan</string>
+    <string name="themestore_online_fonts_category_handwriting">Handwriting</string>
+    <string name="themestore_online_fonts_category_mono">Monospace</string>
+    <plurals name="themestore_online_fonts_styles">
+        <item quantity="other">%d styles</item>
+    </plurals>
+    <string name="themestore_online_fonts_empty_title">No fonts found</string>
+    <string name="themestore_online_fonts_empty_body">Try another name or category.</string>
+    <string name="themestore_online_fonts_downloading_progress">Downloading… %1$d%%</string>
+    <string name="themestore_online_fonts_download_failed">Couldn\'t download this style.</string>
+    <string name="themestore_online_fonts_footer">Fonts come from Google Fonts and are free to use. Tap one to see it in full before installing, or download it to install later. Downloaded fonts are listed first and work without a connection. Only the chosen style is installed, and a reboot is needed to apply it everywhere.</string>
+    <string name="themestore_online_fonts_offline">You\'re offline. Showing your downloaded fonts.</string>
+    <string name="themestore_font_weight_thin">Tipis</string>
+    <string name="themestore_font_weight_extra_light">Extra light</string>
+    <string name="themestore_font_weight_light">Terang</string>
+    <string name="themestore_font_weight_regular">Biasa</string>
+    <string name="themestore_font_weight_medium">Sedang</string>
+    <string name="themestore_font_weight_semi_bold">Semi bold</string>
+    <string name="themestore_font_weight_bold">Bold</string>
+    <string name="themestore_font_weight_extra_bold">Extra bold</string>
+    <string name="themestore_font_weight_black">Black</string>
+    <string name="themestore_font_variant_italic">Italic</string>
+    <string name="themestore_font_variant_weight_italic">%1$s italic</string>
+    <string name="themestore_font_overlay_reset_failed">Font kustom berhasil dipasang, tetapi gaya font tidak dapat dikembalikan ke Default</string>
+    <!-- System emoji -->
+    <string name="themestore_emoji_title">System emoji</string>
+    <string name="themestore_emoji_presets_section">Emoji styles</string>
+    <string name="themestore_emoji_downloading">Downloading %1$s… %2$d%%</string>
+    <string name="themestore_emoji_download_only">Unduh, terapkan nanti</string>
+    <string name="themestore_emoji_error_download">Tidak dapat mengunduh font emoji. Periksa koneksi Anda, lalu coba lagi.</string>
+    <string name="themestore_emoji_error_checksum">Font emoji yang diunduh tidak sesuai dengan file yang diharapkan. Coba lagi nanti.</string>
+    <string name="themestore_emoji_custom_section">Emoji kustom</string>
+    <string name="themestore_emoji_replace_custom">Pasang font emoji lain</string>
+    <string name="themestore_emoji_current">Emoji saat ini</string>
+    <string name="themestore_emoji_add">Pilih font emoji kustom</string>
+    <string name="themestore_emoji_removing">Menghapus emoji kustom…</string>
+    <string name="themestore_emoji_updating_apps">Memperbarui emoji di aplikasi…</string>
+    <string name="themestore_emoji_install_message">Emoji ini menggantikan emoji sistem di setiap aplikasi yang menggunakan font sistem. Jika dimulai ulang sekarang, SystemUI akan dimulai ulang dan semua aplikasi yang sedang berjalan akan ditutup agar menggunakan emoji baru. Jika Anda memulai ulang nanti, setiap aplikasi akan beralih saat dibuka kembali.</string>
+    <string name="themestore_emoji_remove_title">Hapus emoji kustom?</string>
+    <string name="themestore_emoji_remove_message">Emoji sistem akan kembali setelah SystemUI dan aplikasi dimulai ulang. Memulai ulang sekarang akan menutup semua aplikasi yang sedang berjalan. Font emoji yang disalin ke aplikasi akan dihapus agar aplikasi tersebut mengunduh fontnya sendiri kembali, lalu aplikasi terkait akan dihentikan paksa.</string>
+    <string name="themestore_emoji_pending_systemui_body">Emoji %1$s telah diterapkan. SystemUI dan aplikasi yang sedang berjalan masih menggunakan emoji sebelumnya hingga dimulai ulang. Memulai ulang akan menutup semua aplikasi yang sedang berjalan.</string>
+    <string name="themestore_emoji_apps_section">Aplikasi pihak ketiga</string>
+    <string name="themestore_emoji_apps_summary">Beberapa aplikasi menyertakan atau mengunduh emoji sendiri (Facebook, Messenger, dan aplikasi yang menggunakan emoji unduhan Google). Mengatur ulang aplikasi tersebut akan menyalin font emoji Anda untuk menggantikan font mereka.</string>
+    <string name="themestore_emoji_apps_reset">Atur ulang aplikasi pihak ketiga</string>
+    <string name="themestore_emoji_apps_confirm">Tindakan ini menyalin font emoji Anda untuk menggantikan semua font emoji yang tersimpan dalam data aplikasi, mencegah Facebook dan Messenger mengunduh font sendiri, menghapus cache aplikasi tersebut dan Gboard, serta menonaktifkan penyedia font Google Play services. Aplikasi yang terdampak akan dihentikan paksa.</string>
+    <string name="themestore_emoji_apps_restore_summary">Jika aplikasi seperti Gboard, Facebook, atau Messenger masih menampilkan emoji dari font yang telah Anda hapus, pemulihan akan menghapus font emoji yang disalin agar setiap aplikasi mengunduh fontnya sendiri kembali.</string>
+    <string name="themestore_emoji_apps_restore">Pulihkan aplikasi pihak ketiga</string>
+    <string name="themestore_emoji_apps_restore_confirm">Tindakan ini menghapus semua font emoji yang tersimpan dalam data aplikasi, memungkinkan Facebook dan Messenger mengunduh font sendiri kembali, menghapus cache aplikasi tersebut dan Gboard, serta mengaktifkan kembali penyedia font Google Play services. Aplikasi yang terdampak akan dihentikan paksa.</string>
+    <string name="themestore_emoji_apps_restored">Aplikasi yang sebelumnya menggunakan font emoji salinan kini mengunduh fontnya sendiri kembali.</string>
+    <plurals name="themestore_emoji_apps_done">
+        <item quantity="other">Replaced %1$d emoji fonts in app data. Apps that use downloadable emoji now fall back to the system emoji.</item>
+    </plurals>
+    <string name="themestore_emoji_footer">Gaya emoji diunduh dari repositori tema crDroid dan disimpan di perangkat sehingga Anda dapat beralih di antaranya tanpa mengunduh ulang. Anda juga dapat menambahkan font emoji .ttf sendiri dengan ukuran maksimal 128 MB, misalnya dari modul emoji Magisk (system/fonts/NotoColorEmoji.ttf).</string>
+    <string name="themestore_emoji_error_title">Tidak dapat mengubah emoji</string>
+    <string name="themestore_emoji_error_invalid_file">File ini bukan font emoji yang dapat digunakan sistem. Pilih font .ttf berukuran maksimal 128 MB yang berisi emoji berwarna.</string>
+    <string name="themestore_emoji_error_not_installed">Pasang font emoji kustom terlebih dahulu.</string>
+    <string name="themestore_emoji_error_generic">Tidak dapat mengubah emoji (kesalahan %1$d)</string>
+    <!-- Clock style -->
+    <string name="themestore_clock_title">Gaya jam kustom</string>
+    <string name="themestore_clock_swipe_hint">Geser ke kiri atau kanan untuk melihat pratinjau gaya jam</string>
+    <string name="themestore_clock_browse_all">Browse All Clocks</string>
+    <string name="themestore_clock_applied"><xliff:g id="clock_name" example="OnePlus Clock">%1$s</xliff:g> applied</string>
+    <string name="themestore_clock_font_title">Gaya huruf jam</string>
+    <string name="themestore_clock_color_mode_title">Mode warna jam kustom</string>
+    <string name="themestore_clock_opacity_title">Opasitas jam kustom</string>
+    <string name="themestore_clock_opacity_summary">Sesuaikan transparansi gaya jam kustom</string>
+    <string name="themestore_clock_size_title">Ukuran jam</string>
+    <string name="themestore_clock_size_summary">Sesuaikan skala jam layar kunci</string>
+    <string name="themestore_clock_dynamic_size_title">Dynamic clock size</string>
+    <string name="themestore_clock_dynamic_size_summary">Enlarge the clock when there are no notifications or media on the lock screen. Very large clock styles keep their size</string>
+    <string name="themestore_clock_margin_top_title">Tinggi jam kustom</string>
+    <string name="themestore_clock_margin_top_summary">Sesuaikan ketinggian gaya jam kustom</string>
+    <string name="themestore_clock_aod_anim_title">Animasi jam AOD kustom</string>
+    <string name="themestore_clock_aod_anim_summary">Atur animasi AOD untuk gaya jam kustom</string>
+    <string name="themestore_clock_footer">Gaya jam kustom menggantikan gaya jam AOSP dengan jam kustom. Ruang pintar akan dinonaktifkan. Anda dapat mengaktifkan dan menggunakan cuaca kustom sebagai gantinya.</string>
+    <!-- Color picker -->
+    <string name="themestore_color_picker_title">Pilih Warna</string>
+    <string name="themestore_color_picker_hex_rgb">Warna heksadesimal (#RRGGBB)</string>
+    <string name="themestore_color_picker_hex_invalid">Masukkan Kode Warna Hex yang Valid</string>
+    <string name="themestore_color_picker_presets">Preset</string>
+    <string name="themestore_color_picker_reset">Atur ulang ke bawaan</string>
+    <!-- Signal icons -->
+    <string name="themestore_signal_title">Gaya ikon sinyal</string>
+    <string name="themestore_signal_current">Current signal icons</string>
+    <string name="themestore_signal_footer">Signal icon styles change the mobile network bars in the status bar and quick settings. They come from crDroid\'s theme repository: install one right away, or download it to install later without a connection. Touch and hold an installed style to remove it.</string>
+    <!-- Wi-Fi icons -->
+    <string name="themestore_wifi_title">Gaya ikon WiFi</string>
+    <string name="themestore_wifi_current">Current Wi-Fi icons</string>
+    <string name="themestore_wifi_footer">Wi-Fi icon styles change the Wi-Fi signal icons in the status bar and quick settings. They come from crDroid\'s theme repository: install one right away, or download it to install later without a connection. Touch and hold an installed style to remove it.</string>
+    <!-- Icon packs -->
+    <string name="themestore_iconpack_title">Paket ikon</string>
+    <string name="themestore_iconpack_current">Current icon pack</string>
+    <string name="themestore_iconpack_footer">Icon packs change the system icons in quick settings, the status bar and Settings. They come from crDroid\'s theme repository: install one right away, or download it to install later without a connection. Touch and hold an installed pack to remove it.</string>
+    <!-- Battery styles -->
+    <string name="themestore_battery_title">Battery icon theme</string>
+    <string name="themestore_battery_current">Current battery icon</string>
+    <string name="themestore_battery_footer">Battery icon themes redraw the status bar battery icon. While one is applied, it replaces the battery style chosen in the status bar settings. They come from crDroid\'s theme repository: install one right away, or download it to install later without a connection. Touch and hold an installed theme to remove it.</string>
+    <!-- Charging animations -->
+    <string name="themestore_charging_title">Animasi pengisian daya</string>
+    <string name="themestore_charging_current">Current charging animation</string>
+    <string name="themestore_charging_footer">Charging animations play when the device is plugged in. They come from crDroid\'s theme repository: install one right away, or download it to install later without a connection. Touch and hold an installed animation to remove it.</string>
+    <!-- Back gestures -->
+    <string name="themestore_backgesture_title">Back gesture arrow style</string>
+    <string name="themestore_backgesture_current">Current arrow style</string>
+    <string name="themestore_backgesture_footer">Arrow styles change the arrow shown while swiping back from the screen edge. They come from crDroid\'s theme repository: install one right away, or download it to install later without a connection. Touch and hold an installed style to remove it.</string>
+</resources>
