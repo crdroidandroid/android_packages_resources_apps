@@ -34,4 +34,23 @@
     <string name="generic_resume">再開</string>
     <string name="generic_stop">停止</string>
     <string name="generic_close">Close</string>
+    <string name="generic_default">デフォルト</string>
+    <string name="generic_selected">選択中</string>
+    <string name="generic_custom">カスタム</string>
+    <string name="generic_replace">置き換え</string>
+    <string name="generic_remove">削除</string>
+    <string name="generic_all">すべて</string>
+    <string name="generic_downloading">ダウンロード中…</string>
+    <string name="generic_downloaded">ダウンロード済み</string>
+    <string name="generic_delete_download">ダウンロードを削除</string>
+    <string name="generic_reset">リセット</string>
+    <string name="generic_restore">復元</string>
+    <string name="generic_clear_search">検索をクリア</string>
+    <string name="generic_reboot_now">今すぐ再起動</string>
+    <string name="generic_restart_systemui">システム UI を再起動</string>
+    <string name="generic_systemui_restarting">システムUIを再起動して変更を適用しています...</string>
+    <string name="generic_apply">適用</string>
+    <string name="generic_select">選択</string>
+    <string name="generic_accent_color">アクセントカラー</string>
+    <string name="generic_custom_color">カスタムカラー</string>
 </resources>
