@@ -34,4 +34,23 @@
     <string name="generic_resume">Resume</string>
     <string name="generic_stop">Stop</string>
     <string name="generic_close">Close</string>
+    <string name="generic_default">За замовчуванням</string>
+    <string name="generic_selected">Обрано</string>
+    <string name="generic_custom">Користувацька</string>
+    <string name="generic_replace">Замінити</string>
+    <string name="generic_remove">Вилучити</string>
+    <string name="generic_all">All</string>
+    <string name="generic_downloading">Downloading…</string>
+    <string name="generic_downloaded">Downloaded</string>
+    <string name="generic_delete_download">Delete download</string>
+    <string name="generic_reset">Скинути</string>
+    <string name="generic_restore">Restore</string>
+    <string name="generic_clear_search">Очистити поле пошуку</string>
+    <string name="generic_reboot_now">Перезавантажити зараз</string>
+    <string name="generic_restart_systemui">Restart SystemUI</string>
+    <string name="generic_systemui_restarting">Перезапуск системного інтерфейсу для застосування змін...</string>
+    <string name="generic_apply">Застосувати</string>
+    <string name="generic_select">Обрати</string>
+    <string name="generic_accent_color">Контрастний колір</string>
+    <string name="generic_custom_color">Власний колір</string>
 </resources>
