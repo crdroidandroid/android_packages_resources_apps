@@ -1,0 +1,189 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: crDroid Android Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <!-- Common -->
+    <string name="themestore_download_only">Descărcaţi, instalaţi mai târziu</string>
+    <string name="themestore_download_done">%1$s descărcat</string>
+    <string name="themestore_download_deleted">%1$s șters</string>
+    <string name="themestore_download_size">Descarcă · %1$s</string>
+    <string name="themestore_downloaded_size">Descărcat · %1$s</string>
+    <string name="themestore_applying">Se aplică %1$s…</string>
+    <string name="themestore_installing">Se instalează %1$s…</string>
+    <string name="themestore_apply_restart_later">Aplică, repornește mai târziu</string>
+    <string name="themestore_apply_reboot_now">Aplicați și reporniți</string>
+    <string name="themestore_apply_reboot_later">Aplică, restartează mai târziu</string>
+    <string name="themestore_apply_restart_systemui_now">Aplicați și reporniți UI sistem</string>
+    <string name="themestore_apply_restart_now">Aplică și repornește</string>
+    <string name="themestore_install_reboot_now">Instaleaza si restarteaza</string>
+    <string name="themestore_install_reboot_later">Instalează, restartează mai târziu</string>
+    <string name="themestore_install_restart_now">Instalează și repornește</string>
+    <string name="themestore_install_restart_later">Instalare, repornește mai târziu</string>
+    <string name="themestore_remove_restart_now">Elimină și repornește</string>
+    <string name="themestore_remove_restart_later">Elimină, repornește mai târziu</string>
+    <string name="themestore_pending_reboot_title">Reporniți pentru a termina</string>
+    <string name="themestore_pending_reboot_body">%1$s is set. Some apps keep the previous style until you reboot.</string>
+    <string name="themestore_pending_systemui_title">Reporniți SystemUI pentru a termina</string>
+    <string name="themestore_on_device_section">On this device</string>
+    <string name="themestore_available_section">Available to download</string>
+    <string name="themestore_all_installed">Every style from the theme repository is already on this device.</string>
+    <string name="themestore_downloading">Downloading %1$s…</string>
+    <string name="themestore_removing">Removing %1$s…</string>
+    <string name="themestore_update_available">Update available</string>
+    <string name="themestore_install_message">The style stays installed on the device, so you can switch back to it any time without downloading it again.</string>
+    <string name="themestore_install_apply">Install and apply</string>
+    <string name="themestore_install_only">Install, apply later</string>
+    <string name="themestore_remove_title">Remove %1$s?</string>
+    <string name="themestore_remove_message">This uninstalls the style. If it is in use, the default comes back. You can download it again at any time.</string>
+    <string name="themestore_download_failed">Couldn\'t download this style. Check your connection and try again.</string>
+    <string name="themestore_install_failed">Couldn\'t install this style.</string>
+    <string name="themestore_apply_failed">Couldn\'t apply this style.</string>
+    <string name="themestore_remove_failed">Couldn\'t remove this style.</string>
+    <string name="themestore_catalog_error">Couldn\'t load the styles. Check your connection.</string>
+    <!-- Fonts -->
+    <string name="themestore_font_title">Stil font</string>
+    <string name="themestore_font_add">Add font</string>
+    <string name="themestore_font_apply_failed">Fontul nu a putut fi aplicat</string>
+    <string name="themestore_font_invalid_file">Font invalid</string>
+    <string name="themestore_font_preview_quote">The quick brown fox jumps over the lazy dog.</string>
+    <string name="themestore_font_sample_glyphs">Aa</string>
+    <string name="themestore_font_sample_short">The quick brown fox</string>
+    <string name="themestore_font_sample_alphabet">ABCDEFGHIJKLM abcdefghijklm</string>
+    <string name="themestore_font_current">Font curent</string>
+    <string name="themestore_font_system_section">Fonturi de sistem</string>
+    <string name="themestore_font_custom_section">Font personalizat</string>
+    <string name="themestore_font_replace_custom">Instalează un alt font</string>
+    <string name="themestore_font_reading">Citire fișier font…</string>
+    <string name="themestore_font_install_failed">Fontul nu a putut fi instalat (eroare %1$d)</string>
+    <string name="themestore_font_apply_systemui_message">Comutați imediat la %1$s. Bara de stare, ecranul de blocare și comutatorul de setări rapide după repornirea interfeței sistemului.</string>
+    <string name="themestore_font_apply_reboot_message">Acest lucru elimină fontul personalizat și comută la %1$s. Este necesară o repornire înainte ca fiecare aplicație să folosească noul font.</string>
+    <string name="themestore_font_install_message">Acest font este folosit pentru textul sistemului și al aplicației până când alegeți un alt font. Doar stilul acestui fișier este instalat, așa că este generat un text îngroșat și italic. Stilul fontului este setat înapoi la cel implicit și este necesară o repornire pentru a-l aplica oriunde.</string>
+    <string name="themestore_font_pending_systemui_body">%1$s este setat. Bara de stare, ecranul de blocare şi setările rapide păstrează fontul anterior până când SystemUI reporneşte.</string>
+    <string name="themestore_font_footer">Tipurile de fonturi furnizate de sistem sunt enumerate mai sus. Pentru a vă folosi propriul font, apăsați pe Adaugă font și alegeți un fișier .ttf sau .otf de până la 64 MB. De asemenea, poți descărca unul din Fonturile Google sub fonturi online. Un font personalizat este folosit pentru tot textul sistemului și al aplicației care folosește fonturile interfeței standard.</string>
+    <string name="themestore_font_error_title">Fontul nu a putut fi schimbat</string>
+    <string name="themestore_font_error_updater_disabled">Fonturile personalizate nu sunt disponibile pe acest dispozitiv. Ei au nevoie de suport fs-verity în nucleu și pe partiția de date.</string>
+    <string name="themestore_font_error_invalid_file">Acest fișier nu este un font pe care îl poate folosi sistemul. Numai fonturile OpenType (.ttf, .otf) de până la 64 MB sunt suportate.</string>
+    <string name="themestore_font_error_invalid_name">Acest font nu are nume PostScript, astfel încât sistemul nu îl poate înregistra.</string>
+    <string name="themestore_font_error_downgrading">Sistemul are deja o versiune mai nouă a acestui font.</string>
+    <string name="themestore_font_error_verification">Sistemul nu a putut proteja fișierul font cu fs-verity, deci nu a fost instalat.</string>
+    <string name="themestore_font_error_storage">Sistemul nu a putut salva fontul. Verificați dacă există spațiu de stocare gratuit și încercați din nou.</string>
+    <!-- Online fonts (Google Fonts) -->
+    <string name="themestore_online_fonts_title">Fonturi online</string>
+    <string name="themestore_online_fonts_browse">Caută pe Google Fonts</string>
+    <string name="themestore_online_fonts_browse_summary">Explorați 1800+ fonturi gratuite de la Google și oferiți telefonului dvs. un aspect nou</string>
+    <string name="themestore_online_fonts_search">Căutare fonturi</string>
+    <string name="themestore_online_fonts_sort_name">A-Z</string>
+    <string name="themestore_online_fonts_category_sans">Sans serif</string>
+    <string name="themestore_online_fonts_category_serif">Serif</string>
+    <string name="themestore_online_fonts_category_display">Afișaj</string>
+    <string name="themestore_online_fonts_category_handwriting">Scriere de mână</string>
+    <string name="themestore_online_fonts_category_mono">Monospațiat</string>
+    <plurals name="themestore_online_fonts_styles">
+        <item quantity="one">Stil %d</item>
+        <item quantity="few">Stiluri %d</item>
+        <item quantity="other">Stiluri %d</item>
+    </plurals>
+    <string name="themestore_online_fonts_empty_title">Nici un font găsit</string>
+    <string name="themestore_online_fonts_empty_body">Încearcă alt nume sau altă categorie.</string>
+    <string name="themestore_online_fonts_downloading_progress">Se descarcă… %1$d%%</string>
+    <string name="themestore_online_fonts_download_failed">Nu s-a putut descărca acest stil.</string>
+    <string name="themestore_online_fonts_footer">Fonturile provin din Google Fonts și sunt gratuite de utilizat. Atingeți unul pentru a-l vedea complet înainte de a fi instalat sau descărcați-l mai târziu. Fonturile descărcate sunt listate mai întâi și funcționează fără o conexiune. Numai stilul ales este instalat și este necesară o repornire pentru a o aplica peste tot.</string>
+    <string name="themestore_online_fonts_offline">Ești offline. Afișează fonturile descărcate.</string>
+    <string name="themestore_font_weight_thin">Subţire</string>
+    <string name="themestore_font_weight_extra_light">Lumină extra</string>
+    <string name="themestore_font_weight_light">Luminos</string>
+    <string name="themestore_font_weight_regular">Normal</string>
+    <string name="themestore_font_weight_medium">Mediu</string>
+    <string name="themestore_font_weight_semi_bold">Semi îngroșat</string>
+    <string name="themestore_font_weight_bold">Îngroşat</string>
+    <string name="themestore_font_weight_extra_bold">Extra îngroșat</string>
+    <string name="themestore_font_weight_black">Negru</string>
+    <string name="themestore_font_variant_italic">Înclinat</string>
+    <string name="themestore_font_variant_weight_italic">%1$s italic</string>
+    <string name="themestore_font_overlay_reset_failed">Font personalizat instalat, dar stilul fontului nu a putut fi setat înapoi la implicit</string>
+    <!-- System emoji -->
+    <string name="themestore_emoji_title">Emoji de sistem</string>
+    <string name="themestore_emoji_presets_section">Stil emoji</string>
+    <string name="themestore_emoji_downloading">Se descarcă %1$s… %2$d%%</string>
+    <string name="themestore_emoji_download_only">Descărcaţi, aplicaţi mai târziu</string>
+    <string name="themestore_emoji_error_download">Nu s-a putut descărca fontul emoji-ului. Verificați conexiunea și încercați din nou.</string>
+    <string name="themestore_emoji_error_checksum">Fontul descărcat al emoji-urilor nu se potrivește cu fișierul așteptat. Încercați din nou mai târziu.</string>
+    <string name="themestore_emoji_custom_section">Emoji personalizat</string>
+    <string name="themestore_emoji_replace_custom">Instalează alt font emoji</string>
+    <string name="themestore_emoji_current">Emoji curent</string>
+    <string name="themestore_emoji_add">Alege font personalizat pentru emoji</string>
+    <string name="themestore_emoji_removing">Se elimină emoji-urile personalizate…</string>
+    <string name="themestore_emoji_updating_apps">Actualizarea emoji-urilor în aplicațiile…</string>
+    <string name="themestore_emoji_install_message">Aceste emoji înlocuiesc emoji-urile de sistem din fiecare aplicație care folosește fontul sistemului. Reporniți acum interfața de sistem și închideți toate aplicațiile care rulează astfel încât acestea să preia noile emoji. Dacă reporniți mai târziu, fiecare aplicație comută data următoare când se pornește.</string>
+    <string name="themestore_emoji_remove_title">Elimină emoji-uri personalizate?</string>
+    <string name="themestore_emoji_remove_message">Emoji-urile de sistem se întorc după repornirea interfeței de sistem și a aplicațiilor. Reporniți acum toate aplicațiile care rulează. Fonturile emotigramelor copiate în aplicații sunt șterse astfel încât aplicațiile să își preia propriile fonturi din nou, iar aplicațiile afectate să fie oprite forțat.</string>
+    <string name="themestore_emoji_pending_systemui_body">%1$s emoji sunt setate. SystemUI și aplicațiile care rulează mențin emoji-urile anterioare până la repornirea lor. Reporniți toate aplicațiile care rulează.</string>
+    <string name="themestore_emoji_apps_section">Aplicații terțe</string>
+    <string name="themestore_emoji_apps_summary">Unele aplicații livrează sau descarcă propriile lor emoji (Facebook, Messenger și aplicații folosind fișierele descărcabile Google emoji). Resetarea le copiază fontul emoji prin intermediul lor.</string>
+    <string name="themestore_emoji_apps_reset">Resetați aplicațiile terțe</string>
+    <string name="themestore_emoji_apps_confirm">Aceasta copiază fontul tău emoji peste fiecare font emoji stocat în datele aplicației, oprește Facebook și Messenger să își descarce propriul font, curăţă geocutiile acelor aplicaţii şi Gboard, şi dezactivează fontul furnizorului de servicii Google Play. Aplicațiile afectate sunt oprite forțat. Rulează din nou după actualizarea aplicațiilor.</string>
+    <string name="themestore_emoji_apps_restore_summary">Dacă aplicații precum Gboard, Facebook sau Messenger încă mai afișează emoji de la un font eliminat, restaurarea lor șterge fonturile copiate ale emoji-urilor astfel încât fiecare aplicație își preia fonturile din nou.</string>
+    <string name="themestore_emoji_apps_restore">Restabilire aplicații terțe</string>
+    <string name="themestore_emoji_apps_restore_confirm">Acest lucru șterge fiecare font emoji stocat în datele aplicației, permite Facebook și Messenger să descarce din nou, șterge geocutiile acelor aplicații și Gboard, și activează din nou furnizorul de fonturi Google Play. Aplicațiile afectate sunt forțate oprite.</string>
+    <string name="themestore_emoji_apps_restored">Aplicațiile care au copiat fontul emoji acum își iau propriul font din nou.</string>
+    <plurals name="themestore_emoji_apps_done">
+        <item quantity="one">Înlocuiește fontul %1$d emoji în datele aplicației. Aplicațiile care utilizează emoji descărcabile se întorc acum la emoji-ul sistemului.</item>
+        <item quantity="few">Înlocuiește fontul %1$d emoji în datele aplicației. Aplicațiile care utilizează emoji descărcabile se întorc acum la emoji-ul sistemului.</item>
+        <item quantity="other">Înlocuiește fonturile %1$d emoji în datele aplicației. Aplicațiile care folosesc emoji descărcabile se întorc acum la emoji-ul sistemului.</item>
+    </plurals>
+    <string name="themestore_emoji_footer">Modurile emoji sunt descărcate din depozitul de teme crDroid și păstrate pe dispozitiv, astfel încât să puteți trece între ele fără a descărca din nou. Poți de asemenea să adaugi al tău. font tf emoji de până la 128 MB, de exemplu dintr-un modul emoji Magisk (sistem/fonts/NotoColorEmoji. tf). Orice font lipseşte din emoji-ul sistemului.</string>
+    <string name="themestore_emoji_error_title">Nu s-a putut schimba emoji-ul</string>
+    <string name="themestore_emoji_error_invalid_file">Acest fișier nu este un font emoji pe care îl poate folosi sistemul. Alegeți un font .ttf de până la 128 MB care conține culori emoji.</string>
+    <string name="themestore_emoji_error_not_installed">Instalați mai întâi un font personalizat pentru emoji-uri.</string>
+    <string name="themestore_emoji_error_generic">Emoji-ul nu a putut fi schimbat (eroare %1$d)</string>
+    <!-- Clock style -->
+    <string name="themestore_clock_title">Stil de ceas personalizat</string>
+    <string name="themestore_clock_swipe_hint">Glisați la stânga sau la dreapta pentru a previzualiza stilurile ceasului</string>
+    <string name="themestore_clock_browse_all">Răsfoiți toate ceasurile</string>
+    <string name="themestore_clock_applied"><xliff:g id="clock_name" example="OnePlus Clock">%1$s</xliff:g> aplicat</string>
+    <string name="themestore_clock_font_title">Stil font ceas</string>
+    <string name="themestore_clock_color_mode_title">Mod culoare ceas personalizat</string>
+    <string name="themestore_clock_opacity_title">Opacitate ceas personalizată</string>
+    <string name="themestore_clock_opacity_summary">Reglaţi transparenţa stilului de ceas personalizat</string>
+    <string name="themestore_clock_size_title">Dimensiune ceas</string>
+    <string name="themestore_clock_size_summary">Scalează ceasul ecranului de blocare</string>
+    <string name="themestore_clock_dynamic_size_title">Dimensiune ceas dinamic</string>
+    <string name="themestore_clock_dynamic_size_summary">Mărește ceasul atunci când nu există notificări sau fișiere media pe ecranul de blocare. Stilurile foarte mari își păstrează dimensiunea</string>
+    <string name="themestore_clock_margin_top_title">Înălțime ceas personalizată</string>
+    <string name="themestore_clock_margin_top_summary">Reglaţi înălţimea stilului ceasului personalizat</string>
+    <string name="themestore_clock_aod_anim_title">Animație AOD personalizată</string>
+    <string name="themestore_clock_aod_anim_summary">Setați animația AOD pentru stilul de ceas personalizat</string>
+    <string name="themestore_clock_footer">Stilul ceasului personalizat înlocuiește stilurile AOSP cu ceasuri personalizate. Smartspace va fi dezactivat. Poți activa și folosi condiții meteo personalizate.</string>
+    <!-- Color picker -->
+    <string name="themestore_color_picker_title">Selectare culoare</string>
+    <string name="themestore_color_picker_hex_rgb">Hex (#RRGGBB)</string>
+    <string name="themestore_color_picker_hex_invalid">Introduceți o culoare hexazecimală validă</string>
+    <string name="themestore_color_picker_presets">Presetări</string>
+    <string name="themestore_color_picker_reset">Resetare la valori implicite</string>
+    <!-- Signal icons -->
+    <string name="themestore_signal_title">Stil pictogramă semnal</string>
+    <string name="themestore_signal_current">Current signal icons</string>
+    <string name="themestore_signal_footer">Signal icon styles change the mobile network bars in the status bar and quick settings. They come from crDroid\'s theme repository: install one right away, or download it to install later without a connection. Touch and hold an installed style to remove it.</string>
+    <!-- Wi-Fi icons -->
+    <string name="themestore_wifi_title">Stil pictogramă WiFi</string>
+    <string name="themestore_wifi_current">Current Wi-Fi icons</string>
+    <string name="themestore_wifi_footer">Wi-Fi icon styles change the Wi-Fi signal icons in the status bar and quick settings. They come from crDroid\'s theme repository: install one right away, or download it to install later without a connection. Touch and hold an installed style to remove it.</string>
+    <!-- Icon packs -->
+    <string name="themestore_iconpack_title">Pachet de pictograme</string>
+    <string name="themestore_iconpack_current">Current icon pack</string>
+    <string name="themestore_iconpack_footer">Icon packs change the system icons in quick settings, the status bar and Settings. They come from crDroid\'s theme repository: install one right away, or download it to install later without a connection. Touch and hold an installed pack to remove it.</string>
+    <!-- Battery styles -->
+    <string name="themestore_battery_title">Battery icon theme</string>
+    <string name="themestore_battery_current">Current battery icon</string>
+    <string name="themestore_battery_footer">Battery icon themes redraw the status bar battery icon. While one is applied, it replaces the battery style chosen in the status bar settings. They come from crDroid\'s theme repository: install one right away, or download it to install later without a connection. Touch and hold an installed theme to remove it.</string>
+    <!-- Charging animations -->
+    <string name="themestore_charging_title">Animație la încărcare</string>
+    <string name="themestore_charging_current">Current charging animation</string>
+    <string name="themestore_charging_footer">Charging animations play when the device is plugged in. They come from crDroid\'s theme repository: install one right away, or download it to install later without a connection. Touch and hold an installed animation to remove it.</string>
+    <!-- Back gestures -->
+    <string name="themestore_backgesture_title">Back gesture arrow style</string>
+    <string name="themestore_backgesture_current">Current arrow style</string>
+    <string name="themestore_backgesture_footer">Arrow styles change the arrow shown while swiping back from the screen edge. They come from crDroid\'s theme repository: install one right away, or download it to install later without a connection. Touch and hold an installed style to remove it.</string>
+</resources>
