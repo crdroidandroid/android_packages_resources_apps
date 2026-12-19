@@ -34,4 +34,23 @@
     <string name="generic_resume">Resume</string>
     <string name="generic_stop">Stop</string>
     <string name="generic_close">Close</string>
+    <string name="generic_default">Standaard</string>
+    <string name="generic_selected">Geselecteerd</string>
+    <string name="generic_custom">Aangepast</string>
+    <string name="generic_replace">Vervangen</string>
+    <string name="generic_remove">Verwijderen</string>
+    <string name="generic_all">Alles</string>
+    <string name="generic_downloading">Downloaden…</string>
+    <string name="generic_downloaded">Gedownload</string>
+    <string name="generic_delete_download">Download verwijderen</string>
+    <string name="generic_reset">Herstel</string>
+    <string name="generic_restore">Herstellen</string>
+    <string name="generic_clear_search">Wis zoekopdracht</string>
+    <string name="generic_reboot_now">Herstart nu</string>
+    <string name="generic_restart_systemui">SystemUI herstarten</string>
+    <string name="generic_systemui_restarting">SysteemUI opnieuw opstarten om wijzigingen toe te passen...</string>
+    <string name="generic_apply">Toepassen</string>
+    <string name="generic_select">Selecteer</string>
+    <string name="generic_accent_color">Accent kleur</string>
+    <string name="generic_custom_color">Aangepaste kleur</string>
 </resources>
