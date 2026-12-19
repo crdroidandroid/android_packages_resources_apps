@@ -34,4 +34,23 @@
     <string name="generic_resume">Resume</string>
     <string name="generic_stop">Stop</string>
     <string name="generic_close">Close</string>
+    <string name="generic_default">Prestabilit</string>
+    <string name="generic_selected">Selectat</string>
+    <string name="generic_custom">Personalizat</string>
+    <string name="generic_replace">Înlocuiește</string>
+    <string name="generic_remove">Șterge</string>
+    <string name="generic_all">Toate</string>
+    <string name="generic_downloading">Descărcare…</string>
+    <string name="generic_downloaded">Descărcat</string>
+    <string name="generic_delete_download">Șterge descărcări</string>
+    <string name="generic_reset">Reset</string>
+    <string name="generic_restore">Restabilire</string>
+    <string name="generic_clear_search">Ștergeți căutarea</string>
+    <string name="generic_reboot_now">Repornire acum</string>
+    <string name="generic_restart_systemui">Repornire SystemUI</string>
+    <string name="generic_systemui_restarting">Se repornește interfața sistem pentru a aplica modificările...</string>
+    <string name="generic_apply">Aplică</string>
+    <string name="generic_select">Selectați</string>
+    <string name="generic_accent_color">Nuanță culoare</string>
+    <string name="generic_custom_color">Culoare personalizată</string>
 </resources>
