@@ -34,4 +34,23 @@
     <string name="generic_resume">Продолжить</string>
     <string name="generic_stop">Стоп</string>
     <string name="generic_close">Закрыть</string>
+    <string name="generic_default">По умолчанию</string>
+    <string name="generic_selected">Выбран</string>
+    <string name="generic_custom">Свои настройки</string>
+    <string name="generic_replace">Заменить</string>
+    <string name="generic_remove">Удалить</string>
+    <string name="generic_all">Все</string>
+    <string name="generic_downloading">Загрузка…</string>
+    <string name="generic_downloaded">Загружено</string>
+    <string name="generic_delete_download">Удалить загрузку</string>
+    <string name="generic_reset">Сброс</string>
+    <string name="generic_restore">Восстановить</string>
+    <string name="generic_clear_search">Очистить поиск</string>
+    <string name="generic_reboot_now">Перезагрузить</string>
+    <string name="generic_restart_systemui">Перезапустить интерфейс</string>
+    <string name="generic_systemui_restarting">Перезапуск интерфейса, для применения изменений...</string>
+    <string name="generic_apply">Применить</string>
+    <string name="generic_select">Выбрать</string>
+    <string name="generic_accent_color">Цветовой акцент</string>
+    <string name="generic_custom_color">Свой цвет</string>
 </resources>
