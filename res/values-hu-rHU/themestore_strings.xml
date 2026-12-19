@@ -1,0 +1,187 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: crDroid Android Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <!-- Common -->
+    <string name="themestore_download_only">Letöltés, telepítés később</string>
+    <string name="themestore_download_done">%1$s letöltve</string>
+    <string name="themestore_download_deleted">%1$s törölve</string>
+    <string name="themestore_download_size">Letöltés • %1$s</string>
+    <string name="themestore_downloaded_size">%1$s • letöltve</string>
+    <string name="themestore_applying">%1$s beállítása...</string>
+    <string name="themestore_installing">%1$s telepítése…</string>
+    <string name="themestore_apply_restart_later">Alkalmazás, újraindítás később</string>
+    <string name="themestore_apply_reboot_now">Alkalmazás és újraindítás</string>
+    <string name="themestore_apply_reboot_later">Alkalmazás, újraindítás később</string>
+    <string name="themestore_apply_restart_systemui_now">Alkalmazás és a Rendszer újraindítása</string>
+    <string name="themestore_apply_restart_now">Alkalmazás és újraindítás</string>
+    <string name="themestore_install_reboot_now">Telepítés és újraindítás</string>
+    <string name="themestore_install_reboot_later">Telepítés, újraindítás később</string>
+    <string name="themestore_install_restart_now">Telepítés és újraindítás</string>
+    <string name="themestore_install_restart_later">Telepítés, újraindítás később</string>
+    <string name="themestore_remove_restart_now">Eltávolítás és újraindítás</string>
+    <string name="themestore_remove_restart_later">Eltávolítás, újraindítás később</string>
+    <string name="themestore_pending_reboot_title">Az újraindítás befejezi a folyamatot</string>
+    <string name="themestore_pending_reboot_body">%1$s is set. Some apps keep the previous style until you reboot.</string>
+    <string name="themestore_pending_systemui_title">A befejezéshez indítsd újra a Rendszert</string>
+    <string name="themestore_on_device_section">On this device</string>
+    <string name="themestore_available_section">Available to download</string>
+    <string name="themestore_all_installed">Every style from the theme repository is already on this device.</string>
+    <string name="themestore_downloading">Downloading %1$s…</string>
+    <string name="themestore_removing">Removing %1$s…</string>
+    <string name="themestore_update_available">Update available</string>
+    <string name="themestore_install_message">The style stays installed on the device, so you can switch back to it any time without downloading it again.</string>
+    <string name="themestore_install_apply">Install and apply</string>
+    <string name="themestore_install_only">Install, apply later</string>
+    <string name="themestore_remove_title">Remove %1$s?</string>
+    <string name="themestore_remove_message">This uninstalls the style. If it is in use, the default comes back. You can download it again at any time.</string>
+    <string name="themestore_download_failed">Couldn\'t download this style. Check your connection and try again.</string>
+    <string name="themestore_install_failed">Couldn\'t install this style.</string>
+    <string name="themestore_apply_failed">Couldn\'t apply this style.</string>
+    <string name="themestore_remove_failed">Couldn\'t remove this style.</string>
+    <string name="themestore_catalog_error">Couldn\'t load the styles. Check your connection.</string>
+    <!-- Fonts -->
+    <string name="themestore_font_title">Betűstílus</string>
+    <string name="themestore_font_add">Betűtípus hozzáadása</string>
+    <string name="themestore_font_apply_failed">Nem sikerült beállítani a betűkészletet</string>
+    <string name="themestore_font_invalid_file">Hibás betűkészlet-fájl</string>
+    <string name="themestore_font_preview_quote">The quick brown fox jumps over the lazy dog.</string>
+    <string name="themestore_font_sample_glyphs">Aa</string>
+    <string name="themestore_font_sample_short">The quick brown fox</string>
+    <string name="themestore_font_sample_alphabet">ABCDEFGHIJKLM abcdefghijklm</string>
+    <string name="themestore_font_current">Jelenlegi betűtípus</string>
+    <string name="themestore_font_system_section">Rendszer betűtípusok</string>
+    <string name="themestore_font_custom_section">Egyéni betűtípus</string>
+    <string name="themestore_font_replace_custom">Másik betűtípus telepítése</string>
+    <string name="themestore_font_reading">Betűtípusfájl olvasása…</string>
+    <string name="themestore_font_install_failed">Nem sikerült telepíteni a betűtípust (hiba %1$d)</string>
+    <string name="themestore_font_apply_systemui_message">Az alkalmazások azonnal átváltanak a(z) %1$s értékre. Az állapotsor, a lezárási képernyő és a gyorsbeállítások a Rendszer újraindulása után váltanak át.</string>
+    <string name="themestore_font_apply_reboot_message">Ez eltávolítja az egyéni betűtípust, és a helyére a(z) %1$s betűtípust állítja be. Az új betűtípus minden alkalmazásban való használatához újraindítás szükséges.</string>
+    <string name="themestore_font_install_message">Ez a betűtípus szolgál a rendszer és az alkalmazásszövegek megjelenítésére, amíg Ön másikat nem választ. A rendszer csak ezt a fájlstílust telepíti, így a félkövér és dőlt szövegek is ebből képződnek. A betűtípus stílusa visszaáll az alapértelmezettre; a módosítás teljes körű érvényesítéséhez újraindítás szükséges.</string>
+    <string name="themestore_font_pending_systemui_body">A(z) %1$s be van állítva. Az állapotsor, a zárolási képernyő és a gyorsbeállítások a korábbi betűtípust használják, amíg a Rendszer újra nem indul.</string>
+    <string name="themestore_font_footer">A rendszer-betűtípusok fent láthatók. Saját betűtípus használatához kattintson a \'Betűtípus hozzáadása\' lehetőségre, és válasszon ki egy legfeljebb 64 MB méretű .ttf vagy .otf fájlt. Az Online betűtípusok menüpontból a Google Fonts kínálatából is letölthet egyet. Az új betűtípus minden rendszer- és alkalmazás-szövegnél megjelenik, ami a szabványos felhasználói felületi betűtípusokat használja.</string>
+    <string name="themestore_font_error_title">A betűkészlet megváltoztatása nem sikerült</string>
+    <string name="themestore_font_error_updater_disabled">Ezen a készüléken nem használható egyéni betűtípus. A kernelben és az adatpartíción fs-verity támogatás szükséges.</string>
+    <string name="themestore_font_error_invalid_file">Ez a fájl nem olyan betűtípus, amelyet a rendszer használni tud. Kizárólag max. 64 MB méretű OpenType betűtípusok (.ttf, .otf) támogatottak.</string>
+    <string name="themestore_font_error_invalid_name">Ennek a betűtípusnak nincs PostScript-neve, ezért a rendszer nem tudja regisztrálni.</string>
+    <string name="themestore_font_error_downgrading">A rendszer jelenleg ennél frissebb verziót használ.</string>
+    <string name="themestore_font_error_verification">A rendszer nem tudta megvédeni a betűtípusfájlt az fs-verity-vel, ezért nem került telepítésre.</string>
+    <string name="themestore_font_error_storage">A rendszer nem tudta menteni a betűtípust. Szabadítson fel tárhelyet majd próbálja újra.</string>
+    <!-- Online fonts (Google Fonts) -->
+    <string name="themestore_online_fonts_title">Online betűtípusok</string>
+    <string name="themestore_online_fonts_browse">Böngésszen a Google betűtipusokból</string>
+    <string name="themestore_online_fonts_browse_summary">Válasszon több mint 1800 ingyenes betűtípusból a Google-tól, és varázsoljon teljesen új megjelenést telefonjának!</string>
+    <string name="themestore_online_fonts_search">Betűtípus-keresés</string>
+    <string name="themestore_online_fonts_sort_name">A–Z</string>
+    <string name="themestore_online_fonts_category_sans">Sans Serif</string>
+    <string name="themestore_online_fonts_category_serif">Serif</string>
+    <string name="themestore_online_fonts_category_display">Megjelenítés</string>
+    <string name="themestore_online_fonts_category_handwriting">Kézzelírott</string>
+    <string name="themestore_online_fonts_category_mono">Monospace</string>
+    <plurals name="themestore_online_fonts_styles">
+        <item quantity="one">%d stílus</item>
+        <item quantity="other">%d stílus</item>
+    </plurals>
+    <string name="themestore_online_fonts_empty_title">Nem találhatók betűtípusok</string>
+    <string name="themestore_online_fonts_empty_body">Próbáljon más kategóriát vagy más nevet.</string>
+    <string name="themestore_online_fonts_downloading_progress">Letöltés… %1$d%%</string>
+    <string name="themestore_online_fonts_download_failed">Ez a stílus nem tölthető le.</string>
+    <string name="themestore_online_fonts_footer">A betűtípusok a Google Betűtípustól származnak, és ingyenesek. Koppintson rá az egyikre, hogy telepítés megtekinthesse, vagy töltse le, és telepítse később. A letöltött betűtípusok jelennek meg elsőként, és kapcsolat nélkül is használhatók. Csak a kiválasztott stílus kerül telepítésre, és az érvényesítéséhez – hogy mindenhol megjelenjen – újraindítás szükséges.</string>
+    <string name="themestore_online_fonts_offline">Ön offline üzemmódba van. Csak a már letöltött betűtípusok láthatók.</string>
+    <string name="themestore_font_weight_thin">Vékony</string>
+    <string name="themestore_font_weight_extra_light">Rendkívül vékony</string>
+    <string name="themestore_font_weight_light">Vékonyított</string>
+    <string name="themestore_font_weight_regular">Szokásos</string>
+    <string name="themestore_font_weight_medium">Közepes</string>
+    <string name="themestore_font_weight_semi_bold">Enyhén vastagított</string>
+    <string name="themestore_font_weight_bold">Félkövér</string>
+    <string name="themestore_font_weight_extra_bold">Extrán vastag</string>
+    <string name="themestore_font_weight_black">Fekete</string>
+    <string name="themestore_font_variant_italic">Dőlt</string>
+    <string name="themestore_font_variant_weight_italic">%1$s dőlt</string>
+    <string name="themestore_font_overlay_reset_failed">Egyéni betűtípus telepítve, de a betűstílust nem sikerült visszaállítani az alapértelmezettre</string>
+    <!-- System emoji -->
+    <string name="themestore_emoji_title">Rendszer-hangulatjelek</string>
+    <string name="themestore_emoji_presets_section">Hangulatjel-stílus</string>
+    <string name="themestore_emoji_downloading">%1$s letöltése... %2$d%%</string>
+    <string name="themestore_emoji_download_only">Letöltés, telepítés később</string>
+    <string name="themestore_emoji_error_download">Nem lehet letölteni az emoji-csomagot. Ellenőrizze az internet-kapcsolatot, majd próbálja újra.</string>
+    <string name="themestore_emoji_error_checksum">A letöltött emoji-csomag nem egyezik meg azzal, amire szükség lenne. Próbálja újra később.</string>
+    <string name="themestore_emoji_custom_section">Egyéni emoji</string>
+    <string name="themestore_emoji_replace_custom">Másik hangulatjel-típus telepítése</string>
+    <string name="themestore_emoji_current">Jelenlegi emoji</string>
+    <string name="themestore_emoji_add">Válasszon egyéni emoji-csomagot</string>
+    <string name="themestore_emoji_removing">Az egyéni emoji eltávolítása...</string>
+    <string name="themestore_emoji_updating_apps">Emojik frissítése az alkalmazásokban...</string>
+    <string name="themestore_emoji_install_message">Ezek az emojik minden olyan alkalmazásban lecserélik a rendszer-emojikat, amelyek rendszer-betűtípust használnak. Az újraindul a rendszerfelület , ez bezárja az összes futó alkalmazást, hogy azok átvegyék az új emojikat. Ha később indítja újra, az egyes alkalmazások a következő indításkor váltanak át.</string>
+    <string name="themestore_emoji_remove_title">Eltávolítja az egyéni emojikat?</string>
+    <string name="themestore_emoji_remove_message">A rendszer-emojik a Rendszer és az alkalmazások újraindulását követően térnek vissza. Az újraindítás bezárja az összes futó alkalmazást. Az alkalmazásokba bemásolt emoji-betűtípusok törlődnek – így az alkalmazások újra letöltik a sajátjukat –, az érintett alkalmazásokat pedig a rendszer kényszerített leállítással bezárja.</string>
+    <string name="themestore_emoji_pending_systemui_body">%1$s-emoji beállítva. A rendszerfelület és a futó alkalmazások az újraindításukig megtartják a korábbi emojit. Az újraindítás bezárja az összes futó alkalmazást.</string>
+    <string name="themestore_emoji_apps_section">Másik féltől származó alkalmazások</string>
+    <string name="themestore_emoji_apps_summary">Egyes alkalmazások saját emojikat tartalmaznak vagy töltenek le (Facebook, Messenger, és a Google letölthető hangulatjeleit használó alkalmazások). A visszaállításukkal a saját emoji-csomagodat másolod az övékre.</string>
+    <string name="themestore_emoji_apps_reset">Másik féltől származó alkalmazások visszaállítása</string>
+    <string name="themestore_emoji_apps_confirm">Ez az eljárás az alkalmazásadatokban tárolt összes emojit lecseréli a az Ön emoji-jára, megakadályozza, hogy a Facebook és a Messenger letöltse a sajátját, törli ezen alkalmazások, valamint a Gboard gyorsítótárát, továbbá kikapcsolja a Google Play-szolgáltatások betűtípus-szolgáltatóját.</string>
+    <string name="themestore_emoji_apps_restore_summary">Ha az olyan alkalmazások, mint a Gboard, a Facebook vagy a Messenger továbbra is egy olyan betűtípusból származó emojikat jelenítenek meg amelyet eltávolított, akkor a betűtípusok visszaállítása törli a másolt emoji-készleteket így minden alkalmazás újra letölti a sajátját.</string>
+    <string name="themestore_emoji_apps_restore">Harmadik féltől származó alkalmazások visszaállítása</string>
+    <string name="themestore_emoji_apps_restore_confirm">Ez törli az alkalmazásadatokban tárolt összes emojibetűtípust, lehetővé teszi a Facebook és a Messenger számára, hogy újra letöltsék a sajátjukat, törli ezen alkalmazások, valamint a Gboard gyorsítótárát, továbbá visszakapcsolja a Google Play-szolgáltatások betűtípus-szolgáltatóját. Az érintett alkalmazásokat a rendszer kényszerített leállítással bezárja.</string>
+    <string name="themestore_emoji_apps_restored">Azok az alkalmazások, amelyek korábban másolt készletet használtak, most ismét a sajátjukat töltik le.</string>
+    <plurals name="themestore_emoji_apps_done">
+        <item quantity="one">%1$d emoji-készlet lecserélve az alkalmazás-adatokban. A letölthető hangulatjeleket használó alkalmazások mostantól a rendszer hangulatjeleire váltanak vissza. </item>
+        <item quantity="other">%1$d emoji-készlet lecserélve az alkalmazás-adatokban. A letölthető hangulatjeleket használó alkalmazások mostantól a rendszer hangulatjeleire váltanak vissza. </item>
+    </plurals>
+    <string name="themestore_emoji_footer">Az emojistílusok a crDroid tématárából töltődnek le, és az eszközön tárolódnak, így újbóli letöltés nélkül válthat közöttük. Lehetősége van saját, legfeljebb 128 MB méretű .ttf formátumú emojibetűtípus hozzáadására is – például egy emojikat tartalmazó Magisk-modulból (system/fonts/NotoColorEmoji.ttf). Ha egy betűtípusból hiányoznak bizonyos emojik, azok a rendszer alapértelmezett emojikészletéből jelennek meg.</string>
+    <string name="themestore_emoji_error_title">Nem cserélhetőle az emoji</string>
+    <string name="themestore_emoji_error_invalid_file">Ez a fájl nem olyan emoji-típus, amelyet a rendszer használni tudna. Válasszon egy legfeljebb 128 MB méretű, színes hangulatjeleket tartalmazó .ttf betűtípust.</string>
+    <string name="themestore_emoji_error_not_installed">Előbb telepítsen egy egyéni emoji-csomagot.</string>
+    <string name="themestore_emoji_error_generic">Nem cserélhetőle az emoji ( %1$d hiba )</string>
+    <!-- Clock style -->
+    <string name="themestore_clock_title">Egyéni órastílus</string>
+    <string name="themestore_clock_swipe_hint">Csúsztassa balra vagy jobbra az órastílusok megtekintéséhez</string>
+    <string name="themestore_clock_browse_all">Nézelődés az összes Óra között</string>
+    <string name="themestore_clock_applied"><xliff:g id="clock_name" example="OnePlus Clock">%1$s</xliff:g> alkalmazva</string>
+    <string name="themestore_clock_font_title">Az Óra betűstílusa</string>
+    <string name="themestore_clock_color_mode_title">Az egyéni óra színmódja</string>
+    <string name="themestore_clock_opacity_title">Egyéni óra-áttetszőség</string>
+    <string name="themestore_clock_opacity_summary">Az egyéni órastílus átlátszóságának beállítása</string>
+    <string name="themestore_clock_size_title">Óraméret</string>
+    <string name="themestore_clock_size_summary">A záróképernyő órája méretezhető</string>
+    <string name="themestore_clock_dynamic_size_title">A dinamikus óra mérete</string>
+    <string name="themestore_clock_dynamic_size_summary">Az óra nagyítása, ha nincsenek értesítések vagy média a zárolási képernyőn. A különösen nagy órastílusok megtartják a méretüket</string>
+    <string name="themestore_clock_margin_top_title">Egyéni óramagasság</string>
+    <string name="themestore_clock_margin_top_summary">Az egyéni óramagasság beállítása</string>
+    <string name="themestore_clock_aod_anim_title">Egyéni \"Mindig bekapcsolva\" óraanimáció</string>
+    <string name="themestore_clock_aod_anim_summary">AOD animáció beállítása az egyéni órastílushoz</string>
+    <string name="themestore_clock_footer">Az egyéni órastílus az AOSP órastílusokat egyéni órákra cseréli. A Smartspace letiltásra kerül. Helyette engedélyezheti és használhatja az egyéni időjárás-előrejelzést.</string>
+    <!-- Color picker -->
+    <string name="themestore_color_picker_title">Színválasztás</string>
+    <string name="themestore_color_picker_hex_rgb">Hexadecimális (#RRGGBB)</string>
+    <string name="themestore_color_picker_hex_invalid">Valós hexadecimális színt adjon meg</string>
+    <string name="themestore_color_picker_presets">Előre beállítottak</string>
+    <string name="themestore_color_picker_reset">Visszaállítás alaphelyzetbe</string>
+    <!-- Signal icons -->
+    <string name="themestore_signal_title">Térerőkijelzési-stílus</string>
+    <string name="themestore_signal_current">Current signal icons</string>
+    <string name="themestore_signal_footer">Signal icon styles change the mobile network bars in the status bar and quick settings. They come from crDroid\'s theme repository: install one right away, or download it to install later without a connection. Touch and hold an installed style to remove it.</string>
+    <!-- Wi-Fi icons -->
+    <string name="themestore_wifi_title">WiFi-jelerősség-stílus</string>
+    <string name="themestore_wifi_current">Current Wi-Fi icons</string>
+    <string name="themestore_wifi_footer">Wi-Fi icon styles change the Wi-Fi signal icons in the status bar and quick settings. They come from crDroid\'s theme repository: install one right away, or download it to install later without a connection. Touch and hold an installed style to remove it.</string>
+    <!-- Icon packs -->
+    <string name="themestore_iconpack_title">Ikoncsomag</string>
+    <string name="themestore_iconpack_current">Current icon pack</string>
+    <string name="themestore_iconpack_footer">Icon packs change the system icons in quick settings, the status bar and Settings. They come from crDroid\'s theme repository: install one right away, or download it to install later without a connection. Touch and hold an installed pack to remove it.</string>
+    <!-- Battery styles -->
+    <string name="themestore_battery_title">Battery icon theme</string>
+    <string name="themestore_battery_current">Current battery icon</string>
+    <string name="themestore_battery_footer">Battery icon themes redraw the status bar battery icon. While one is applied, it replaces the battery style chosen in the status bar settings. They come from crDroid\'s theme repository: install one right away, or download it to install later without a connection. Touch and hold an installed theme to remove it.</string>
+    <!-- Charging animations -->
+    <string name="themestore_charging_title">Töltésanimáció</string>
+    <string name="themestore_charging_current">Current charging animation</string>
+    <string name="themestore_charging_footer">Charging animations play when the device is plugged in. They come from crDroid\'s theme repository: install one right away, or download it to install later without a connection. Touch and hold an installed animation to remove it.</string>
+    <!-- Back gestures -->
+    <string name="themestore_backgesture_title">Back gesture arrow style</string>
+    <string name="themestore_backgesture_current">Current arrow style</string>
+    <string name="themestore_backgesture_footer">Arrow styles change the arrow shown while swiping back from the screen edge. They come from crDroid\'s theme repository: install one right away, or download it to install later without a connection. Touch and hold an installed style to remove it.</string>
+</resources>
