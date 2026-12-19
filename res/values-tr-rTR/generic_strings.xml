@@ -34,4 +34,23 @@
     <string name="generic_resume">Resume</string>
     <string name="generic_stop">Stop</string>
     <string name="generic_close">Close</string>
+    <string name="generic_default">Varsayılan</string>
+    <string name="generic_selected">Seçildi</string>
+    <string name="generic_custom">Özel</string>
+    <string name="generic_replace">Değiştir</string>
+    <string name="generic_remove">Kaldır</string>
+    <string name="generic_all">All</string>
+    <string name="generic_downloading">Downloading…</string>
+    <string name="generic_downloaded">Downloaded</string>
+    <string name="generic_delete_download">Delete download</string>
+    <string name="generic_reset">Sıfırla</string>
+    <string name="generic_restore">Restore</string>
+    <string name="generic_clear_search">Aramayı temizle</string>
+    <string name="generic_reboot_now">Şimdi yeniden başlat</string>
+    <string name="generic_restart_systemui">Sistem Arayüzünü yeniden başlat</string>
+    <string name="generic_systemui_restarting">Değişiklikleri uygulamak için sistem arayüzü yeniden başlatılıyor...</string>
+    <string name="generic_apply">Uygula</string>
+    <string name="generic_select">Seç</string>
+    <string name="generic_accent_color">Vurgu rengi</string>
+    <string name="generic_custom_color">Özel renk</string>
 </resources>
