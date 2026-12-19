@@ -24,24 +24,24 @@
     <string name="themestore_remove_restart_now">Удалить и перезапустить</string>
     <string name="themestore_remove_restart_later">Удалить, перезапустить позже</string>
     <string name="themestore_pending_reboot_title">Перезагрузить, чтобы завершить</string>
-    <string name="themestore_pending_reboot_body">%1$s is set. Some apps keep the previous style until you reboot.</string>
+    <string name="themestore_pending_reboot_body">%1$s установлен. Некоторые приложения сохраняют прежний стиль до тех пор, пока вы не перезагрузите устройство.</string>
     <string name="themestore_pending_systemui_title">Перезапустить интерфейс для завершения</string>
-    <string name="themestore_on_device_section">On this device</string>
-    <string name="themestore_available_section">Available to download</string>
-    <string name="themestore_all_installed">Every style from the theme repository is already on this device.</string>
-    <string name="themestore_downloading">Downloading %1$s…</string>
-    <string name="themestore_removing">Removing %1$s…</string>
-    <string name="themestore_update_available">Update available</string>
-    <string name="themestore_install_message">The style stays installed on the device, so you can switch back to it any time without downloading it again.</string>
-    <string name="themestore_install_apply">Install and apply</string>
-    <string name="themestore_install_only">Install, apply later</string>
-    <string name="themestore_remove_title">Remove %1$s?</string>
-    <string name="themestore_remove_message">This uninstalls the style. If it is in use, the default comes back. You can download it again at any time.</string>
-    <string name="themestore_download_failed">Couldn\'t download this style. Check your connection and try again.</string>
-    <string name="themestore_install_failed">Couldn\'t install this style.</string>
-    <string name="themestore_apply_failed">Couldn\'t apply this style.</string>
-    <string name="themestore_remove_failed">Couldn\'t remove this style.</string>
-    <string name="themestore_catalog_error">Couldn\'t load the styles. Check your connection.</string>
+    <string name="themestore_on_device_section">На этом устройстве</string>
+    <string name="themestore_available_section">Доступные для загрузки</string>
+    <string name="themestore_all_installed">Все стили из репозитория тем уже есть на этом устройстве.</string>
+    <string name="themestore_downloading">Загрузка %1$s…</string>
+    <string name="themestore_removing">Удаление %1$s…</string>
+    <string name="themestore_update_available">Доступно обновление</string>
+    <string name="themestore_install_message">Стиль остаётся установленным на устройстве, поэтому вы можете в любой момент вернуться к нему, не загружая его заново.</string>
+    <string name="themestore_install_apply">Установить и применить</string>
+    <string name="themestore_install_only">Установить, применить позже</string>
+    <string name="themestore_remove_title">Удалить %1$s?</string>
+    <string name="themestore_remove_message">Это действие удаляет стиль. Если он используется, вместо него вернётся стиль по умолчанию. Вы в любой момент сможете загрузить его снова.</string>
+    <string name="themestore_download_failed">Не удалось загрузить этот стиль. Проверьте подключение и повторите попытку.</string>
+    <string name="themestore_install_failed">Не удалось установить этот стиль.</string>
+    <string name="themestore_apply_failed">Не удалось применить этот стиль.</string>
+    <string name="themestore_remove_failed">Не удалось удалить этот стиль.</string>
+    <string name="themestore_catalog_error">Не удалось загрузить стили. Проверьте подключение.</string>
     <!-- Fonts -->
     <string name="themestore_font_title">Стиль шрифта</string>
     <string name="themestore_font_add">Добавить шрифт</string>
@@ -74,7 +74,7 @@
     <string name="themestore_online_fonts_browse">Просмотр Google шрифтов</string>
     <string name="themestore_online_fonts_browse_summary">Откройте для себя более 1800+ бесплатных шрифтов от Google и полностью преобразите внешний вид своего устройства</string>
     <string name="themestore_online_fonts_search">Поиск шрифтов</string>
-    <string name="themestore_online_fonts_sort_name">A–Z</string>
+    <string name="themestore_online_fonts_sort_name">А–Я</string>
     <string name="themestore_online_fonts_category_sans">Без засечек</string>
     <string name="themestore_online_fonts_category_serif">С засечками</string>
     <string name="themestore_online_fonts_category_display">Экран</string>
@@ -166,26 +166,26 @@
     <string name="themestore_color_picker_reset">По умолчанию</string>
     <!-- Signal icons -->
     <string name="themestore_signal_title">Стиль индикатора сигнала</string>
-    <string name="themestore_signal_current">Current signal icons</string>
-    <string name="themestore_signal_footer">Signal icon styles change the mobile network bars in the status bar and quick settings. They come from crDroid\'s theme repository: install one right away, or download it to install later without a connection. Touch and hold an installed style to remove it.</string>
+    <string name="themestore_signal_current">Текущие значки сети</string>
+    <string name="themestore_signal_footer">Стили значка сети изменяют отображение индикатора мобильной сети в строке состояния и меню быстрых настроек. Они загружаются из репозитория тем crDroid: установите один из них прямо сейчас или загрузите, чтобы установить позже без подключения к интернету. Чтобы удалить установленный стиль, нажмите на него и удерживайте.</string>
     <!-- Wi-Fi icons -->
     <string name="themestore_wifi_title">Стиль индикатора Wi-Fi</string>
-    <string name="themestore_wifi_current">Current Wi-Fi icons</string>
-    <string name="themestore_wifi_footer">Wi-Fi icon styles change the Wi-Fi signal icons in the status bar and quick settings. They come from crDroid\'s theme repository: install one right away, or download it to install later without a connection. Touch and hold an installed style to remove it.</string>
+    <string name="themestore_wifi_current">Текущие значки Wi-Fi</string>
+    <string name="themestore_wifi_footer">Стили значка Wi-Fi меняют значки сигнала Wi-Fi в строке состояния и быстрых настройках. Они загружаются из репозитория тем crDroid: установите один из них прямо сейчас или загрузите, чтобы установить позже без подключения к интернету. Чтобы удалить установленный стиль, нажмите на него и удерживайте.</string>
     <!-- Icon packs -->
     <string name="themestore_iconpack_title">Набор значков</string>
-    <string name="themestore_iconpack_current">Current icon pack</string>
-    <string name="themestore_iconpack_footer">Icon packs change the system icons in quick settings, the status bar and Settings. They come from crDroid\'s theme repository: install one right away, or download it to install later without a connection. Touch and hold an installed pack to remove it.</string>
+    <string name="themestore_iconpack_current">Текущий набор значков</string>
+    <string name="themestore_iconpack_footer">Наборы значков позволяют изменить системные значки в панели быстрых настроек, строке состояния и приложении «Настройки». Они загружаются из репозитория тем crDroid: установите один из них прямо сейчас или загрузите, чтобы установить позже без подключения к интернету. Чтобы удалить установленный стиль, нажмите на него и удерживайте.</string>
     <!-- Battery styles -->
-    <string name="themestore_battery_title">Battery icon theme</string>
-    <string name="themestore_battery_current">Current battery icon</string>
-    <string name="themestore_battery_footer">Battery icon themes redraw the status bar battery icon. While one is applied, it replaces the battery style chosen in the status bar settings. They come from crDroid\'s theme repository: install one right away, or download it to install later without a connection. Touch and hold an installed theme to remove it.</string>
+    <string name="themestore_battery_title">Тема значка батареи</string>
+    <string name="themestore_battery_current">Текущий значок батареи</string>
+    <string name="themestore_battery_footer">Темы для значка аккумулятора изменяют внешний вид этого значка в строке состояния. При применении, этот вариант заменяет стиль отображения заряда аккумулятора, выбранный в настройках строки состояния. Они загружаются из репозитория тем crDroid: установите один из них прямо сейчас или загрузите, чтобы установить позже без подключения к интернету. Чтобы удалить установленный стиль, нажмите на него и удерживайте.</string>
     <!-- Charging animations -->
     <string name="themestore_charging_title">Анимация зарядки</string>
-    <string name="themestore_charging_current">Current charging animation</string>
-    <string name="themestore_charging_footer">Charging animations play when the device is plugged in. They come from crDroid\'s theme repository: install one right away, or download it to install later without a connection. Touch and hold an installed animation to remove it.</string>
+    <string name="themestore_charging_current">Анимация зарядки</string>
+    <string name="themestore_charging_footer">Анимации зарядки воспроизводятся, когда устройство подключено к сети. Они загружаются из репозитория тем crDroid: установите одну из них прямо сейчас или загрузите, чтобы установить позже без подключения к интернету. Чтобы удалить установленную анимацию, нажмите на неё и удерживайте.</string>
     <!-- Back gestures -->
-    <string name="themestore_backgesture_title">Back gesture arrow style</string>
-    <string name="themestore_backgesture_current">Current arrow style</string>
-    <string name="themestore_backgesture_footer">Arrow styles change the arrow shown while swiping back from the screen edge. They come from crDroid\'s theme repository: install one right away, or download it to install later without a connection. Touch and hold an installed style to remove it.</string>
+    <string name="themestore_backgesture_title">Стиль стрелки «Назад»</string>
+    <string name="themestore_backgesture_current">Текущий стиль стрелки</string>
+    <string name="themestore_backgesture_footer">Стили стрелок позволяют изменить вид стрелки, отображаемой при выполнении жеста «Назад» от края экрана. Они доступны в репозитории тем crDroid: можно установить стиль сразу или загрузить его, чтобы установить позже, даже без подключения к сети. Чтобы удалить установленный стиль, нажмите на него и удерживайте.</string>
 </resources>
