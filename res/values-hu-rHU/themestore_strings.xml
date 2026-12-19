@@ -162,26 +162,26 @@
     <string name="themestore_color_picker_reset">Visszaállítás alaphelyzetbe</string>
     <!-- Signal icons -->
     <string name="themestore_signal_title">Térerőkijelzési-stílus</string>
-    <string name="themestore_signal_current">Jelenlegi térerő ikonok</string>
+    <string name="themestore_signal_current">Aktuális térerő ikonok</string>
     <string name="themestore_signal_footer">A térerőikon-stílusok az állapotsorban és a gyorsbeállításokban megjelenő mobilhálózati térerőjelzőket módosítják. Ezek a crDroid tématárából származnak: telepíthet egyet azonnal, vagy letöltheti, hogy később – akár internetkapcsolat nélkül – telepítse. A már telepített stílusokat hosszan megérintve távolíthatja el.</string>
     <!-- Wi-Fi icons -->
     <string name="themestore_wifi_title">WiFi-jelerősség-stílus</string>
-    <string name="themestore_wifi_current">Jelenlegi Wi-Fi ikonok</string>
-    <string name="themestore_wifi_footer">Wi-Fi icon styles change the Wi-Fi signal icons in the status bar and quick settings. They come from crDroid\'s theme repository: install one right away, or download it to install later without a connection. Touch and hold an installed style to remove it.</string>
+    <string name="themestore_wifi_current">Aktuális Wi-Fi ikonok</string>
+    <string name="themestore_wifi_footer">A Wi-Fi ikonstílusok módosítják az állapotsorban és a gyorsbeállításokban megjelenő Wi-Fi-jelikonokat. Ezek a crDroid témagyűjteményéből származnak: telepíthet egyet azonnal, vagy letöltheti, hogy később – internetkapcsolat nélkül – telepítse. A már telepített stílusok eltávolításához tartsa hosszan lenyomva az adott elemet.</string>
     <!-- Icon packs -->
     <string name="themestore_iconpack_title">Ikoncsomag</string>
-    <string name="themestore_iconpack_current">Current icon pack</string>
-    <string name="themestore_iconpack_footer">Icon packs change the system icons in quick settings, the status bar and Settings. They come from crDroid\'s theme repository: install one right away, or download it to install later without a connection. Touch and hold an installed pack to remove it.</string>
+    <string name="themestore_iconpack_current">Aktuális ikonkészlet</string>
+    <string name="themestore_iconpack_footer">Az ikoncsomagok módosítják a rendszerikonokat a gyorsbeállításokban, az állapotsoron és a Beállítások alkalmazásban. Ezek a crDroid tématárából származnak: telepíthet egyet azonnal, vagy letöltheti, hogy később, internetkapcsolat nélkül telepítse. Érintse meg és tartsa lenyomva a telepített csomagot az eltávolításához.</string>
     <!-- Battery styles -->
-    <string name="themestore_battery_title">Battery icon theme</string>
-    <string name="themestore_battery_current">Current battery icon</string>
-    <string name="themestore_battery_footer">Battery icon themes redraw the status bar battery icon. While one is applied, it replaces the battery style chosen in the status bar settings. They come from crDroid\'s theme repository: install one right away, or download it to install later without a connection. Touch and hold an installed theme to remove it.</string>
+    <string name="themestore_battery_title">Akkumulátorikon-téma</string>
+    <string name="themestore_battery_current">Aktuális akkumulátorikon</string>
+    <string name="themestore_battery_footer">Az akkumulátorikon-témák átrajzolják az állapotsorban látható akkumulátorikont. Ha aktivál egyet, az felülírja az állapotsor beállításaiban kiválasztott akkumulátorstílust. Ezek a témák a crDroid tématárából származnak: telepíthet egyet azonnal, vagy letöltheti, hogy később, internetkapcsolat nélkül telepítse. A telepített témák eltávolításához tartsa hosszan lenyomva az adott témát.</string>
     <!-- Charging animations -->
     <string name="themestore_charging_title">Töltésanimáció</string>
-    <string name="themestore_charging_current">Current charging animation</string>
-    <string name="themestore_charging_footer">Charging animations play when the device is plugged in. They come from crDroid\'s theme repository: install one right away, or download it to install later without a connection. Touch and hold an installed animation to remove it.</string>
+    <string name="themestore_charging_current">Aktuális töltés animáció</string>
+    <string name="themestore_charging_footer">A töltési animációk akkor jelennek meg, amikor az eszköz töltőre kerül. Ezek a crDroid tématárából származnak: telepíthet egyet azonnal, vagy letöltheti, hogy később – internetkapcsolat nélkül – telepítse. Egy telepített animáció eltávolításához tartsa azt hosszan lenyomva.</string>
     <!-- Back gestures -->
-    <string name="themestore_backgesture_title">Back gesture arrow style</string>
-    <string name="themestore_backgesture_current">Current arrow style</string>
-    <string name="themestore_backgesture_footer">Arrow styles change the arrow shown while swiping back from the screen edge. They come from crDroid\'s theme repository: install one right away, or download it to install later without a connection. Touch and hold an installed style to remove it.</string>
+    <string name="themestore_backgesture_title">Vissza-mozdulat nyílstílusa</string>
+    <string name="themestore_backgesture_current">Aktuális nyílstílus</string>
+    <string name="themestore_backgesture_footer">A nyílstílusok határozzák meg, milyen nyíl jelenik meg, amikor a képernyő széléről befelé húzva visszalép. Ezek a crDroid tématárából származnak: telepíthet egyet azonnal, vagy letöltheti, hogy később, internetkapcsolat nélkül telepítse. A már telepített stílusokat hosszan megnyomva távolíthatja el.</string>
 </resources>
