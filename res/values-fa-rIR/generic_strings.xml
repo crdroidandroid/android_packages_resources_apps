@@ -34,4 +34,23 @@
     <string name="generic_resume">ازسرگیری</string>
     <string name="generic_stop">توقف</string>
     <string name="generic_close">Close</string>
+    <string name="generic_default">پیش‌فرض</string>
+    <string name="generic_selected">انتخابی</string>
+    <string name="generic_custom">دلخواه</string>
+    <string name="generic_replace">جایگزینی</string>
+    <string name="generic_remove">پاک کردن</string>
+    <string name="generic_all">همه</string>
+    <string name="generic_downloading">در حال بارگیری…</string>
+    <string name="generic_downloaded">بارگیری شد</string>
+    <string name="generic_delete_download">حذف بارگیری</string>
+    <string name="generic_reset">بازنشانی</string>
+    <string name="generic_restore">بازیابی</string>
+    <string name="generic_clear_search">پاک کردن جستجو</string>
+    <string name="generic_reboot_now">همین الان</string>
+    <string name="generic_restart_systemui">راه‌اندازی مجدد رابط سیستم</string>
+    <string name="generic_systemui_restarting">راه‌اندازی مجدد رابط سیستم برای اعمال تغییرات...</string>
+    <string name="generic_apply">اعمال</string>
+    <string name="generic_select">انتخاب</string>
+    <string name="generic_accent_color">رنگ تاکیدی</string>
+    <string name="generic_custom_color">رنگ سفارشی</string>
 </resources>
