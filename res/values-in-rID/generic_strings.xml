@@ -34,4 +34,23 @@
     <string name="generic_resume">Resume</string>
     <string name="generic_stop">Stop</string>
     <string name="generic_close">Close</string>
+    <string name="generic_default">Bawaan</string>
+    <string name="generic_selected">Dipilih</string>
+    <string name="generic_custom">Kustom</string>
+    <string name="generic_replace">Ganti</string>
+    <string name="generic_remove">Hapus</string>
+    <string name="generic_all">All</string>
+    <string name="generic_downloading">Downloading…</string>
+    <string name="generic_downloaded">Diunduh</string>
+    <string name="generic_delete_download">Hapus unduhan</string>
+    <string name="generic_reset">Setel ulang</string>
+    <string name="generic_restore">Pulihkan</string>
+    <string name="generic_clear_search">Hapus pencarian</string>
+    <string name="generic_reboot_now">Reboot now</string>
+    <string name="generic_restart_systemui">Mulai ulang SystemUI</string>
+    <string name="generic_systemui_restarting">Mulai ulang SystemUI untuk menerapkan perubahan...</string>
+    <string name="generic_apply">Terapkan</string>
+    <string name="generic_select">Pilih</string>
+    <string name="generic_accent_color">Warna aksen</string>
+    <string name="generic_custom_color">Warna kustom</string>
 </resources>
