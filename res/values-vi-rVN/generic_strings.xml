@@ -34,4 +34,23 @@
     <string name="generic_resume">Resume</string>
     <string name="generic_stop">Stop</string>
     <string name="generic_close">Close</string>
+    <string name="generic_default">Mặc định</string>
+    <string name="generic_selected">Đã chọn</string>
+    <string name="generic_custom">Tùy chỉnh</string>
+    <string name="generic_replace">Thay thế</string>
+    <string name="generic_remove">Xóa</string>
+    <string name="generic_all">Tất cả</string>
+    <string name="generic_downloading">Đang tải xuống…</string>
+    <string name="generic_downloaded">Đã tải xuống</string>
+    <string name="generic_delete_download">Xóa tệp đã tải</string>
+    <string name="generic_reset">Đặt lại</string>
+    <string name="generic_restore">Khôi phục</string>
+    <string name="generic_clear_search">Xóa tìm kiếm</string>
+    <string name="generic_reboot_now">Khởi động lại ngay</string>
+    <string name="generic_restart_systemui">Khởi động lại SystemUI</string>
+    <string name="generic_systemui_restarting">Đang mở lại giao diện hệ thống để áp dụng các thay đổi...</string>
+    <string name="generic_apply">Áp dụng</string>
+    <string name="generic_select">Chọn</string>
+    <string name="generic_accent_color">Màu nhấn</string>
+    <string name="generic_custom_color">Tùy chỉnh màu sắc</string>
 </resources>
