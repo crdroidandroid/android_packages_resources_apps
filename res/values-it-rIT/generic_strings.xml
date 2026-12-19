@@ -34,4 +34,23 @@
     <string name="generic_resume">Resume</string>
     <string name="generic_stop">Stop</string>
     <string name="generic_close">Close</string>
+    <string name="generic_default">Predefinito</string>
+    <string name="generic_selected">Selected</string>
+    <string name="generic_custom">Personalizzato</string>
+    <string name="generic_replace">Replace</string>
+    <string name="generic_remove">Remove</string>
+    <string name="generic_all">All</string>
+    <string name="generic_downloading">Downloading…</string>
+    <string name="generic_downloaded">Scaricato</string>
+    <string name="generic_delete_download">Elimina download</string>
+    <string name="generic_reset">Ripristina</string>
+    <string name="generic_restore">Restore</string>
+    <string name="generic_clear_search">Cancella ricerca</string>
+    <string name="generic_reboot_now">Riavvia adesso</string>
+    <string name="generic_restart_systemui">Restart SystemUI</string>
+    <string name="generic_systemui_restarting">Riavvio SystemUI per applicare i cambiamenti...</string>
+    <string name="generic_apply">Applica</string>
+    <string name="generic_select">Seleziona</string>
+    <string name="generic_accent_color">Colore in rilievo</string>
+    <string name="generic_custom_color">Colore personalizzato</string>
 </resources>
