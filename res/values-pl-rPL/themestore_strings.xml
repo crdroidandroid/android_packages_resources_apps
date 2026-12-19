@@ -1,0 +1,191 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: crDroid Android Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <!-- Common -->
+    <string name="themestore_download_only">Pobierz, zainstaluj później</string>
+    <string name="themestore_download_done">Pobrano %1$s</string>
+    <string name="themestore_download_deleted">%1$s usuniętych</string>
+    <string name="themestore_download_size">Pobierz · %1$s</string>
+    <string name="themestore_downloaded_size">Pobrano · %1$s</string>
+    <string name="themestore_applying">Stosowanie %1$s…</string>
+    <string name="themestore_installing">Instalowanie %1$s…</string>
+    <string name="themestore_apply_restart_later">Zastosuj, uruchom ponownie później</string>
+    <string name="themestore_apply_reboot_now">Zastosuj i uruchom ponownie</string>
+    <string name="themestore_apply_reboot_later">Zastosuj, uruchom ponownie później</string>
+    <string name="themestore_apply_restart_systemui_now">Zastosuj i uruchom ponownie SystemUI</string>
+    <string name="themestore_apply_restart_now">Zastosuj i uruchom ponownie</string>
+    <string name="themestore_install_reboot_now">Zainstaluj i uruchom ponownie</string>
+    <string name="themestore_install_reboot_later">Zainstaluj, uruchom ponownie później</string>
+    <string name="themestore_install_restart_now">Zainstaluj i uruchom ponownie</string>
+    <string name="themestore_install_restart_later">Zainstaluj, uruchom ponownie później</string>
+    <string name="themestore_remove_restart_now">Usuń i uruchom ponownie</string>
+    <string name="themestore_remove_restart_later">Usuń, uruchom ponownie później</string>
+    <string name="themestore_pending_reboot_title">Uruchom ponownie, aby zakończyć</string>
+    <string name="themestore_pending_reboot_body">%1$s is set. Some apps keep the previous style until you reboot.</string>
+    <string name="themestore_pending_systemui_title">Uruchom ponownie SystemUI, aby dokończyć</string>
+    <string name="themestore_on_device_section">On this device</string>
+    <string name="themestore_available_section">Available to download</string>
+    <string name="themestore_all_installed">Every style from the theme repository is already on this device.</string>
+    <string name="themestore_downloading">Downloading %1$s…</string>
+    <string name="themestore_removing">Removing %1$s…</string>
+    <string name="themestore_update_available">Update available</string>
+    <string name="themestore_install_message">The style stays installed on the device, so you can switch back to it any time without downloading it again.</string>
+    <string name="themestore_install_apply">Install and apply</string>
+    <string name="themestore_install_only">Install, apply later</string>
+    <string name="themestore_remove_title">Remove %1$s?</string>
+    <string name="themestore_remove_message">This uninstalls the style. If it is in use, the default comes back. You can download it again at any time.</string>
+    <string name="themestore_download_failed">Couldn\'t download this style. Check your connection and try again.</string>
+    <string name="themestore_install_failed">Couldn\'t install this style.</string>
+    <string name="themestore_apply_failed">Couldn\'t apply this style.</string>
+    <string name="themestore_remove_failed">Couldn\'t remove this style.</string>
+    <string name="themestore_catalog_error">Couldn\'t load the styles. Check your connection.</string>
+    <!-- Fonts -->
+    <string name="themestore_font_title">Styl czcionki</string>
+    <string name="themestore_font_add">Dodaj czcionkę</string>
+    <string name="themestore_font_apply_failed">Nie udało się zastosować czcionki</string>
+    <string name="themestore_font_invalid_file">Nieprawidłowy plik czcionki</string>
+    <string name="themestore_font_preview_quote">The quick brown fox jumps over the lazy dog.</string>
+    <string name="themestore_font_sample_glyphs">Aa</string>
+    <string name="themestore_font_sample_short">The quick brown fox</string>
+    <string name="themestore_font_sample_alphabet">ABCDEFGHIJKLM abcdefghijklm</string>
+    <string name="themestore_font_current">Aktualna czcionka</string>
+    <string name="themestore_font_system_section">Czcionki systemowe</string>
+    <string name="themestore_font_custom_section">Własna czcionka</string>
+    <string name="themestore_font_replace_custom">Zainstaluj inną czcionkę</string>
+    <string name="themestore_font_reading">Czytanie pliku z czcionką…</string>
+    <string name="themestore_font_install_failed">Nie można zainstalować czcionki (błąd %1$d)</string>
+    <string name="themestore_font_apply_systemui_message">Aplikacje natychmiast przełączają się na %1$s. Pasek stanu, ekran blokady i szybkie ustawienia przełączają się po ponownym uruchomieniu SystemUI.</string>
+    <string name="themestore_font_apply_reboot_message">Spowoduje to usunięcie własnej czcionki i przełączenie na czcionkę %1$s. Aby wszystkie aplikacje zaczęły korzystać z nowej czcionki, konieczne jest ponowne uruchomienie.</string>
+    <string name="themestore_font_install_message">Ta czcionka będzie używana w tekście systemowym i aplikacjach, dopóki nie wybierzesz innej czcionki. Zainstalowany jest tylko styl zawarty w tym pliku, więc tekst pogrubiony i kursywa są generowane na jego podstawie. Styl czcionki zostaje przywrócony do wartości domyślnej, ażeby zmiany zaczęły obowiązywać wszędzie, konieczne jest ponowne uruchomienie.</string>
+    <string name="themestore_font_pending_systemui_body">Ustawiono %1$s. Pasek stanu, ekran blokady i szybkie ustawienia zachowują poprzednią czcionkę do momentu ponownego uruchomienia SystemUI.</string>
+    <string name="themestore_font_footer">Style czcionek udostępniane przez system zostały wymienione powyżej. Aby użyć własnej czcionki, dotknij opcji „Dodaj czcionkę” i wybierz plik .ttf lub .otf o rozmiarze do 64 MB. Możesz również pobrać czcionkę z serwisu Google Fonts w sekcji „Czcionki online”. Czcionka własna jest stosowana we wszystkich tekstach systemowych i aplikacjach, które korzystają ze standardowych czcionek interfejsu użytkownika.</string>
+    <string name="themestore_font_error_title">Nie można zmienić czcionki</string>
+    <string name="themestore_font_error_updater_disabled">Na tym urządzeniu nie są dostępne własne czcionki. Wymagają one obsługi funkcji fs-verity w jądrze systemu oraz na partycji danych.</string>
+    <string name="themestore_font_error_invalid_file">Ten plik nie jest czcionką, z której może korzystać system. Obsługiwane są wyłącznie czcionki OpenType (.ttf, .otf) o rozmiarze do 64 MB.</string>
+    <string name="themestore_font_error_invalid_name">Ta czcionka nie ma nazwy PostScript, więc system nie może jej zarejestrować.</string>
+    <string name="themestore_font_error_downgrading">System posiada już nowszą wersję tej czcionki.</string>
+    <string name="themestore_font_error_verification">System nie mógł zabezpieczyć pliku czcionki za pomocą fs-verity, więc nie został on zainstalowany.</string>
+    <string name="themestore_font_error_storage">System nie mógł zapisać czcionki. Sprawdź, czy jest wystarczająca ilość wolnego miejsca, i spróbuj ponownie.</string>
+    <!-- Online fonts (Google Fonts) -->
+    <string name="themestore_online_fonts_title">Czcionki online</string>
+    <string name="themestore_online_fonts_browse">Przeglądaj czcionki Google</string>
+    <string name="themestore_online_fonts_browse_summary">Odkryj ponad 1800 darmowych czcionek z Google i nadaj całemu telefonowi nowy wygląd</string>
+    <string name="themestore_online_fonts_search">Wyszukiwanie czcionek</string>
+    <string name="themestore_online_fonts_sort_name">A–Z</string>
+    <string name="themestore_online_fonts_category_sans">Bezszeryfowa</string>
+    <string name="themestore_online_fonts_category_serif">Szeryfowa</string>
+    <string name="themestore_online_fonts_category_display">Ekran</string>
+    <string name="themestore_online_fonts_category_handwriting">Pismo ręczne</string>
+    <string name="themestore_online_fonts_category_mono">Stała szerokość</string>
+    <plurals name="themestore_online_fonts_styles">
+        <item quantity="one">%d styl</item>
+        <item quantity="few">%d style</item>
+        <item quantity="many">%d stylów</item>
+        <item quantity="other">%d stylów</item>
+    </plurals>
+    <string name="themestore_online_fonts_empty_title">Nie znaleziono czcionek</string>
+    <string name="themestore_online_fonts_empty_body">Spróbuj innej nazwy lub kategorii.</string>
+    <string name="themestore_online_fonts_downloading_progress">Pobieranie… %1$d%%</string>
+    <string name="themestore_online_fonts_download_failed">Nie można pobrać tego stylu.</string>
+    <string name="themestore_online_fonts_footer">Czcionki pochodzą z serwisu Google Fonts i są dostępne bezpłatnie. Dotknij jednej z nich, aby obejrzeć ją w całości przed zainstalowaniem, lub pobierz ją, aby zainstalować później. Pobrane czcionki są wyświetlane na początku listy i działają bez połączenia z internetem. Instalowany jest tylko wybrany styl, a aby zastosować go wszędzie, konieczne jest ponowne uruchomienie urządzenia.</string>
+    <string name="themestore_online_fonts_offline">Jesteś offline. Wyświetlanie pobranych czcionek.</string>
+    <string name="themestore_font_weight_thin">Cienka</string>
+    <string name="themestore_font_weight_extra_light">Bardzo cienka</string>
+    <string name="themestore_font_weight_light">Cienka</string>
+    <string name="themestore_font_weight_regular">Standardowa</string>
+    <string name="themestore_font_weight_medium">Średnia</string>
+    <string name="themestore_font_weight_semi_bold">Średnio pogrubiona</string>
+    <string name="themestore_font_weight_bold">Pogrubiona</string>
+    <string name="themestore_font_weight_extra_bold">Bardzo pogrubiona</string>
+    <string name="themestore_font_weight_black">Czarna</string>
+    <string name="themestore_font_variant_italic">Kursywa</string>
+    <string name="themestore_font_variant_weight_italic">%1$s kursywa</string>
+    <string name="themestore_font_overlay_reset_failed">Zainstalowano własną czcionkę, ale nie udało się przywrócić domyślnego stylu czcionki</string>
+    <!-- System emoji -->
+    <string name="themestore_emoji_title">Emotikony systemowe</string>
+    <string name="themestore_emoji_presets_section">Style emotikonów</string>
+    <string name="themestore_emoji_downloading">Pobieranie %1$s… %2$d%%</string>
+    <string name="themestore_emoji_download_only">Pobierz, zastosuj później</string>
+    <string name="themestore_emoji_error_download">Nie można pobrać czcionki emotikonów. Sprawdź połączenie i spróbuj ponownie.</string>
+    <string name="themestore_emoji_error_checksum">Pobrana czcionka emotikonów nie pasuje do oczekiwanego pliku. Spróbuj ponownie później.</string>
+    <string name="themestore_emoji_custom_section">Własne emotikony</string>
+    <string name="themestore_emoji_replace_custom">Zainstaluj inną czcionkę emotikonów</string>
+    <string name="themestore_emoji_current">Bieżące emotikony</string>
+    <string name="themestore_emoji_add">Wybierz własną czcionkę emotikonów</string>
+    <string name="themestore_emoji_removing">Usuwanie własnych emotikonów…</string>
+    <string name="themestore_emoji_updating_apps">Aktualizacja emotikonów w aplikacjach…</string>
+    <string name="themestore_emoji_install_message">Te emotikony zastępują emotikony systemowe we wszystkich aplikacjach korzystających z czcionki systemowej. Ponowne uruchomienie teraz spowoduje ponowne uruchomienie systemowego interfejsu użytkownika i zamknięcie wszystkich uruchomionych aplikacji, dzięki czemu będą one korzystać z nowych emotikonów. Jeśli ponowne uruchomienie nastąpi później, zmiana nastąpi w każdej aplikacji przy jej następnym uruchomieniu.</string>
+    <string name="themestore_emoji_remove_title">Usunąć własne emotikony?</string>
+    <string name="themestore_emoji_remove_message">Emotikony systemowe powracają po ponownym uruchomieniu systemowego interfejsu użytkownika i aplikacji. Ponowne uruchomienie spowoduje zamknięcie wszystkich uruchomionych aplikacji. Czcionki emotikonów skopiowane do aplikacji zostaną usunięte, więc aplikacje te pobiorą je ponownie, a aplikacje, których to dotyczy, zostaną przymusowo zatrzymane.</string>
+    <string name="themestore_emoji_pending_systemui_body">Ustawiono emotikony %1$s. Systemowy interfejs użytkownika i uruchomione aplikacje zachowują poprzednie emotikony do momentu ponownego uruchomienia. Ponowne uruchomienie powoduje zamknięcie wszystkich uruchomionych aplikacji.</string>
+    <string name="themestore_emoji_apps_section">Aplikacje zewnętrzne</string>
+    <string name="themestore_emoji_apps_summary">Niektóre aplikacje zawierają własne emotikony lub umożliwiają ich pobranie (np. Facebook, Messenger oraz aplikacje korzystające z emotikonów do pobrania z Google). Zresetowanie tych ustawień powoduje zastąpienie ich czcionką emotikonów użytkownika.</string>
+    <string name="themestore_emoji_apps_reset">Zresetuj aplikacje zewnętrzne</string>
+    <string name="themestore_emoji_apps_confirm">Ta operacja zastępuje czcionkę emotikonów czcionką użytkownika we wszystkich czcionkach emotikonów zapisanych w danych aplikacji, blokuje pobieranie własnych czcionek przez Facebooka i Messengera, czyści pamięć podręczną tych aplikacji oraz klawiatury Gboard, a także wyłącza dostawcę czcionek w usługach Google Play. Aplikacje, których to dotyczy, zostaną przymusowo zatrzymane. Uruchom tę operację ponownie po aktualizacji tych aplikacji.</string>
+    <string name="themestore_emoji_apps_restore_summary">Jeśli aplikacje takie jak Gboard, Facebook czy Messenger nadal wyświetlają emotikony z czcionki, którą usunięto, przywrócenie ich spowoduje usunięcie skopiowanych czcionek emotikonów, dzięki czemu każda aplikacja ponownie pobierze własną czcionkę.</string>
+    <string name="themestore_emoji_apps_restore">Przywróć zewnętrzne aplikacje</string>
+    <string name="themestore_emoji_apps_restore_confirm">Spowoduje to usunięcie wszystkich czcionek emotikonów zapisanych w danych aplikacji, umożliwi aplikacjom Facebook i Messenger ponowne pobranie własnych czcionek, wyczyści pamięć podręczną tych aplikacji oraz aplikacji Gboard, a także ponownie włączy dostawcę czcionek usług Google Play. Dotyczy to aplikacji, które zostaną przymusowo zatrzymane.</string>
+    <string name="themestore_emoji_apps_restored">Aplikacje, które korzystały ze skopiowanej czcionki emotikony, znów pobierają własną.</string>
+    <plurals name="themestore_emoji_apps_done">
+        <item quantity="one">W danych aplikacji zastąpiono czcionkę emotikony %1$d. Aplikacje korzystające z emotikonów do pobrania będą teraz wyświetlać emotikony systemowe.</item>
+        <item quantity="few">W danych aplikacji zastąpiono czcionki emotikonów %1$d. Aplikacje korzystające z emotikonów do pobrania będą teraz wyświetlać emotikony systemowe.</item>
+        <item quantity="many">W danych aplikacji zastąpiono czcionek emotikonów %1$d. Aplikacje korzystające z emotikonów do pobrania będą teraz wyświetlać emotikony systemowe.</item>
+        <item quantity="other">W danych aplikacji zastąpiono czcionek emotikonów %1$d. Aplikacje korzystające z emotikonów do pobrania będą teraz wyświetlać emotikony systemowe.</item>
+    </plurals>
+    <string name="themestore_emoji_footer">Style emotikonów są pobierane z repozytorium motywów crDroid i zapisywane na urządzeniu, dzięki czemu można przełączać się między nimi bez konieczności ponownego pobierania. Można również dodawać własną czcionkę emotikonów w formacie .ttf o rozmiarze do 128 MB, na przykład z modułu Magisk dla emotikonów (system/fonts/NotoColorEmoji.ttf). Emotikony, których brakuje w czcionce, nadal pochodzą z zestawu systemowego.</string>
+    <string name="themestore_emoji_error_title">Nie można zmienić emotikony</string>
+    <string name="themestore_emoji_error_invalid_file">Ten plik nie jest czcionką emotikony, z której może korzystać system. Wybierz czcionkę w formacie .ttf o rozmiarze nieprzekraczającym 128 MB, zawierającą kolorowe emotikony.</string>
+    <string name="themestore_emoji_error_not_installed">Zainstaluj najpierw własną czcionkę emotikon.</string>
+    <string name="themestore_emoji_error_generic">Nie udało się zmienić emotikonów (błąd %1$d)</string>
+    <!-- Clock style -->
+    <string name="themestore_clock_title">Własny styl zegara</string>
+    <string name="themestore_clock_swipe_hint">Przesuń palcem w lewo lub w prawo, aby wyświetlić podgląd stylów zegara</string>
+    <string name="themestore_clock_browse_all">Przeglądaj wszystkie zegary</string>
+    <string name="themestore_clock_applied">Zastosowano <xliff:g id="clock_name" example="OnePlus Clock">%1$s</xliff:g></string>
+    <string name="themestore_clock_font_title">Styl czcionki zegara</string>
+    <string name="themestore_clock_color_mode_title">Własny tryb kolorów zegara</string>
+    <string name="themestore_clock_opacity_title">Własna przezroczystość zegara</string>
+    <string name="themestore_clock_opacity_summary">Dostosuj przezroczystość własnego stylu zegara</string>
+    <string name="themestore_clock_size_title">Rozmiar zegara</string>
+    <string name="themestore_clock_size_summary">Skaluj zegar ekranu blokady</string>
+    <string name="themestore_clock_dynamic_size_title">Dynamiczny rozmiar zegara</string>
+    <string name="themestore_clock_dynamic_size_summary">Powiększaj zegar, gdy na ekranie blokady nie ma żadnych powiadomień ani plików multimedialnych. Bardzo duże style zegara zachowują swój rozmiar</string>
+    <string name="themestore_clock_margin_top_title">Własna wysokość zegara</string>
+    <string name="themestore_clock_margin_top_summary">Dostosuj wysokość własnego stylu zegara</string>
+    <string name="themestore_clock_aod_anim_title">Własna animacja zegara ekranu zawsze włączonego</string>
+    <string name="themestore_clock_aod_anim_summary">Ustaw animację w trybie ekran zawsze włączony dla własnego stylu zegara</string>
+    <string name="themestore_clock_footer">Ten styl zegara zastępuje style zegarów AOSP własnymi zegarami. Funkcja SmartSpace zostanie wyłączona. W zamian za to możesz włączyć i korzystać z własnej prognozy pogody.</string>
+    <!-- Color picker -->
+    <string name="themestore_color_picker_title">Wybierz kolor</string>
+    <string name="themestore_color_picker_hex_rgb">Hex (#RRGGBB)</string>
+    <string name="themestore_color_picker_hex_invalid">Wprowadź poprawny kolor szesnastkowy</string>
+    <string name="themestore_color_picker_presets">Szablony</string>
+    <string name="themestore_color_picker_reset">Przywróć domyślne</string>
+    <!-- Signal icons -->
+    <string name="themestore_signal_title">Styl ikony sygnału</string>
+    <string name="themestore_signal_current">Current signal icons</string>
+    <string name="themestore_signal_footer">Signal icon styles change the mobile network bars in the status bar and quick settings. They come from crDroid\'s theme repository: install one right away, or download it to install later without a connection. Touch and hold an installed style to remove it.</string>
+    <!-- Wi-Fi icons -->
+    <string name="themestore_wifi_title">Styl ikony WiFi</string>
+    <string name="themestore_wifi_current">Current Wi-Fi icons</string>
+    <string name="themestore_wifi_footer">Wi-Fi icon styles change the Wi-Fi signal icons in the status bar and quick settings. They come from crDroid\'s theme repository: install one right away, or download it to install later without a connection. Touch and hold an installed style to remove it.</string>
+    <!-- Icon packs -->
+    <string name="themestore_iconpack_title">Pakiet ikon</string>
+    <string name="themestore_iconpack_current">Current icon pack</string>
+    <string name="themestore_iconpack_footer">Icon packs change the system icons in quick settings, the status bar and Settings. They come from crDroid\'s theme repository: install one right away, or download it to install later without a connection. Touch and hold an installed pack to remove it.</string>
+    <!-- Battery styles -->
+    <string name="themestore_battery_title">Battery icon theme</string>
+    <string name="themestore_battery_current">Current battery icon</string>
+    <string name="themestore_battery_footer">Battery icon themes redraw the status bar battery icon. While one is applied, it replaces the battery style chosen in the status bar settings. They come from crDroid\'s theme repository: install one right away, or download it to install later without a connection. Touch and hold an installed theme to remove it.</string>
+    <!-- Charging animations -->
+    <string name="themestore_charging_title">Animacja ładowania</string>
+    <string name="themestore_charging_current">Current charging animation</string>
+    <string name="themestore_charging_footer">Charging animations play when the device is plugged in. They come from crDroid\'s theme repository: install one right away, or download it to install later without a connection. Touch and hold an installed animation to remove it.</string>
+    <!-- Back gestures -->
+    <string name="themestore_backgesture_title">Back gesture arrow style</string>
+    <string name="themestore_backgesture_current">Current arrow style</string>
+    <string name="themestore_backgesture_footer">Arrow styles change the arrow shown while swiping back from the screen edge. They come from crDroid\'s theme repository: install one right away, or download it to install later without a connection. Touch and hold an installed style to remove it.</string>
+</resources>
