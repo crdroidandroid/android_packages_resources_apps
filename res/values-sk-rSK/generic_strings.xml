@@ -34,4 +34,23 @@
     <string name="generic_resume">Resume</string>
     <string name="generic_stop">Stop</string>
     <string name="generic_close">Close</string>
+    <string name="generic_default">Predvolená</string>
+    <string name="generic_selected">Selected</string>
+    <string name="generic_custom">Vlastná</string>
+    <string name="generic_replace">Replace</string>
+    <string name="generic_remove">Remove</string>
+    <string name="generic_all">All</string>
+    <string name="generic_downloading">Downloading…</string>
+    <string name="generic_downloaded">Downloaded</string>
+    <string name="generic_delete_download">Delete download</string>
+    <string name="generic_reset">Resetovať</string>
+    <string name="generic_restore">Restore</string>
+    <string name="generic_clear_search">Vyčistiť vyhľadávanie</string>
+    <string name="generic_reboot_now">Reboot now</string>
+    <string name="generic_restart_systemui">Restart SystemUI</string>
+    <string name="generic_systemui_restarting">Reštartuje sa systémové používateľské rozhranie na použitie zmien...</string>
+    <string name="generic_apply">Použiť</string>
+    <string name="generic_select">Select</string>
+    <string name="generic_accent_color">Farba zvýraznenia</string>
+    <string name="generic_custom_color">Vlastná farba</string>
 </resources>
