@@ -1,0 +1,185 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: crDroid Android Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <!-- Common -->
+    <string name="themestore_download_only">ダウンロードのみ、後でインストールする</string>
+    <string name="themestore_download_done">%1$sをダウンロードしました</string>
+    <string name="themestore_download_deleted">%1$s が削除されました</string>
+    <string name="themestore_download_size">ダウンロード・ %1$s</string>
+    <string name="themestore_downloaded_size">ダウンロード済み · %1$s</string>
+    <string name="themestore_applying">適用中%1$s…</string>
+    <string name="themestore_installing">%1$sをインストール中…</string>
+    <string name="themestore_apply_restart_later">適用して、後でシステムUIを再起動する</string>
+    <string name="themestore_apply_reboot_now">適用して、今すぐ再起動する</string>
+    <string name="themestore_apply_reboot_later">適用して、後で再起動する</string>
+    <string name="themestore_apply_restart_systemui_now">適用して、今すぐシステムUIを再起動する</string>
+    <string name="themestore_apply_restart_now">適用して再起動</string>
+    <string name="themestore_install_reboot_now">インストールして、今すぐ再起動する</string>
+    <string name="themestore_install_reboot_later">インストールして、後で再起動する</string>
+    <string name="themestore_install_restart_now">インストールして、今すぐ再起動する</string>
+    <string name="themestore_install_restart_later">インストールして、後で再起動する</string>
+    <string name="themestore_remove_restart_now">削除して、今すぐ再起動</string>
+    <string name="themestore_remove_restart_later">削除して、後で再起動</string>
+    <string name="themestore_pending_reboot_title">再起動して終了</string>
+    <string name="themestore_pending_reboot_body">%1$s is set. Some apps keep the previous style until you reboot.</string>
+    <string name="themestore_pending_systemui_title">システム UI を再起動して終了</string>
+    <string name="themestore_on_device_section">On this device</string>
+    <string name="themestore_available_section">Available to download</string>
+    <string name="themestore_all_installed">Every style from the theme repository is already on this device.</string>
+    <string name="themestore_downloading">Downloading %1$s…</string>
+    <string name="themestore_removing">Removing %1$s…</string>
+    <string name="themestore_update_available">Update available</string>
+    <string name="themestore_install_message">The style stays installed on the device, so you can switch back to it any time without downloading it again.</string>
+    <string name="themestore_install_apply">Install and apply</string>
+    <string name="themestore_install_only">Install, apply later</string>
+    <string name="themestore_remove_title">Remove %1$s?</string>
+    <string name="themestore_remove_message">This uninstalls the style. If it is in use, the default comes back. You can download it again at any time.</string>
+    <string name="themestore_download_failed">Couldn\'t download this style. Check your connection and try again.</string>
+    <string name="themestore_install_failed">Couldn\'t install this style.</string>
+    <string name="themestore_apply_failed">Couldn\'t apply this style.</string>
+    <string name="themestore_remove_failed">Couldn\'t remove this style.</string>
+    <string name="themestore_catalog_error">Couldn\'t load the styles. Check your connection.</string>
+    <!-- Fonts -->
+    <string name="themestore_font_title">フォントスタイル</string>
+    <string name="themestore_font_add">フォントを追加</string>
+    <string name="themestore_font_apply_failed">フォントの適用に失敗しました</string>
+    <string name="themestore_font_invalid_file">無効なフォントファイルです</string>
+    <string name="themestore_font_preview_quote">The quick brown fox jumps over the lazy dog.</string>
+    <string name="themestore_font_sample_glyphs">Aa</string>
+    <string name="themestore_font_sample_short">The quick brown fox</string>
+    <string name="themestore_font_sample_alphabet">ABCDEFGHIJKLM abcdefghijklm</string>
+    <string name="themestore_font_current">現在のフォント</string>
+    <string name="themestore_font_system_section">システムフォント</string>
+    <string name="themestore_font_custom_section">カスタムフォント</string>
+    <string name="themestore_font_replace_custom">別のフォントをインストールする</string>
+    <string name="themestore_font_reading">フォントファイルを読み込み中…</string>
+    <string name="themestore_font_install_failed">フォントをインストールできませんでした（ %1$d エラー）</string>
+    <string name="themestore_font_apply_systemui_message">アプリはすぐに %1$s に切り替わります。システムUIの再起動後にステータスバー、ロック画面、クイック設定を切り替えます。</string>
+    <string name="themestore_font_apply_reboot_message">これによりカスタムフォントが削除され、 %1$sに切り替わります。すべてのアプリが新しいフォントを使用する前に再起動が必要です。</string>
+    <string name="themestore_font_install_message">別のフォントを選択するまで、システムとアプリのテキストに適用されます。選択したスタイルのみがインストールされるため、太字や斜体は自動生成されます。初期設定に戻すと、全体に反映するため再起動が必要です。</string>
+    <string name="themestore_font_pending_systemui_body">%1$s が設定されています。ステータスバー、ロック画面、クイック設定はシステムUIが再起動するまで以前のフォントを維持します。</string>
+    <string name="themestore_font_footer">システムが提供するフォントスタイルは、上記に一覧表示されています。独自のフォントを使用するには、「フォントを追加」をタップし、64MB以内の.ttfまたは.otfファイルを選択してください。「オンラインフォント」からGoogle Fontsのフォントをダウンロードすることも可能です。追加したカスタムフォントは、標準のUIフォントを使用しているシステムおよびアプリ内のすべてのテキストに適用されます。</string>
+    <string name="themestore_font_error_title">フォントを変更できませんでした</string>
+    <string name="themestore_font_error_updater_disabled">カスタムフォントはこのデバイスでは使用できません。カーネルとデータパーティションで fs-verity サポートが必要です。</string>
+    <string name="themestore_font_error_invalid_file">このファイルはシステムが使用できるフォントではありません。最大 64 MB の OpenType フォント (.ttf, .otf) のみがサポートされています。</string>
+    <string name="themestore_font_error_invalid_name">このフォントには PostScript 名がないため、システムは登録できません。</string>
+    <string name="themestore_font_error_downgrading">システムはすでにこのフォントの新しいバージョンを持っています。</string>
+    <string name="themestore_font_error_verification">システムは fs-verity でフォントファイルを保護できなかったので、インストールされていませんでした。</string>
+    <string name="themestore_font_error_storage">システムはフォントを保存できませんでした。空き容量があることを確認して再度お試し下さい。</string>
+    <!-- Online fonts (Google Fonts) -->
+    <string name="themestore_online_fonts_title">オンラインフォント</string>
+    <string name="themestore_online_fonts_browse">Google Fontsを閲覧</string>
+    <string name="themestore_online_fonts_browse_summary">Googleが提供する1,800種類以上の無料フォントをチェックして、スマホの見た目を一新してみましょう</string>
+    <string name="themestore_online_fonts_search">フォントを検索</string>
+    <string name="themestore_online_fonts_sort_name">名前順</string>
+    <string name="themestore_online_fonts_category_sans">サンセリフ</string>
+    <string name="themestore_online_fonts_category_serif">セリフ</string>
+    <string name="themestore_online_fonts_category_display">ディスプレイ</string>
+    <string name="themestore_online_fonts_category_handwriting">手書き</string>
+    <string name="themestore_online_fonts_category_mono">等幅</string>
+    <plurals name="themestore_online_fonts_styles">
+        <item quantity="other">%d種類のスタイル</item>
+    </plurals>
+    <string name="themestore_online_fonts_empty_title">フォントが見つかりません</string>
+    <string name="themestore_online_fonts_empty_body">別の名前やカテゴリをお試しください。</string>
+    <string name="themestore_online_fonts_downloading_progress">ダウンロード中… %1$d%%</string>
+    <string name="themestore_online_fonts_download_failed">このスタイルをダウンロードできませんでした。</string>
+    <string name="themestore_online_fonts_footer">フォントは Google Fonts から提供されており、無料で使用できます。タップするとインストール前に全体のプレビューを確認でき、ダウンロードして後からインストールすることもできます。ダウンロード済みのフォントは一覧の先頭に表示され、オフラインでも使用できます。選択したスタイルのみがインストールされ、システム全体に適用するには再起動が必要です。</string>
+    <string name="themestore_online_fonts_offline">オフラインです。ダウンロードしたフォントを表示しています。</string>
+    <string name="themestore_font_weight_thin">細め</string>
+    <string name="themestore_font_weight_extra_light">極細</string>
+    <string name="themestore_font_weight_light">細字</string>
+    <string name="themestore_font_weight_regular">通常</string>
+    <string name="themestore_font_weight_medium">中字</string>
+    <string name="themestore_font_weight_semi_bold">中太</string>
+    <string name="themestore_font_weight_bold">太字</string>
+    <string name="themestore_font_weight_extra_bold">極太</string>
+    <string name="themestore_font_weight_black">最太</string>
+    <string name="themestore_font_variant_italic">斜体</string>
+    <string name="themestore_font_variant_weight_italic">%1$s（斜体）</string>
+    <string name="themestore_font_overlay_reset_failed">カスタムフォントがインストールされていますが、フォントスタイルをデフォルトに戻すことができませんでした</string>
+    <!-- System emoji -->
+    <string name="themestore_emoji_title">システムの絵文字</string>
+    <string name="themestore_emoji_presets_section">絵文字のスタイル</string>
+    <string name="themestore_emoji_downloading">ダウンロード中 %1$s… %2$d%%</string>
+    <string name="themestore_emoji_download_only">ダウンロードのみ、後で適用する</string>
+    <string name="themestore_emoji_error_download">絵文字フォントをダウンロードできませんでした。接続を確認して再度お試し下さい。</string>
+    <string name="themestore_emoji_error_checksum">ダウンロードした絵文字フォントが想定されたファイルと一致しませんでした。後でもう一度お試しください。</string>
+    <string name="themestore_emoji_custom_section">カスタム絵文字</string>
+    <string name="themestore_emoji_replace_custom">別の絵文字フォントをインストールする</string>
+    <string name="themestore_emoji_current">現在の絵文字</string>
+    <string name="themestore_emoji_add">カスタム絵文字フォントを選択</string>
+    <string name="themestore_emoji_removing">カスタム絵文字を削除しています…</string>
+    <string name="themestore_emoji_updating_apps">アプリ内の絵文字を更新しています…</string>
+    <string name="themestore_emoji_install_message">システムフォントを使用しているすべてのアプリで、標準の絵文字がこの絵文字に置き換わります。今すぐ再起動するとシステムUIが再起動し、新しい絵文字を反映するために実行中のアプリがすべて終了します。後で再起動する場合は、各アプリの次回起動時に切り替わります。</string>
+    <string name="themestore_emoji_remove_title">カスタム絵文字を削除しますか?</string>
+    <string name="themestore_emoji_remove_message">システムUIおよびアプリが再起動すると、システム標準の絵文字が元に戻ります。再起動を実行すると、現在実行中のすべてのアプリが終了します。アプリ内にコピーされていた絵文字フォントは削除されるため、各アプリは改めて独自の絵文字フォントを取得し直すことになります。また、影響を受けるアプリは強制停止されます。</string>
+    <string name="themestore_emoji_pending_systemui_body">%1$s の絵文字が設定されています。システムUIと実行中のアプリは再起動するまで以前の絵文字を保持します。再起動すると実行中のすべてのアプリが閉じます。</string>
+    <string name="themestore_emoji_apps_section">サードパーティのアプリ</string>
+    <string name="themestore_emoji_apps_summary">一部のアプリ（Facebook、Messenger、およびGoogleのダウンロード可能な絵文字を利用するアプリなど）は、独自の絵文字を同梱またはダウンロードする仕組みになっています。これらをリセットすると、それらのアプリが持つ絵文字フォントが、あなたの絵文字フォントで上書きされます。</string>
+    <string name="themestore_emoji_apps_reset">サードパーティのアプリをリセット</string>
+    <string name="themestore_emoji_apps_confirm">アプリデータ内に保存されているすべての絵文字フォントにカスタム絵文字フォントを上書きコピーし、FacebookとMessengerによる独自絵文字のダウンロードを停止します。また、対象アプリとGboardのキャッシュを消去し、Google Play開発者サービスのフォントプロバイダを無効にします。影響を受けるアプリは強制停止されます。これらのアプリがアップデートされた場合は、再度実行してください。</string>
+    <string name="themestore_emoji_apps_restore_summary">Gboard、Facebook、Messengerなどのアプリがまだあなたが削除したフォントから絵文字を表示している場合、 復元すると、コピーされた絵文字フォントが削除され、各アプリが再び独自のフォントを取得するようになります。</string>
+    <string name="themestore_emoji_apps_restore">サードパーティのアプリをリセット</string>
+    <string name="themestore_emoji_apps_restore_confirm">これにより、アプリデータ内に保存されているすべての絵文字フォントが削除され、FacebookおよびMessengerがそれぞれ独自の絵文字フォントを再ダウンロードできるようになります。また、これらのアプリとGboardのキャッシュが消去され、Google Play開発者サービスのフォントプロバイダー機能が再び有効になります。対象となるアプリは強制停止されます。</string>
+    <string name="themestore_emoji_apps_restored">コピーされた絵文字フォントを持つアプリが再度取得されるようになりました。</string>
+    <plurals name="themestore_emoji_apps_done">
+        <item quantity="other">アプリデータ内の %1$d 個の絵文字フォントを置き換えました。ダウンロード可能な絵文字を使用するアプリでは、システムの絵文字が使用されるようになります。</item>
+    </plurals>
+    <string name="themestore_emoji_footer">絵文字スタイルはcrDroidのテーマリポジトリからダウンロードされ、デバイス内に保存されます。そのため、一度ダウンロードしてしまえば、再ダウンロードすることなくスタイルを切り替えることが可能です。また、最大128MBまでの独自の絵文字フォント（.ttf形式）を追加することもできます。例えば、絵文字用Magiskモジュールに含まれるフォント（system/fonts/NotoColorEmoji.ttfなど）を利用可能です。なお、追加したフォントに含まれていない絵文字については、引き続きシステム標準の絵文字が表示されます。</string>
+    <string name="themestore_emoji_error_title">絵文字を変更できませんでした</string>
+    <string name="themestore_emoji_error_invalid_file">このファイルはシステムが使用できる絵文字フォントではありません。カラー絵文字を含む最大 128 MB の .ttf フォントを選択してください。</string>
+    <string name="themestore_emoji_error_not_installed">最初にカスタム絵文字フォントをインストールしてください。</string>
+    <string name="themestore_emoji_error_generic">絵文字を変更できませんでした（ %1$d エラー）</string>
+    <!-- Clock style -->
+    <string name="themestore_clock_title">カスタム時計スタイル</string>
+    <string name="themestore_clock_swipe_hint">左右にスワイプして時計スタイルをプレビューできます</string>
+    <string name="themestore_clock_browse_all">すべての時計を閲覧する</string>
+    <string name="themestore_clock_applied"><xliff:g id="clock_name" example="OnePlus Clock">%1$s</xliff:g> が適用されました</string>
+    <string name="themestore_clock_font_title">時計のフォントスタイル</string>
+    <string name="themestore_clock_color_mode_title">カスタムクロックのカラーモード</string>
+    <string name="themestore_clock_opacity_title">時計の透明度</string>
+    <string name="themestore_clock_opacity_summary">カスタム時計スタイルの透明度を調整します</string>
+    <string name="themestore_clock_size_title">時計のサイズ</string>
+    <string name="themestore_clock_size_summary">ロック画面の時計のサイズを変更する</string>
+    <string name="themestore_clock_dynamic_size_title">ダイナミック時計サイズ</string>
+    <string name="themestore_clock_dynamic_size_summary">ロック画面に通知やメディアがない場合に時計を大きく表示します。非常に大きな時計スタイルはサイズを維持します</string>
+    <string name="themestore_clock_margin_top_title">時計の高さ</string>
+    <string name="themestore_clock_margin_top_summary">カスタム時計スタイルの高さを調整します</string>
+    <string name="themestore_clock_aod_anim_title">AODアニメーション</string>
+    <string name="themestore_clock_aod_anim_summary">カスタム時計スタイルの AOD アニメーションを設定します</string>
+    <string name="themestore_clock_footer">カスタム時計スタイルはAOSPの時計スタイルをカスタム時計に置き換えます。ロック画面のウィジェットは無効になります。代わりにカスタムの天候を有効にして使用できます。</string>
+    <!-- Color picker -->
+    <string name="themestore_color_picker_title">色を選択</string>
+    <string name="themestore_color_picker_hex_rgb">16進数 (#RRGGBB)</string>
+    <string name="themestore_color_picker_hex_invalid">有効な16進数の色を入力してください</string>
+    <string name="themestore_color_picker_presets">プリセット</string>
+    <string name="themestore_color_picker_reset">デフォルトにリセット</string>
+    <!-- Signal icons -->
+    <string name="themestore_signal_title">電波アイコンのスタイル</string>
+    <string name="themestore_signal_current">Current signal icons</string>
+    <string name="themestore_signal_footer">Signal icon styles change the mobile network bars in the status bar and quick settings. They come from crDroid\'s theme repository: install one right away, or download it to install later without a connection. Touch and hold an installed style to remove it.</string>
+    <!-- Wi-Fi icons -->
+    <string name="themestore_wifi_title">Wi-Fi アイコンスタイル</string>
+    <string name="themestore_wifi_current">Current Wi-Fi icons</string>
+    <string name="themestore_wifi_footer">Wi-Fi icon styles change the Wi-Fi signal icons in the status bar and quick settings. They come from crDroid\'s theme repository: install one right away, or download it to install later without a connection. Touch and hold an installed style to remove it.</string>
+    <!-- Icon packs -->
+    <string name="themestore_iconpack_title">アイコンパック</string>
+    <string name="themestore_iconpack_current">Current icon pack</string>
+    <string name="themestore_iconpack_footer">Icon packs change the system icons in quick settings, the status bar and Settings. They come from crDroid\'s theme repository: install one right away, or download it to install later without a connection. Touch and hold an installed pack to remove it.</string>
+    <!-- Battery styles -->
+    <string name="themestore_battery_title">Battery icon theme</string>
+    <string name="themestore_battery_current">Current battery icon</string>
+    <string name="themestore_battery_footer">Battery icon themes redraw the status bar battery icon. While one is applied, it replaces the battery style chosen in the status bar settings. They come from crDroid\'s theme repository: install one right away, or download it to install later without a connection. Touch and hold an installed theme to remove it.</string>
+    <!-- Charging animations -->
+    <string name="themestore_charging_title">充電時のアニメーション</string>
+    <string name="themestore_charging_current">Current charging animation</string>
+    <string name="themestore_charging_footer">Charging animations play when the device is plugged in. They come from crDroid\'s theme repository: install one right away, or download it to install later without a connection. Touch and hold an installed animation to remove it.</string>
+    <!-- Back gestures -->
+    <string name="themestore_backgesture_title">Back gesture arrow style</string>
+    <string name="themestore_backgesture_current">Current arrow style</string>
+    <string name="themestore_backgesture_footer">Arrow styles change the arrow shown while swiping back from the screen edge. They come from crDroid\'s theme repository: install one right away, or download it to install later without a connection. Touch and hold an installed style to remove it.</string>
+</resources>
