@@ -42,6 +42,7 @@
     <string name="themestore_apply_failed">Nem sikerült alkalmazni ezt a stílust.</string>
     <string name="themestore_remove_failed">Nem sikerült eltávolítani ezt a stílust.</string>
     <string name="themestore_catalog_error">Nem sikerült betölteni a stílusokat. Ellenőrizze a kapcsolatot.</string>
+    <string name="themestore_play_animation">Play animation</string>
     <!-- Fonts -->
     <string name="themestore_font_title">Betűstílus</string>
     <string name="themestore_font_add">Betűtípus hozzáadása</string>
@@ -184,4 +185,12 @@
     <string name="themestore_backgesture_title">Vissza-mozdulat nyílstílusa</string>
     <string name="themestore_backgesture_current">Aktuális nyílstílus</string>
     <string name="themestore_backgesture_footer">A nyílstílusok határozzák meg, milyen nyíl jelenik meg, amikor a képernyő széléről befelé húzva visszalép. Ezek a crDroid tématárából származnak: telepíthet egyet azonnal, vagy letöltheti, hogy később, internetkapcsolat nélkül telepítse. A már telepített stílusokat hosszan megnyomva távolíthatja el.</string>
+    <!-- UDFPS icons -->
+    <string name="themestore_udfps_icon_title">Fingerprint icon</string>
+    <string name="themestore_udfps_icon_current">Current fingerprint icon</string>
+    <string name="themestore_udfps_icon_footer">Fingerprint icons replace the icon shown over the in-display fingerprint sensor. They come from crDroid\'s theme repository: install one right away, or download it to install later without a connection. Touch and hold an installed icon to remove it.</string>
+    <!-- UDFPS animations -->
+    <string name="themestore_udfps_animation_title">Fingerprint animation</string>
+    <string name="themestore_udfps_animation_current">Current fingerprint animation</string>
+    <string name="themestore_udfps_animation_footer">Fingerprint animations play around the in-display fingerprint sensor while it reads your finger on the lock screen. Download an animation to see its preview, and tap the preview to play it. They come from crDroid\'s theme repository: install one right away, or download it to install later without a connection. Touch and hold an installed animation to remove it.</string>
 </resources>
