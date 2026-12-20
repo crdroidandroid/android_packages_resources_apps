@@ -42,7 +42,7 @@
     <string name="themestore_apply_failed">Nie można zastosować tego stylu.</string>
     <string name="themestore_remove_failed">Nie można usunąć tego stylu.</string>
     <string name="themestore_catalog_error">Nie można załadować stylów. Sprawdź swoje połączenie.</string>
-    <string name="themestore_play_animation">Play animation</string>
+    <string name="themestore_play_animation">Odtwórz animację</string>
     <!-- Fonts -->
     <string name="themestore_font_title">Styl czcionki</string>
     <string name="themestore_font_add">Dodaj czcionkę</string>
@@ -190,11 +190,11 @@
     <string name="themestore_backgesture_current">Bieżący styl strzałki</string>
     <string name="themestore_backgesture_footer">Style strzałek zmieniają wygląd strzałki wyświetlanej podczas przesuwania palcem w tył od krawędzi ekranu. Pochodzą one z repozytorium motywów crDroid: zainstaluj jeden od razu lub pobierz go, aby zainstalować później bez połączenia z internetem. Aby usunąć zainstalowany styl, dotknij i przytrzymaj go.</string>
     <!-- UDFPS icons -->
-    <string name="themestore_udfps_icon_title">Fingerprint icon</string>
-    <string name="themestore_udfps_icon_current">Current fingerprint icon</string>
-    <string name="themestore_udfps_icon_footer">Fingerprint icons replace the icon shown over the in-display fingerprint sensor. They come from crDroid\'s theme repository: install one right away, or download it to install later without a connection. Touch and hold an installed icon to remove it.</string>
+    <string name="themestore_udfps_icon_title">Ikona odcisku palca</string>
+    <string name="themestore_udfps_icon_current">Bieżąca ikona odcisku palca</string>
+    <string name="themestore_udfps_icon_footer">Ikony czytnika linii papilarnych zastępują ikonę wyświetlaną nad wbudowanym w wyświetlacz czytnikiem linii papilarnych. Pochodzą one z repozytorium motywów crDroid: zainstaluj jedną z nich od razu lub pobierz ją, aby zainstalować później bez połączenia z internetem. Aby usunąć zainstalowaną ikonę, dotknij i przytrzymaj ją.</string>
     <!-- UDFPS animations -->
-    <string name="themestore_udfps_animation_title">Fingerprint animation</string>
-    <string name="themestore_udfps_animation_current">Current fingerprint animation</string>
-    <string name="themestore_udfps_animation_footer">Fingerprint animations play around the in-display fingerprint sensor while it reads your finger on the lock screen. Download an animation to see its preview, and tap the preview to play it. They come from crDroid\'s theme repository: install one right away, or download it to install later without a connection. Touch and hold an installed animation to remove it.</string>
+    <string name="themestore_udfps_animation_title">Animacja odcisku palca</string>
+    <string name="themestore_udfps_animation_current">Bieżąca animacja odcisku palca</string>
+    <string name="themestore_udfps_animation_footer">Animacje odcisku palca wyświetlają się wokół wbudowanego w wyświetlacz czujnika linii papilarnych podczas skanowania palca na ekranie blokady. Pobierz animację, aby wyświetlić jej podgląd, a następnie dotknij podglądu, aby ją odtworzyć. Pochodzą one z repozytorium motywów crDroid: zainstaluj animację od razu lub pobierz ją, aby zainstalować później bez połączenia z internetem. Aby usunąć zainstalowaną animację, dotknij ją i przytrzymaj.</string>
 </resources>
