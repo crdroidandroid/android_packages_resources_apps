@@ -24,11 +24,11 @@
     <string name="themestore_remove_restart_now">移除并重启</string>
     <string name="themestore_remove_restart_later">移除，稍后重启</string>
     <string name="themestore_pending_reboot_title">重启完成设置</string>
-    <string name="themestore_pending_reboot_body">%1$s is set. Some apps keep the previous style until you reboot.</string>
+    <string name="themestore_pending_reboot_body">%1$s 已设置。部分应用需重启后才会更新样式。</string>
     <string name="themestore_pending_systemui_title">重启系统界面以完成设置</string>
-    <string name="themestore_on_device_section">On this device</string>
-    <string name="themestore_available_section">Available to download</string>
-    <string name="themestore_all_installed">Every style from the theme repository is already on this device.</string>
+    <string name="themestore_on_device_section">在此设备上</string>
+    <string name="themestore_available_section">可下载</string>
+    <string name="themestore_all_installed">主题仓库内所有样式已全部在本机安装。</string>
     <string name="themestore_downloading">Downloading %1$s…</string>
     <string name="themestore_removing">Removing %1$s…</string>
     <string name="themestore_update_available">Update available</string>
