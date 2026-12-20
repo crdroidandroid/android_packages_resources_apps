@@ -42,7 +42,7 @@
     <string name="themestore_apply_failed">无法应用该样式。</string>
     <string name="themestore_remove_failed">无法移除该样式。</string>
     <string name="themestore_catalog_error">无法加载样式列表，请检查网络连接。</string>
-    <string name="themestore_play_animation">Play animation</string>
+    <string name="themestore_play_animation">播放动画</string>
     <!-- Fonts -->
     <string name="themestore_font_title">字体</string>
     <string name="themestore_font_add">添加字体</string>
@@ -184,11 +184,11 @@
     <string name="themestore_backgesture_current">当前箭头样式</string>
     <string name="themestore_backgesture_footer">箭头样式修改从屏幕边缘侧滑返回时显示的箭头。样式来自 crDroid 主题仓库：可立即安装，也可先下载，之后离线安装。长按已安装样式可将其移除。</string>
     <!-- UDFPS icons -->
-    <string name="themestore_udfps_icon_title">Fingerprint icon</string>
-    <string name="themestore_udfps_icon_current">Current fingerprint icon</string>
-    <string name="themestore_udfps_icon_footer">Fingerprint icons replace the icon shown over the in-display fingerprint sensor. They come from crDroid\'s theme repository: install one right away, or download it to install later without a connection. Touch and hold an installed icon to remove it.</string>
+    <string name="themestore_udfps_icon_title">指纹图标</string>
+    <string name="themestore_udfps_icon_current">当前指纹图标</string>
+    <string name="themestore_udfps_icon_footer">指纹图标用于替换屏下指纹传感器上方显示的图标。图标来自 crDroid 主题仓库：可立即安装，也可先下载，之后离线安装。长按已安装图标可将其移除。</string>
     <!-- UDFPS animations -->
-    <string name="themestore_udfps_animation_title">Fingerprint animation</string>
-    <string name="themestore_udfps_animation_current">Current fingerprint animation</string>
-    <string name="themestore_udfps_animation_footer">Fingerprint animations play around the in-display fingerprint sensor while it reads your finger on the lock screen. Download an animation to see its preview, and tap the preview to play it. They come from crDroid\'s theme repository: install one right away, or download it to install later without a connection. Touch and hold an installed animation to remove it.</string>
+    <string name="themestore_udfps_animation_title">指纹动画</string>
+    <string name="themestore_udfps_animation_current">当前指纹动画</string>
+    <string name="themestore_udfps_animation_footer">锁屏上识别指纹时，指纹动画会在屏下指纹传感器周围播放。下载动画即可预览，点击预览画面播放。动画来自 crDroid 主题仓库：可立即安装，也可先下载，之后离线安装。长按已安装动画可将其移除。</string>
 </resources>
