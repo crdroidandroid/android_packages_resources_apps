@@ -29,27 +29,28 @@
     <string name="themestore_on_device_section">在此设备上</string>
     <string name="themestore_available_section">可下载</string>
     <string name="themestore_all_installed">主题仓库内所有样式已全部在本机安装。</string>
-    <string name="themestore_downloading">Downloading %1$s…</string>
-    <string name="themestore_removing">Removing %1$s…</string>
-    <string name="themestore_update_available">Update available</string>
-    <string name="themestore_install_message">The style stays installed on the device, so you can switch back to it any time without downloading it again.</string>
-    <string name="themestore_install_apply">Install and apply</string>
-    <string name="themestore_install_only">Install, apply later</string>
-    <string name="themestore_remove_title">Remove %1$s?</string>
-    <string name="themestore_remove_message">This uninstalls the style. If it is in use, the default comes back. You can download it again at any time.</string>
-    <string name="themestore_download_failed">Couldn\'t download this style. Check your connection and try again.</string>
-    <string name="themestore_install_failed">Couldn\'t install this style.</string>
-    <string name="themestore_apply_failed">Couldn\'t apply this style.</string>
-    <string name="themestore_remove_failed">Couldn\'t remove this style.</string>
-    <string name="themestore_catalog_error">Couldn\'t load the styles. Check your connection.</string>
+    <string name="themestore_downloading">下载中 %1$s…</string>
+    <string name="themestore_removing">移除中 %1$s…</string>
+    <string name="themestore_update_available">有可用更新</string>
+    <string name="themestore_install_message">该样式会保留在设备中，随时可以切换，无需重新下载。</string>
+    <string name="themestore_install_apply">安装并应用</string>
+    <string name="themestore_install_only">安装，稍后应用</string>
+    <string name="themestore_remove_title">是否移除 %1$s？</string>
+    <string name="themestore_remove_message">此操作将卸载该样式。若正在使用，会恢复为默认样式，你可以随时重新下载。</string>
+    <string name="themestore_download_failed">无法下载该样式，请检查网络连接后重试。</string>
+    <string name="themestore_install_failed">无法安装该样式。</string>
+    <string name="themestore_apply_failed">无法应用该样式。</string>
+    <string name="themestore_remove_failed">无法移除该样式。</string>
+    <string name="themestore_catalog_error">无法加载样式列表，请检查网络连接。</string>
+    <string name="themestore_play_animation">Play animation</string>
     <!-- Fonts -->
     <string name="themestore_font_title">字体</string>
     <string name="themestore_font_add">添加字体</string>
     <string name="themestore_font_apply_failed">应用字体失败</string>
     <string name="themestore_font_invalid_file">字体文件无效</string>
-    <string name="themestore_font_preview_quote">The quick brown fox jumps over the lazy dog.</string>
+    <string name="themestore_font_preview_quote">敏捷的棕色狐狸跳过懒狗。</string>
     <string name="themestore_font_sample_glyphs">Aa</string>
-    <string name="themestore_font_sample_short">The quick brown fox</string>
+    <string name="themestore_font_sample_short">敏捷的棕色狐狸</string>
     <string name="themestore_font_sample_alphabet">ABCDEFGHIJKLM abcdefghijklm</string>
     <string name="themestore_font_current">当前字体</string>
     <string name="themestore_font_system_section">系统字体</string>
@@ -160,26 +161,34 @@
     <string name="themestore_color_picker_reset">恢复默认</string>
     <!-- Signal icons -->
     <string name="themestore_signal_title">信号图标样式</string>
-    <string name="themestore_signal_current">Current signal icons</string>
-    <string name="themestore_signal_footer">Signal icon styles change the mobile network bars in the status bar and quick settings. They come from crDroid\'s theme repository: install one right away, or download it to install later without a connection. Touch and hold an installed style to remove it.</string>
+    <string name="themestore_signal_current">当前信号图标</string>
+    <string name="themestore_signal_footer">信号图标样式会更改状态栏和快捷设置里的移动网络信号格。样式来自 crDroid 主题仓库：可立即安装，也可先下载，之后离线安装。长按已安装样式可将其移除。</string>
     <!-- Wi-Fi icons -->
     <string name="themestore_wifi_title">WiFi 图标样式</string>
-    <string name="themestore_wifi_current">Current Wi-Fi icons</string>
-    <string name="themestore_wifi_footer">Wi-Fi icon styles change the Wi-Fi signal icons in the status bar and quick settings. They come from crDroid\'s theme repository: install one right away, or download it to install later without a connection. Touch and hold an installed style to remove it.</string>
+    <string name="themestore_wifi_current">当前 Wi‑Fi 图标</string>
+    <string name="themestore_wifi_footer">Wi‑Fi 图标样式会更改状态栏和快捷设置中的 Wi‑Fi 信号图标。样式来自 crDroid 主题仓库：可立即安装，也可先下载，之后离线安装。长按已安装样式可将其移除。</string>
     <!-- Icon packs -->
     <string name="themestore_iconpack_title">图标包</string>
-    <string name="themestore_iconpack_current">Current icon pack</string>
-    <string name="themestore_iconpack_footer">Icon packs change the system icons in quick settings, the status bar and Settings. They come from crDroid\'s theme repository: install one right away, or download it to install later without a connection. Touch and hold an installed pack to remove it.</string>
+    <string name="themestore_iconpack_current">当前图标包</string>
+    <string name="themestore_iconpack_footer">图标包会更改快捷设置、状态栏和设置内的系统图标。样式来自 crDroid 主题仓库：可立即安装，也可先下载，之后离线安装。长按已安装图标包可将其移除。</string>
     <!-- Battery styles -->
-    <string name="themestore_battery_title">Battery icon theme</string>
-    <string name="themestore_battery_current">Current battery icon</string>
-    <string name="themestore_battery_footer">Battery icon themes redraw the status bar battery icon. While one is applied, it replaces the battery style chosen in the status bar settings. They come from crDroid\'s theme repository: install one right away, or download it to install later without a connection. Touch and hold an installed theme to remove it.</string>
+    <string name="themestore_battery_title">电池图标主题</string>
+    <string name="themestore_battery_current">当前电池图标</string>
+    <string name="themestore_battery_footer">电池图标主题会重绘状态栏电池图标。启用后，它将替代状态栏设置里选择的电池样式。主题来自 crDroid 主题仓库：可立即安装，也可先下载，之后离线安装。长按已安装主题可将其移除。</string>
     <!-- Charging animations -->
     <string name="themestore_charging_title">充电动画</string>
-    <string name="themestore_charging_current">Current charging animation</string>
-    <string name="themestore_charging_footer">Charging animations play when the device is plugged in. They come from crDroid\'s theme repository: install one right away, or download it to install later without a connection. Touch and hold an installed animation to remove it.</string>
+    <string name="themestore_charging_current">当前充电动画</string>
+    <string name="themestore_charging_footer">插入充电器时会播放充电动画。动画来自 crDroid 主题仓库：可立即安装，也可先下载，之后离线安装。长按已安装动画可将其移除。</string>
     <!-- Back gestures -->
-    <string name="themestore_backgesture_title">Back gesture arrow style</string>
-    <string name="themestore_backgesture_current">Current arrow style</string>
-    <string name="themestore_backgesture_footer">Arrow styles change the arrow shown while swiping back from the screen edge. They come from crDroid\'s theme repository: install one right away, or download it to install later without a connection. Touch and hold an installed style to remove it.</string>
+    <string name="themestore_backgesture_title">返回手势箭头样式</string>
+    <string name="themestore_backgesture_current">当前箭头样式</string>
+    <string name="themestore_backgesture_footer">箭头样式修改从屏幕边缘侧滑返回时显示的箭头。样式来自 crDroid 主题仓库：可立即安装，也可先下载，之后离线安装。长按已安装样式可将其移除。</string>
+    <!-- UDFPS icons -->
+    <string name="themestore_udfps_icon_title">Fingerprint icon</string>
+    <string name="themestore_udfps_icon_current">Current fingerprint icon</string>
+    <string name="themestore_udfps_icon_footer">Fingerprint icons replace the icon shown over the in-display fingerprint sensor. They come from crDroid\'s theme repository: install one right away, or download it to install later without a connection. Touch and hold an installed icon to remove it.</string>
+    <!-- UDFPS animations -->
+    <string name="themestore_udfps_animation_title">Fingerprint animation</string>
+    <string name="themestore_udfps_animation_current">Current fingerprint animation</string>
+    <string name="themestore_udfps_animation_footer">Fingerprint animations play around the in-display fingerprint sensor while it reads your finger on the lock screen. Download an animation to see its preview, and tap the preview to play it. They come from crDroid\'s theme repository: install one right away, or download it to install later without a connection. Touch and hold an installed animation to remove it.</string>
 </resources>
