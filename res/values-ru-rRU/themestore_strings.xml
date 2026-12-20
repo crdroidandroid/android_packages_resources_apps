@@ -42,6 +42,7 @@
     <string name="themestore_apply_failed">Не удалось применить этот стиль.</string>
     <string name="themestore_remove_failed">Не удалось удалить этот стиль.</string>
     <string name="themestore_catalog_error">Не удалось загрузить стили. Проверьте подключение.</string>
+    <string name="themestore_play_animation">Play animation</string>
     <!-- Fonts -->
     <string name="themestore_font_title">Стиль шрифта</string>
     <string name="themestore_font_add">Добавить шрифт</string>
@@ -188,4 +189,12 @@
     <string name="themestore_backgesture_title">Стиль стрелки «Назад»</string>
     <string name="themestore_backgesture_current">Текущий стиль стрелки</string>
     <string name="themestore_backgesture_footer">Стили стрелок позволяют изменить вид стрелки, отображаемой при выполнении жеста «Назад» от края экрана. Они доступны в репозитории тем crDroid: можно установить стиль сразу или загрузить его, чтобы установить позже, даже без подключения к сети. Чтобы удалить установленный стиль, нажмите на него и удерживайте.</string>
+    <!-- UDFPS icons -->
+    <string name="themestore_udfps_icon_title">Fingerprint icon</string>
+    <string name="themestore_udfps_icon_current">Current fingerprint icon</string>
+    <string name="themestore_udfps_icon_footer">Fingerprint icons replace the icon shown over the in-display fingerprint sensor. They come from crDroid\'s theme repository: install one right away, or download it to install later without a connection. Touch and hold an installed icon to remove it.</string>
+    <!-- UDFPS animations -->
+    <string name="themestore_udfps_animation_title">Fingerprint animation</string>
+    <string name="themestore_udfps_animation_current">Current fingerprint animation</string>
+    <string name="themestore_udfps_animation_footer">Fingerprint animations play around the in-display fingerprint sensor while it reads your finger on the lock screen. Download an animation to see its preview, and tap the preview to play it. They come from crDroid\'s theme repository: install one right away, or download it to install later without a connection. Touch and hold an installed animation to remove it.</string>
 </resources>
