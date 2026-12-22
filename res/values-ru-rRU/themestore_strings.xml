@@ -24,7 +24,25 @@
     <string name="themestore_remove_restart_now">Удалить и перезапустить</string>
     <string name="themestore_remove_restart_later">Удалить, перезапустить позже</string>
     <string name="themestore_pending_reboot_title">Перезагрузить, чтобы завершить</string>
+    <string name="themestore_pending_reboot_body">%1$s установлен. Некоторые приложения сохраняют прежний стиль до тех пор, пока вы не перезагрузите устройство.</string>
     <string name="themestore_pending_systemui_title">Перезапустить интерфейс для завершения</string>
+    <string name="themestore_on_device_section">На этом устройстве</string>
+    <string name="themestore_available_section">Доступные для загрузки</string>
+    <string name="themestore_all_installed">Все стили из репозитория тем уже есть на этом устройстве.</string>
+    <string name="themestore_downloading">Загрузка %1$s…</string>
+    <string name="themestore_removing">Удаление %1$s…</string>
+    <string name="themestore_update_available">Доступно обновление</string>
+    <string name="themestore_install_message">Стиль остаётся установленным на устройстве, поэтому вы можете в любой момент вернуться к нему, не загружая его заново.</string>
+    <string name="themestore_install_apply">Установить и применить</string>
+    <string name="themestore_install_only">Установить, применить позже</string>
+    <string name="themestore_remove_title">Удалить %1$s?</string>
+    <string name="themestore_remove_message">Это действие удаляет стиль. Если он используется, вместо него вернётся стиль по умолчанию. Вы в любой момент сможете загрузить его снова.</string>
+    <string name="themestore_download_failed">Не удалось загрузить этот стиль. Проверьте подключение и повторите попытку.</string>
+    <string name="themestore_install_failed">Не удалось установить этот стиль.</string>
+    <string name="themestore_apply_failed">Не удалось применить этот стиль.</string>
+    <string name="themestore_remove_failed">Не удалось удалить этот стиль.</string>
+    <string name="themestore_catalog_error">Не удалось загрузить стили. Проверьте подключение.</string>
+    <string name="themestore_play_animation">Воспроизвести анимацию</string>
     <!-- Fonts -->
     <string name="themestore_font_title">Стиль шрифта</string>
     <string name="themestore_font_add">Добавить шрифт</string>
@@ -57,7 +75,7 @@
     <string name="themestore_online_fonts_browse">Просмотр Google шрифтов</string>
     <string name="themestore_online_fonts_browse_summary">Откройте для себя более 1800+ бесплатных шрифтов от Google и полностью преобразите внешний вид своего устройства</string>
     <string name="themestore_online_fonts_search">Поиск шрифтов</string>
-    <string name="themestore_online_fonts_sort_name">A–Z</string>
+    <string name="themestore_online_fonts_sort_name">А–Я</string>
     <string name="themestore_online_fonts_category_sans">Без засечек</string>
     <string name="themestore_online_fonts_category_serif">С засечками</string>
     <string name="themestore_online_fonts_category_display">Экран</string>
@@ -147,16 +165,36 @@
     <string name="themestore_color_picker_hex_invalid">Введите правильный шестнадцатеричный цвет</string>
     <string name="themestore_color_picker_presets">Шаблоны</string>
     <string name="themestore_color_picker_reset">По умолчанию</string>
-
     <!-- Signal icons -->
     <string name="themestore_signal_title">Стиль индикатора сигнала</string>
-
+    <string name="themestore_signal_current">Текущие значки сети</string>
+    <string name="themestore_signal_footer">Стили значка сети изменяют отображение индикатора мобильной сети в строке состояния и меню быстрых настроек. Они загружаются из репозитория тем crDroid: установите один из них прямо сейчас или загрузите, чтобы установить позже без подключения к интернету. Чтобы удалить установленный стиль, нажмите на него и удерживайте.</string>
     <!-- Wi-Fi icons -->
     <string name="themestore_wifi_title">Стиль индикатора Wi-Fi</string>
-
+    <string name="themestore_wifi_current">Текущие значки Wi-Fi</string>
+    <string name="themestore_wifi_footer">Стили значка Wi-Fi меняют значки сигнала Wi-Fi в строке состояния и быстрых настройках. Они загружаются из репозитория тем crDroid: установите один из них прямо сейчас или загрузите, чтобы установить позже без подключения к интернету. Чтобы удалить установленный стиль, нажмите на него и удерживайте.</string>
     <!-- Icon packs -->
     <string name="themestore_iconpack_title">Набор значков</string>
-
+    <string name="themestore_iconpack_current">Текущий набор значков</string>
+    <string name="themestore_iconpack_footer">Наборы значков позволяют изменить системные значки в панели быстрых настроек, строке состояния и приложении «Настройки». Они загружаются из репозитория тем crDroid: установите один из них прямо сейчас или загрузите, чтобы установить позже без подключения к интернету. Чтобы удалить установленный стиль, нажмите на него и удерживайте.</string>
+    <!-- Battery styles -->
+    <string name="themestore_battery_title">Тема значка батареи</string>
+    <string name="themestore_battery_current">Текущий значок батареи</string>
+    <string name="themestore_battery_footer">Темы для значка аккумулятора изменяют внешний вид этого значка в строке состояния. При применении, этот вариант заменяет стиль отображения заряда аккумулятора, выбранный в настройках строки состояния. Они загружаются из репозитория тем crDroid: установите один из них прямо сейчас или загрузите, чтобы установить позже без подключения к интернету. Чтобы удалить установленный стиль, нажмите на него и удерживайте.</string>
     <!-- Charging animations -->
     <string name="themestore_charging_title">Анимация зарядки</string>
+    <string name="themestore_charging_current">Анимация зарядки</string>
+    <string name="themestore_charging_footer">Анимации зарядки воспроизводятся, когда устройство подключено к сети. Они загружаются из репозитория тем crDroid: установите одну из них прямо сейчас или загрузите, чтобы установить позже без подключения к интернету. Чтобы удалить установленную анимацию, нажмите на неё и удерживайте.</string>
+    <!-- Back gestures -->
+    <string name="themestore_backgesture_title">Стиль стрелки «Назад»</string>
+    <string name="themestore_backgesture_current">Текущий стиль стрелки</string>
+    <string name="themestore_backgesture_footer">Стили стрелок позволяют изменить вид стрелки, отображаемой при выполнении жеста «Назад» от края экрана. Они доступны в репозитории тем crDroid: можно установить стиль сразу или загрузить его, чтобы установить позже, даже без подключения к сети. Чтобы удалить установленный стиль, нажмите на него и удерживайте.</string>
+    <!-- UDFPS icons -->
+    <string name="themestore_udfps_icon_title">Значок отпечатка пальца</string>
+    <string name="themestore_udfps_icon_current">Текущий значок отпечатка пальца</string>
+    <string name="themestore_udfps_icon_footer">Значки отпечатка пальца заменяют собой значок, отображаемый поверх встроенного в экран сканера отпечатков пальцев. Они берутся из репозитория тем crDroid: можно установить подходящий вариант сразу или загрузить его, чтобы установить позже — даже без подключения к сети. Чтобы удалить установленный значок, нажмите на него и удерживайте.</string>
+    <!-- UDFPS animations -->
+    <string name="themestore_udfps_animation_title">Анимация отпечатка пальца</string>
+    <string name="themestore_udfps_animation_current">Текущая анимация отпечатка пальца</string>
+    <string name="themestore_udfps_animation_footer">Анимации отпечатка пальца воспроизводится вокруг встроенного в экран сканера, пока он считывает ваш отпечаток на экране блокировки. Загрузите анимацию, чтобы просмотреть её, и нажмите на предварительный просмотр, чтобы запустить воспроизведение. Анимации берутся из репозитория тем crDroid: вы можете установить понравившуюся сразу или загрузить её, чтобы установить позже, даже без подключения к сети. Чтобы удалить установленную анимацию, нажмите на неё и удерживайте.</string>
 </resources>
