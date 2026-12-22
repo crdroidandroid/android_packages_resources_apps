@@ -24,15 +24,33 @@
     <string name="themestore_remove_restart_now">Usuń i uruchom ponownie</string>
     <string name="themestore_remove_restart_later">Usuń, uruchom ponownie później</string>
     <string name="themestore_pending_reboot_title">Uruchom ponownie, aby zakończyć</string>
+    <string name="themestore_pending_reboot_body">Ustawiono %1$s. Niektóre aplikacje zachowują poprzedni styl do momentu ponownego uruchomienia systemu.</string>
     <string name="themestore_pending_systemui_title">Uruchom ponownie SystemUI, aby dokończyć</string>
+    <string name="themestore_on_device_section">Na tym urządzeniu</string>
+    <string name="themestore_available_section">Dostępne do pobrania</string>
+    <string name="themestore_all_installed">Wszystkie style z repozytorium motywów są już zainstalowane na tym urządzeniu.</string>
+    <string name="themestore_downloading">Pobieranie %1$s…</string>
+    <string name="themestore_removing">Usuwanie %1$s…</string>
+    <string name="themestore_update_available">Dostępna aktualizacja</string>
+    <string name="themestore_install_message">Styl pozostaje zainstalowany na urządzeniu, więc w każdej chwili możesz do niego wrócić bez konieczności ponownego pobierania.</string>
+    <string name="themestore_install_apply">Zainstaluj i zastosuj</string>
+    <string name="themestore_install_only">Zainstaluj, zastosuj później</string>
+    <string name="themestore_remove_title">Usunąć %1$s?</string>
+    <string name="themestore_remove_message">Spowoduje to usunięcie tego stylu. Jeśli jest on aktualnie używany, przywrócony zostanie styl domyślny. W każdej chwili możesz go ponownie pobrać.</string>
+    <string name="themestore_download_failed">Nie udało się pobrać tego stylu. Sprawdź połączenie i spróbuj ponownie.</string>
+    <string name="themestore_install_failed">Nie można zainstalować tego stylu.</string>
+    <string name="themestore_apply_failed">Nie można zastosować tego stylu.</string>
+    <string name="themestore_remove_failed">Nie można usunąć tego stylu.</string>
+    <string name="themestore_catalog_error">Nie można załadować stylów. Sprawdź swoje połączenie.</string>
+    <string name="themestore_play_animation">Odtwórz animację</string>
     <!-- Fonts -->
     <string name="themestore_font_title">Styl czcionki</string>
     <string name="themestore_font_add">Dodaj czcionkę</string>
     <string name="themestore_font_apply_failed">Nie udało się zastosować czcionki</string>
     <string name="themestore_font_invalid_file">Nieprawidłowy plik czcionki</string>
-    <string name="themestore_font_preview_quote">The quick brown fox jumps over the lazy dog.</string>
+    <string name="themestore_font_preview_quote">Szybki brązowy lis przeskakuje leniwego psa.</string>
     <string name="themestore_font_sample_glyphs">Aa</string>
-    <string name="themestore_font_sample_short">The quick brown fox</string>
+    <string name="themestore_font_sample_short">Szybki brązowy lis</string>
     <string name="themestore_font_sample_alphabet">ABCDEFGHIJKLM abcdefghijklm</string>
     <string name="themestore_font_current">Aktualna czcionka</string>
     <string name="themestore_font_system_section">Czcionki systemowe</string>
@@ -147,16 +165,36 @@
     <string name="themestore_color_picker_hex_invalid">Wprowadź poprawny kolor szesnastkowy</string>
     <string name="themestore_color_picker_presets">Szablony</string>
     <string name="themestore_color_picker_reset">Przywróć domyślne</string>
-
     <!-- Signal icons -->
     <string name="themestore_signal_title">Styl ikony sygnału</string>
-
+    <string name="themestore_signal_current">Bieżące ikony sygnału</string>
+    <string name="themestore_signal_footer">Style ikon sygnału zmieniają wygląd pasków sieci komórkowej na pasku stanu i w panelu szybkich ustawień. Pochodzą one z repozytorium motywów crDroid: zainstaluj jeden z nich od razu lub pobierz go, aby zainstalować później bez połączenia z internetem. Aby usunąć zainstalowany styl, dotknij go i przytrzymaj.</string>
     <!-- Wi-Fi icons -->
     <string name="themestore_wifi_title">Styl ikony WiFi</string>
-
+    <string name="themestore_wifi_current">Bieżące ikony Wi-Fi</string>
+    <string name="themestore_wifi_footer">Style ikon Wi-Fi zmieniają wygląd ikon sygnału Wi-Fi na pasku stanu i w panelu szybkich ustawień. Pochodzą one z repozytorium motywów crDroid: zainstaluj jeden z nich od razu lub pobierz go, aby zainstalować później bez połączenia z internetem. Aby usunąć zainstalowany styl, dotknij i przytrzymaj go.</string>
     <!-- Icon packs -->
     <string name="themestore_iconpack_title">Pakiet ikon</string>
-
+    <string name="themestore_iconpack_current">Bieżący pakiet ikon</string>
+    <string name="themestore_iconpack_footer">Pakiety ikon zmieniają wygląd ikon systemowych w panelu szybkich ustawień, pasku stanu oraz w aplikacji Ustawienia. Pochodzą one z repozytorium motywów crDroid: zainstaluj jeden z nich od razu lub pobierz go, aby zainstalować później bez połączenia z internetem. Aby usunąć zainstalowany pakiet, dotknij i przytrzymaj go.</string>
+    <!-- Battery styles -->
+    <string name="themestore_battery_title">Motyw ikony baterii</string>
+    <string name="themestore_battery_current">Bieżąca ikona baterii</string>
+    <string name="themestore_battery_footer">Motywy ikony baterii zmieniają wygląd ikony baterii na pasku stanu. Po zastosowaniu motywu zastępuje on styl ikony baterii wybrany w ustawieniach paska stanu. Pochodzą one z repozytorium motywów crDroid: zainstaluj motyw od razu lub pobierz go, aby zainstalować później bez połączenia z internetem. Aby usunąć zainstalowany motyw, dotknij i przytrzymaj go.</string>
     <!-- Charging animations -->
     <string name="themestore_charging_title">Animacja ładowania</string>
+    <string name="themestore_charging_current">Bieżąca animacja ładowania</string>
+    <string name="themestore_charging_footer">Animacje ładowania są wyświetlane po podłączeniu urządzenia do zasilania. Pochodzą one z repozytorium motywów crDroid: zainstaluj jedną z nich od razu lub pobierz ją, aby zainstalować później bez połączenia z internetem. Aby usunąć zainstalowaną animację, dotknij i przytrzymaj ją.</string>
+    <!-- Back gestures -->
+    <string name="themestore_backgesture_title">Styl strzałki gestu powrotu</string>
+    <string name="themestore_backgesture_current">Bieżący styl strzałki</string>
+    <string name="themestore_backgesture_footer">Style strzałek zmieniają wygląd strzałki wyświetlanej podczas przesuwania palcem w tył od krawędzi ekranu. Pochodzą one z repozytorium motywów crDroid: zainstaluj jeden od razu lub pobierz go, aby zainstalować później bez połączenia z internetem. Aby usunąć zainstalowany styl, dotknij i przytrzymaj go.</string>
+    <!-- UDFPS icons -->
+    <string name="themestore_udfps_icon_title">Ikona odcisku palca</string>
+    <string name="themestore_udfps_icon_current">Bieżąca ikona odcisku palca</string>
+    <string name="themestore_udfps_icon_footer">Ikony czytnika linii papilarnych zastępują ikonę wyświetlaną nad wbudowanym w wyświetlacz czytnikiem linii papilarnych. Pochodzą one z repozytorium motywów crDroid: zainstaluj jedną z nich od razu lub pobierz ją, aby zainstalować później bez połączenia z internetem. Aby usunąć zainstalowaną ikonę, dotknij i przytrzymaj ją.</string>
+    <!-- UDFPS animations -->
+    <string name="themestore_udfps_animation_title">Animacja odcisku palca</string>
+    <string name="themestore_udfps_animation_current">Bieżąca animacja odcisku palca</string>
+    <string name="themestore_udfps_animation_footer">Animacje odcisku palca wyświetlają się wokół wbudowanego w wyświetlacz czujnika linii papilarnych podczas skanowania palca na ekranie blokady. Pobierz animację, aby wyświetlić jej podgląd, a następnie dotknij podglądu, aby ją odtworzyć. Pochodzą one z repozytorium motywów crDroid: zainstaluj animację od razu lub pobierz ją, aby zainstalować później bez połączenia z internetem. Aby usunąć zainstalowaną animację, dotknij ją i przytrzymaj.</string>
 </resources>
