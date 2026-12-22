@@ -24,15 +24,33 @@
     <string name="themestore_remove_restart_now">Eltávolítás és újraindítás</string>
     <string name="themestore_remove_restart_later">Eltávolítás, újraindítás később</string>
     <string name="themestore_pending_reboot_title">Az újraindítás befejezi a folyamatot</string>
+    <string name="themestore_pending_reboot_body">A(z) %1$s be van állítva. Egyes alkalmazások az újraindításig megtartják az előző stílust.</string>
     <string name="themestore_pending_systemui_title">A befejezéshez indítsd újra a Rendszert</string>
+    <string name="themestore_on_device_section">Ezen az eszközön</string>
+    <string name="themestore_available_section">Letölthető</string>
+    <string name="themestore_all_installed">A tématárolóból származó összes stílus már megtalálható ezen az eszközön.</string>
+    <string name="themestore_downloading">%1$s letöltése…</string>
+    <string name="themestore_removing">%1$s eltávolítása…</string>
+    <string name="themestore_update_available">Frissítés érhető el</string>
+    <string name="themestore_install_message">A stílus megmarad az eszközön, így bármikor visszaválthatsz rá anélkül, hogy újra le kellene töltened.</string>
+    <string name="themestore_install_apply">Telepítés és alkalmazás</string>
+    <string name="themestore_install_only">Telepítés, alkalmazás később</string>
+    <string name="themestore_remove_title">Eltávolítja a(z) %1$s stílust?</string>
+    <string name="themestore_remove_message">Ez eltávolítja a stílust. Ha éppen használatban van, az alapértelmezett stílus lép a helyébe. Bármikor újra letöltheti.</string>
+    <string name="themestore_download_failed">Nem sikerült letölteni ezt a stílust. Ellenőrizze a kapcsolatot, majd próbálja újra.</string>
+    <string name="themestore_install_failed">Nem sikerült telepíteni ezt a stílust.</string>
+    <string name="themestore_apply_failed">Nem sikerült alkalmazni ezt a stílust.</string>
+    <string name="themestore_remove_failed">Nem sikerült eltávolítani ezt a stílust.</string>
+    <string name="themestore_catalog_error">Nem sikerült betölteni a stílusokat. Ellenőrizze a kapcsolatot.</string>
+    <string name="themestore_play_animation">Animáció lejátszása</string>
     <!-- Fonts -->
     <string name="themestore_font_title">Betűstílus</string>
     <string name="themestore_font_add">Betűtípus hozzáadása</string>
     <string name="themestore_font_apply_failed">Nem sikerült beállítani a betűkészletet</string>
     <string name="themestore_font_invalid_file">Hibás betűkészlet-fájl</string>
-    <string name="themestore_font_preview_quote">The quick brown fox jumps over the lazy dog.</string>
+    <string name="themestore_font_preview_quote">Egy hűtlen vejét fülöncsípő, dühös mexikói úr Wesselényinél mázol Quitóban.</string>
     <string name="themestore_font_sample_glyphs">Aa</string>
-    <string name="themestore_font_sample_short">The quick brown fox</string>
+    <string name="themestore_font_sample_short">Árvíztűrő tükörfúrógép</string>
     <string name="themestore_font_sample_alphabet">ABCDEFGHIJKLM abcdefghijklm</string>
     <string name="themestore_font_current">Jelenlegi betűtípus</string>
     <string name="themestore_font_system_section">Rendszer betűtípusok</string>
@@ -143,16 +161,36 @@
     <string name="themestore_color_picker_hex_invalid">Valós hexadecimális színt adjon meg</string>
     <string name="themestore_color_picker_presets">Előre beállítottak</string>
     <string name="themestore_color_picker_reset">Visszaállítás alaphelyzetbe</string>
-
     <!-- Signal icons -->
     <string name="themestore_signal_title">Térerőkijelzési-stílus</string>
-
+    <string name="themestore_signal_current">Aktuális térerő ikonok</string>
+    <string name="themestore_signal_footer">A térerőikon-stílusok az állapotsorban és a gyorsbeállításokban megjelenő mobilhálózati térerőjelzőket módosítják. Ezek a crDroid tématárából származnak: telepíthet egyet azonnal, vagy letöltheti, hogy később – akár internetkapcsolat nélkül – telepítse. A már telepített stílusokat hosszan megérintve távolíthatja el.</string>
     <!-- Wi-Fi icons -->
     <string name="themestore_wifi_title">WiFi-jelerősség-stílus</string>
-
+    <string name="themestore_wifi_current">Aktuális Wi-Fi ikonok</string>
+    <string name="themestore_wifi_footer">A Wi-Fi ikonstílusok módosítják az állapotsorban és a gyorsbeállításokban megjelenő Wi-Fi-jelikonokat. Ezek a crDroid témagyűjteményéből származnak: telepíthet egyet azonnal, vagy letöltheti, hogy később – internetkapcsolat nélkül – telepítse. A már telepített stílusok eltávolításához tartsa hosszan lenyomva az adott elemet.</string>
     <!-- Icon packs -->
     <string name="themestore_iconpack_title">Ikoncsomag</string>
-
+    <string name="themestore_iconpack_current">Aktuális ikonkészlet</string>
+    <string name="themestore_iconpack_footer">Az ikoncsomagok módosítják a rendszerikonokat a gyorsbeállításokban, az állapotsoron és a Beállítások alkalmazásban. Ezek a crDroid tématárából származnak: telepíthet egyet azonnal, vagy letöltheti, hogy később, internetkapcsolat nélkül telepítse. Érintse meg és tartsa lenyomva a telepített csomagot az eltávolításához.</string>
+    <!-- Battery styles -->
+    <string name="themestore_battery_title">Akkumulátorikon-téma</string>
+    <string name="themestore_battery_current">Aktuális akkumulátorikon</string>
+    <string name="themestore_battery_footer">Az akkumulátorikon-témák átrajzolják az állapotsorban látható akkumulátorikont. Ha aktivál egyet, az felülírja az állapotsor beállításaiban kiválasztott akkumulátorstílust. Ezek a témák a crDroid tématárából származnak: telepíthet egyet azonnal, vagy letöltheti, hogy később, internetkapcsolat nélkül telepítse. A telepített témák eltávolításához tartsa hosszan lenyomva az adott témát.</string>
     <!-- Charging animations -->
     <string name="themestore_charging_title">Töltésanimáció</string>
+    <string name="themestore_charging_current">Aktuális töltés animáció</string>
+    <string name="themestore_charging_footer">A töltési animációk akkor jelennek meg, amikor az eszköz töltőre kerül. Ezek a crDroid tématárából származnak: telepíthet egyet azonnal, vagy letöltheti, hogy később – internetkapcsolat nélkül – telepítse. Egy telepített animáció eltávolításához tartsa azt hosszan lenyomva.</string>
+    <!-- Back gestures -->
+    <string name="themestore_backgesture_title">Vissza-mozdulat nyílstílusa</string>
+    <string name="themestore_backgesture_current">Aktuális nyílstílus</string>
+    <string name="themestore_backgesture_footer">A nyílstílusok határozzák meg, milyen nyíl jelenik meg, amikor a képernyő széléről befelé húzva visszalép. Ezek a crDroid tématárából származnak: telepíthet egyet azonnal, vagy letöltheti, hogy később, internetkapcsolat nélkül telepítse. A már telepített stílusokat hosszan megnyomva távolíthatja el.</string>
+    <!-- UDFPS icons -->
+    <string name="themestore_udfps_icon_title">Ujjlenyomat ikon</string>
+    <string name="themestore_udfps_icon_current">Aktuális ujjlenyomat ikon</string>
+    <string name="themestore_udfps_icon_footer">Az ujjlenyomat-ikonok a kijelzőbe épített ujjlenyomat-olvasó felett megjelenő ikont váltják fel. Ezek a crDroid tématárából származnak: telepíthet egyet azonnal, vagy letöltheti, hogy később, internetkapcsolat nélkül telepítse. Egy telepített ikon eltávolításához tartsa azt hosszan lenyomva.</string>
+    <!-- UDFPS animations -->
+    <string name="themestore_udfps_animation_title">Ujjlenyomat animáció</string>
+    <string name="themestore_udfps_animation_current">Aktuális ujjlenyomat animáció</string>
+    <string name="themestore_udfps_animation_footer">Az ujjlenyomat-animációk a kijelzőbe épített ujjlenyomat-olvasó körül jelennek meg, miközben az a lezárási képernyőn leolvassa az ujját. Töltsön le egy animációt az előnézet megtekintéséhez, majd koppintson az előnézetre a lejátszáshoz. Az animációk a crDroid tématárából származnak: telepítheti őket azonnal, vagy letöltheti későbbi telepítésre akár internetkapcsolat nélkül is. A már telepített animációkat hosszan megnyomva távolíthatja el.</string>
 </resources>
