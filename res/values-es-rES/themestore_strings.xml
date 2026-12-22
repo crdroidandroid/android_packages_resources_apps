@@ -24,15 +24,33 @@
     <string name="themestore_remove_restart_now">Eliminar y reiniciar</string>
     <string name="themestore_remove_restart_later">Eliminar, reiniciar más tarde</string>
     <string name="themestore_pending_reboot_title">Reiniciar para finalizar</string>
+    <string name="themestore_pending_reboot_body">%1$s está establecido. Algunas aplicaciones mantienen el estilo anterior hasta que reinicie el dispositivo.</string>
     <string name="themestore_pending_systemui_title">Reiniciar SystemUI para finalizar</string>
+    <string name="themestore_on_device_section">En este dispositivo</string>
+    <string name="themestore_available_section">Disponible para descargar</string>
+    <string name="themestore_all_installed">Todos los estilos del repositorio de temas ya están en este dispositivo.</string>
+    <string name="themestore_downloading">Descargando %1$s…</string>
+    <string name="themestore_removing">Eliminando %1$s…</string>
+    <string name="themestore_update_available">Actualización disponible</string>
+    <string name="themestore_install_message">El estilo permanece instalado en el dispositivo, por lo que puede volver a seleccionarlo en cualquier momento sin tener que descargarlo nuevamente.</string>
+    <string name="themestore_install_apply">Instalar y aplicar</string>
+    <string name="themestore_install_only">Instalar, aplicar más tarde</string>
+    <string name="themestore_remove_title">¿Eliminar %1$s?</string>
+    <string name="themestore_remove_message">Esto desinstala el estilo. Si está en uso, se restablecerá el predeterminado. Puede descargarlo nuevamente en cualquier momento.</string>
+    <string name="themestore_download_failed">No se pudo descargar este estilo. Compruebe su conexión e inténtelo de nuevo.</string>
+    <string name="themestore_install_failed">No se pudo instalar este estilo.</string>
+    <string name="themestore_apply_failed">No se pudo aplicar este estilo.</string>
+    <string name="themestore_remove_failed">No se pudo eliminar este estilo.</string>
+    <string name="themestore_catalog_error">No se pudieron cargar los estilos. Compruebe su conexión.</string>
+    <string name="themestore_play_animation">Reproducir animación</string>
     <!-- Fonts -->
     <string name="themestore_font_title">Estilo de tipo de letra</string>
-    <string name="themestore_font_add"></string>
+    <string name="themestore_font_add">Agregar fuente</string>
     <string name="themestore_font_apply_failed">No se pudo aplicar la fuente</string>
     <string name="themestore_font_invalid_file">Archivo de fuente inválido</string>
-    <string name="themestore_font_preview_quote">The quick brown fox jumps over the lazy dog.</string>
+    <string name="themestore_font_preview_quote">El veloz zorro marrón salta sobre el perro perezoso.</string>
     <string name="themestore_font_sample_glyphs">Aa</string>
-    <string name="themestore_font_sample_short">The quick brown fox</string>
+    <string name="themestore_font_sample_short">El veloz zorro marrón</string>
     <string name="themestore_font_sample_alphabet">ABCDEFGHIJKLM abcdefghijklm</string>
     <string name="themestore_font_current">Fuente actual</string>
     <string name="themestore_font_system_section">Fuentes del sistema</string>
@@ -123,7 +141,7 @@
     <string name="themestore_clock_title">Estilo de reloj personalizado</string>
     <string name="themestore_clock_swipe_hint">Desliza hacia la izquierda o derecha para previsualizar los estilos de reloj</string>
     <string name="themestore_clock_browse_all">Explorar todos los relojes</string>
-    <string name="themestore_clock_applied"><xliff:g id="clock_name" example="Reloj OnePlus">%1$s</xliff:g> aplicado</string>
+    <string name="themestore_clock_applied"><xliff:g id="clock_name" example="OnePlus Clock">%1$s</xliff:g> aplicado</string>
     <string name="themestore_clock_font_title">Estilo de fuente del reloj</string>
     <string name="themestore_clock_color_mode_title">Modo de color de reloj personalizado</string>
     <string name="themestore_clock_opacity_title">Opacidad personalizada del reloj</string>
@@ -143,16 +161,36 @@
     <string name="themestore_color_picker_hex_invalid">Introduzca un color hexadecimal válido</string>
     <string name="themestore_color_picker_presets">Valores preestablecidos</string>
     <string name="themestore_color_picker_reset">Restablecer valores predeterminados</string>
-
     <!-- Signal icons -->
     <string name="themestore_signal_title">Estilo de icono de estado de señal</string>
-
+    <string name="themestore_signal_current">Iconos de señal actuales</string>
+    <string name="themestore_signal_footer">Los estilos de iconos de señal cambian las barras de señal de la red móvil en la barra de estado y los ajustes rápidos. Provienen del repositorio de temas de crDroid: instale uno directamente o descárguelo para instalarlo más tarde sin conexión. Mantenga presionado un estilo instalado para eliminarlo.</string>
     <!-- Wi-Fi icons -->
     <string name="themestore_wifi_title">Estilo del icono de WiFi</string>
-
+    <string name="themestore_wifi_current">Iconos de Wi-Fi actuales</string>
+    <string name="themestore_wifi_footer">Los estilos de iconos de Wi-Fi cambian los iconos de señal Wi-Fi en la barra de estado y los ajustes rápidos. Provienen del repositorio de temas de crDroid: instale uno directamente o descárguelo para instalarlo más tarde sin conexión. Mantenga presionado un estilo instalado para eliminarlo.</string>
     <!-- Icon packs -->
     <string name="themestore_iconpack_title">Paquete de iconos</string>
-
+    <string name="themestore_iconpack_current">Paquete de iconos actual</string>
+    <string name="themestore_iconpack_footer">Los paquetes de iconos cambian los iconos del sistema en los ajustes rápidos, la barra de estado y Ajustes. Provienen del repositorio de temas de crDroid: instale uno directamente o descárguelo para instalarlo más tarde sin conexión. Mantenga presionado un paquete instalado para eliminarlo.</string>
+    <!-- Battery styles -->
+    <string name="themestore_battery_title">Tema de icono de batería</string>
+    <string name="themestore_battery_current">Icono de batería actual</string>
+    <string name="themestore_battery_footer">Los temas de iconos de batería redibujan el icono de batería de la barra de estado. Mientras uno esté aplicado, reemplazará el estilo de batería seleccionado en los ajustes de la barra de estado. Provienen del repositorio de temas de crDroid: instale uno directamente o descárguelo para instalarlo más tarde sin conexión. Mantenga presionado un tema instalado para eliminarlo.</string>
     <!-- Charging animations -->
     <string name="themestore_charging_title">Animación de carga</string>
+    <string name="themestore_charging_current">Animación de carga actual</string>
+    <string name="themestore_charging_footer">Las animaciones de carga se reproducen cuando el dispositivo está conectado a la corriente. Provienen del repositorio de temas de crDroid: instale una directamente o descárguela para instalarla más tarde sin conexión. Mantenga presionada una animación instalada para eliminarla.</string>
+    <!-- Back gestures -->
+    <string name="themestore_backgesture_title">Estilo de la flecha del gesto de retroceso</string>
+    <string name="themestore_backgesture_current">Estilo de flecha actual</string>
+    <string name="themestore_backgesture_footer">Los estilos de flechas cambian la flecha que se muestra al deslizar desde el borde de la pantalla para retroceder. Provienen del repositorio de temas de crDroid: instale uno directamente o descárguelo para instalarlo más tarde sin conexión. Mantenga presionado un estilo instalado para eliminarlo.</string>
+    <!-- UDFPS icons -->
+    <string name="themestore_udfps_icon_title">Icono de huella digital</string>
+    <string name="themestore_udfps_icon_current">Icono de huella digital actual</string>
+    <string name="themestore_udfps_icon_footer">Los iconos de huellas digitales reemplazan el icono que se muestra sobre el sensor de huellas digitales en pantalla. Provienen del repositorio de temas de crDroid: instale uno directamente o descárguelo para instalarlo más tarde sin conexión. Mantenga presionado un icono instalado para eliminarlo.</string>
+    <!-- UDFPS animations -->
+    <string name="themestore_udfps_animation_title">Animación de huella digital</string>
+    <string name="themestore_udfps_animation_current">Animación de huella digital actual</string>
+    <string name="themestore_udfps_animation_footer">Las animaciones de huellas digitales se muestran alrededor del sensor de huellas digitales en pantalla mientras lee su huella en la pantalla de bloqueo. Descargue una animación para ver su vista previa y toque la vista previa para reproducirla. Provienen del repositorio de temas de crDroid: instale una directamente o descárguela para instalarla más tarde sin conexión. Mantenga presionada una animación instalada para eliminarla.</string>
 </resources>
