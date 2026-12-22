@@ -24,7 +24,25 @@
     <string name="themestore_remove_restart_now">Remove and restart</string>
     <string name="themestore_remove_restart_later">Remove, restart later</string>
     <string name="themestore_pending_reboot_title">Reboot to finish</string>
+    <string name="themestore_pending_reboot_body">%1$s is set. Some apps keep the previous style until you reboot.</string>
     <string name="themestore_pending_systemui_title">Restart SystemUI to finish</string>
+    <string name="themestore_on_device_section">On this device</string>
+    <string name="themestore_available_section">Available to download</string>
+    <string name="themestore_all_installed">Every style from the theme repository is already on this device.</string>
+    <string name="themestore_downloading">Downloading %1$s…</string>
+    <string name="themestore_removing">Removing %1$s…</string>
+    <string name="themestore_update_available">Update available</string>
+    <string name="themestore_install_message">The style stays installed on the device, so you can switch back to it any time without downloading it again.</string>
+    <string name="themestore_install_apply">Install and apply</string>
+    <string name="themestore_install_only">Install, apply later</string>
+    <string name="themestore_remove_title">Remove %1$s?</string>
+    <string name="themestore_remove_message">This uninstalls the style. If it is in use, the default comes back. You can download it again at any time.</string>
+    <string name="themestore_download_failed">Couldn\'t download this style. Check your connection and try again.</string>
+    <string name="themestore_install_failed">Couldn\'t install this style.</string>
+    <string name="themestore_apply_failed">Couldn\'t apply this style.</string>
+    <string name="themestore_remove_failed">Couldn\'t remove this style.</string>
+    <string name="themestore_catalog_error">Couldn\'t load the styles. Check your connection.</string>
+    <string name="themestore_play_animation">Play animation</string>
     <!-- Fonts -->
     <string name="themestore_font_title">ফন্ট স্টাইল</string>
     <string name="themestore_font_add">Add font</string>
@@ -75,7 +93,7 @@
     <string name="themestore_online_fonts_offline">You\'re offline. Showing your downloaded fonts.</string>
     <string name="themestore_font_weight_thin">পাতলা</string>
     <string name="themestore_font_weight_extra_light">Extra light</string>
-    <string name="themestore_font_weight_light">Light</string>
+    <string name="themestore_font_weight_light">আলো</string>
     <string name="themestore_font_weight_regular">রেগুলার</string>
     <string name="themestore_font_weight_medium">Medium</string>
     <string name="themestore_font_weight_semi_bold">Semi bold</string>
@@ -143,16 +161,36 @@
     <string name="themestore_color_picker_hex_invalid">Enter a valid hex color</string>
     <string name="themestore_color_picker_presets">Presets</string>
     <string name="themestore_color_picker_reset">Reset to default</string>
-
     <!-- Signal icons -->
     <string name="themestore_signal_title">সিগন্যাল আইকন স্টাইল</string>
-
+    <string name="themestore_signal_current">Current signal icons</string>
+    <string name="themestore_signal_footer">Signal icon styles change the mobile network bars in the status bar and quick settings. They come from crDroid\'s theme repository: install one right away, or download it to install later without a connection. Touch and hold an installed style to remove it.</string>
     <!-- Wi-Fi icons -->
     <string name="themestore_wifi_title">ওয়াই ফাই আইকন স্টাইল</string>
-
+    <string name="themestore_wifi_current">Current Wi-Fi icons</string>
+    <string name="themestore_wifi_footer">Wi-Fi icon styles change the Wi-Fi signal icons in the status bar and quick settings. They come from crDroid\'s theme repository: install one right away, or download it to install later without a connection. Touch and hold an installed style to remove it.</string>
     <!-- Icon packs -->
     <string name="themestore_iconpack_title">আইকন প্যাক</string>
-
+    <string name="themestore_iconpack_current">Current icon pack</string>
+    <string name="themestore_iconpack_footer">Icon packs change the system icons in quick settings, the status bar and Settings. They come from crDroid\'s theme repository: install one right away, or download it to install later without a connection. Touch and hold an installed pack to remove it.</string>
+    <!-- Battery styles -->
+    <string name="themestore_battery_title">Battery icon theme</string>
+    <string name="themestore_battery_current">Current battery icon</string>
+    <string name="themestore_battery_footer">Battery icon themes redraw the status bar battery icon. While one is applied, it replaces the battery style chosen in the status bar settings. They come from crDroid\'s theme repository: install one right away, or download it to install later without a connection. Touch and hold an installed theme to remove it.</string>
     <!-- Charging animations -->
     <string name="themestore_charging_title">চার্জিং অ্যানিমেশন</string>
+    <string name="themestore_charging_current">Current charging animation</string>
+    <string name="themestore_charging_footer">Charging animations play when the device is plugged in. They come from crDroid\'s theme repository: install one right away, or download it to install later without a connection. Touch and hold an installed animation to remove it.</string>
+    <!-- Back gestures -->
+    <string name="themestore_backgesture_title">Back gesture arrow style</string>
+    <string name="themestore_backgesture_current">Current arrow style</string>
+    <string name="themestore_backgesture_footer">Arrow styles change the arrow shown while swiping back from the screen edge. They come from crDroid\'s theme repository: install one right away, or download it to install later without a connection. Touch and hold an installed style to remove it.</string>
+    <!-- UDFPS icons -->
+    <string name="themestore_udfps_icon_title">Fingerprint icon</string>
+    <string name="themestore_udfps_icon_current">Current fingerprint icon</string>
+    <string name="themestore_udfps_icon_footer">Fingerprint icons replace the icon shown over the in-display fingerprint sensor. They come from crDroid\'s theme repository: install one right away, or download it to install later without a connection. Touch and hold an installed icon to remove it.</string>
+    <!-- UDFPS animations -->
+    <string name="themestore_udfps_animation_title">Fingerprint animation</string>
+    <string name="themestore_udfps_animation_current">Current fingerprint animation</string>
+    <string name="themestore_udfps_animation_footer">Fingerprint animations play around the in-display fingerprint sensor while it reads your finger on the lock screen. Download an animation to see its preview, and tap the preview to play it. They come from crDroid\'s theme repository: install one right away, or download it to install later without a connection. Touch and hold an installed animation to remove it.</string>
 </resources>
