@@ -129,7 +129,7 @@
     <string name="dolby_band_tuner_increment">+0.1 дБ</string>
     <string name="dolby_eq_drag_hint">Drag nodes to shape gain (±15 dB)</string>
     <string name="dolby_eq_readonly_hint">Switch band mode or pick a compatible preset to edit</string>
-    <string name="dolby_eq_switch_to_mode">Switch to %1$s</string>
+    <string name="dolby_eq_switch_to_mode">Переключиться на %1$s</string>
     <string name="dolby_eq_bands_count">%1$d bands</string>
     <!-- Dolby intelligent EQ -->
     <string name="dolby_ieq">Умный эквалайзер</string>
@@ -161,7 +161,7 @@
     <string name="dolby_app_profiles_change">Изменить</string>
     <string name="dolby_app_profiles_auto_switch">Автопереключение</string>
     <string name="dolby_app_profiles_show_toasts">Уведомления</string>
-    <string name="dolby_app_profiles_filter_all">All (%1$d)</string>
+    <string name="dolby_app_profiles_filter_all">Все (%1$d)</string>
     <string name="dolby_app_profiles_filter_assigned">Assigned (%1$d)</string>
     <string name="dolby_app_profiles_subtitle">Tailor audio profiles automatically for each app</string>
     <!-- Preset Import/Export -->
@@ -197,7 +197,7 @@
     <string name="dolby_batch_export_description">Экспортировать все ваши шаблоны (%1$s) в один файл?</string>
     <string name="dolby_export_all">Экспортировать всё</string>
     <string name="dolby_import_export_subtitle">Back up, share, or restore custom EQ presets</string>
-    <string name="dolby_import_export_empty_title">No custom presets yet</string>
+    <string name="dolby_import_export_empty_title">Пользовательских шаблонов пока нет</string>
     <string name="dolby_import_export_empty_desc">Save an EQ curve in the Equalizer or import a preset file to manage it here.</string>
     <!-- Dolby mid enhancer -->
     <string name="dolby_mid_enhancer">Усиление средних частот</string>
@@ -220,6 +220,6 @@
     <string name="dolby_autoeq_clear">Очистить поиск</string>
     <string name="dolby_autoeq_active">Активный профиль</string>
     <string name="dolby_autoeq_selected">Выбранный профиль</string>
-    <string name="dolby_autoeq_no_results">No matching headphone profiles found</string>
+    <string name="dolby_autoeq_no_results">Подходящие профили наушников не найдены</string>
     <string name="dolby_autoeq_results_count">%1$d профилей</string>
 </resources>
