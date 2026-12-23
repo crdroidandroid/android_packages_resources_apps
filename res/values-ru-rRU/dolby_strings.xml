@@ -50,11 +50,11 @@
     <string name="dolby_notification_listener_label">Служба Dolby Atmos</string>
     <string name="dolby_loading">Загрузка…</string>
     <string name="dolby_read_only">Только чтение</string>
-    <string name="dolby_output_speaker">Speaker</string>
-    <string name="dolby_output_headphones">Headphones</string>
-    <string name="dolby_disabled_title">Dolby Atmos is off</string>
-    <string name="dolby_disabled_advanced_summary">Turn on Dolby Atmos to customize audio tuning, volume leveler, and spatial sound.</string>
-    <string name="dolby_enable_action">Turn on Dolby Atmos</string>
+    <string name="dolby_output_speaker">Динамик</string>
+    <string name="dolby_output_headphones">Наушники</string>
+    <string name="dolby_disabled_title">Dolby Atmos выключен</string>
+    <string name="dolby_disabled_advanced_summary">Включите Dolby Atmos, чтобы настроить настройку звука, уровень громкости и пространственный звук.</string>
+    <string name="dolby_enable_action">Включить Dolby Atmos</string>
     <string name="dolby_surround_virtualizer">Surround virtualizer</string>
     <!-- Dolby profiles -->
     <string name="dolby_profile_dynamic">Динамика</string>
@@ -221,5 +221,5 @@
     <string name="dolby_autoeq_active">Активный профиль</string>
     <string name="dolby_autoeq_selected">Выбранный профиль</string>
     <string name="dolby_autoeq_no_results">No matching headphone profiles found</string>
-    <string name="dolby_autoeq_results_count">%1$d profiles</string>
+    <string name="dolby_autoeq_results_count">%1$d профилей</string>
 </resources>
