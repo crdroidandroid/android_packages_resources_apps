@@ -196,5 +196,5 @@
     <!-- UDFPS animations -->
     <string name="themestore_udfps_animation_title">Анимация отпечатка пальца</string>
     <string name="themestore_udfps_animation_current">Текущая анимация отпечатка пальца</string>
-    <string name="themestore_udfps_animation_footer">Fingerprint animations play around the in-display fingerprint sensor while it reads your finger on the lock screen. Tap the preview of a downloaded or installed animation to play it. They come from crDroid\'s theme repository: install one right away, or download it to install later without a connection. Touch and hold an installed animation to remove it.</string>
+    <string name="themestore_udfps_animation_footer">Анимации отпечатка пальца воспроизводится вокруг встроенного в экран сканера, пока он считывает ваш отпечаток на экране блокировки. Нажмите на предварительный просмотр загруженной или установленной анимации, чтобы воспроизвести её. Анимации берутся из репозитория тем crDroid: вы можете установить понравившуюся сразу или загрузить её, чтобы установить позже, даже без подключения к сети. Чтобы удалить установленную анимацию, нажмите на неё и удерживайте.</string>
 </resources>
