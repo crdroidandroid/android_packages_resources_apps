@@ -50,6 +50,12 @@
     <string name="dolby_notification_listener_label">Dolby Atmos szolgáltatás</string>
     <string name="dolby_loading">Betöltés...</string>
     <string name="dolby_read_only">Csak olvasható</string>
+    <string name="dolby_output_speaker">Speaker</string>
+    <string name="dolby_output_headphones">Headphones</string>
+    <string name="dolby_disabled_title">Dolby Atmos is off</string>
+    <string name="dolby_disabled_advanced_summary">Turn on Dolby Atmos to customize audio tuning, volume leveler, and spatial sound.</string>
+    <string name="dolby_enable_action">Turn on Dolby Atmos</string>
+    <string name="dolby_surround_virtualizer">Surround virtualizer</string>
     <!-- Dolby profiles -->
     <string name="dolby_profile_dynamic">Dinamikus</string>
     <string name="dolby_profile_dynamic_summary">Automatikusan alkalmazkodik a hanganyaghoz</string>
@@ -121,6 +127,10 @@
     <string name="dolby_band_tuner_decrement">−0.1 dB</string>
     <string name="dolby_band_tuner_reset">0 dB</string>
     <string name="dolby_band_tuner_increment">+0.1 dB</string>
+    <string name="dolby_eq_drag_hint">Drag nodes to shape gain (±15 dB)</string>
+    <string name="dolby_eq_readonly_hint">Switch band mode or pick a compatible preset to edit</string>
+    <string name="dolby_eq_switch_to_mode">Switch to %1$s</string>
+    <string name="dolby_eq_bands_count">%1$d bands</string>
     <!-- Dolby intelligent EQ -->
     <string name="dolby_ieq">Intelligens hangszínszabályozó</string>
     <string name="dolby_balanced">Kiegyensúlyozott</string>
@@ -151,6 +161,9 @@
     <string name="dolby_app_profiles_change">Módosítás</string>
     <string name="dolby_app_profiles_auto_switch">Profilok automatikus váltása</string>
     <string name="dolby_app_profiles_show_toasts">Értesítések megjelenítése</string>
+    <string name="dolby_app_profiles_filter_all">All (%1$d)</string>
+    <string name="dolby_app_profiles_filter_assigned">Assigned (%1$d)</string>
+    <string name="dolby_app_profiles_subtitle">Tailor audio profiles automatically for each app</string>
     <!-- Preset Import/Export -->
     <string name="dolby_preset_import_export">Előbeállítások importálása/exportálása</string>
     <string name="dolby_preset_export_single">Előbeállítás exportálása</string>
@@ -183,6 +196,9 @@
     <string name="dolby_batch_export">Kötegelt exportálás</string>
     <string name="dolby_batch_export_description">Exportálja az összes %1$s egyéni előbeállítást egyetlen fájlba?</string>
     <string name="dolby_export_all">Összes exportálása</string>
+    <string name="dolby_import_export_subtitle">Back up, share, or restore custom EQ presets</string>
+    <string name="dolby_import_export_empty_title">No custom presets yet</string>
+    <string name="dolby_import_export_empty_desc">Save an EQ curve in the Equalizer or import a preset file to manage it here.</string>
     <!-- Dolby mid enhancer -->
     <string name="dolby_mid_enhancer">Középtartomány-kiemelő</string>
     <string name="dolby_mid_level">Középhangok szintje</string>
@@ -204,4 +220,6 @@
     <string name="dolby_autoeq_clear">Keresés törlése</string>
     <string name="dolby_autoeq_active">Aktív profil</string>
     <string name="dolby_autoeq_selected">Kiválasztott profil</string>
+    <string name="dolby_autoeq_no_results">No matching headphone profiles found</string>
+    <string name="dolby_autoeq_results_count">%1$d profiles</string>
 </resources>
