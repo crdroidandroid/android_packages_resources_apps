@@ -50,6 +50,12 @@
     <string name="dolby_notification_listener_label">Dolby Atmos 服務</string>
     <string name="dolby_loading">載入中...</string>
     <string name="dolby_read_only">唯讀</string>
+    <string name="dolby_output_speaker">Speaker</string>
+    <string name="dolby_output_headphones">Headphones</string>
+    <string name="dolby_disabled_title">Dolby Atmos is off</string>
+    <string name="dolby_disabled_advanced_summary">Turn on Dolby Atmos to customize audio tuning, volume leveler, and spatial sound.</string>
+    <string name="dolby_enable_action">Turn on Dolby Atmos</string>
+    <string name="dolby_surround_virtualizer">Surround virtualizer</string>
     <!-- Dolby profiles -->
     <string name="dolby_profile_dynamic">動態</string>
     <string name="dolby_profile_dynamic_summary">自動適應你的音訊</string>
@@ -121,6 +127,10 @@
     <string name="dolby_band_tuner_decrement">−0.1 dB</string>
     <string name="dolby_band_tuner_reset">0 dB</string>
     <string name="dolby_band_tuner_increment">+0.1 dB</string>
+    <string name="dolby_eq_drag_hint">Drag nodes to shape gain (±15 dB)</string>
+    <string name="dolby_eq_readonly_hint">Switch band mode or pick a compatible preset to edit</string>
+    <string name="dolby_eq_switch_to_mode">Switch to %1$s</string>
+    <string name="dolby_eq_bands_count">%1$d bands</string>
     <!-- Dolby intelligent EQ -->
     <string name="dolby_ieq">智慧等化器</string>
     <string name="dolby_balanced">平衡</string>
@@ -151,6 +161,9 @@
     <string name="dolby_app_profiles_change">變更</string>
     <string name="dolby_app_profiles_auto_switch">自動切換設定檔</string>
     <string name="dolby_app_profiles_show_toasts">顯示提示</string>
+    <string name="dolby_app_profiles_filter_all">All (%1$d)</string>
+    <string name="dolby_app_profiles_filter_assigned">Assigned (%1$d)</string>
+    <string name="dolby_app_profiles_subtitle">Tailor audio profiles automatically for each app</string>
     <!-- Preset Import/Export -->
     <string name="dolby_preset_import_export">匯入/匯出預設</string>
     <string name="dolby_preset_export_single">匯出預設</string>
@@ -183,6 +196,9 @@
     <string name="dolby_batch_export">批次匯出</string>
     <string name="dolby_batch_export_description">將所有 %1$s 個自訂預設匯出到單一檔案？</string>
     <string name="dolby_export_all">匯出全部</string>
+    <string name="dolby_import_export_subtitle">Back up, share, or restore custom EQ presets</string>
+    <string name="dolby_import_export_empty_title">No custom presets yet</string>
+    <string name="dolby_import_export_empty_desc">Save an EQ curve in the Equalizer or import a preset file to manage it here.</string>
     <!-- Dolby mid enhancer -->
     <string name="dolby_mid_enhancer">中音增強器</string>
     <string name="dolby_mid_level">中音等級</string>
@@ -204,4 +220,6 @@
     <string name="dolby_autoeq_clear">清除搜尋</string>
     <string name="dolby_autoeq_active">作用中的設定檔</string>
     <string name="dolby_autoeq_selected">已選擇的設定檔</string>
+    <string name="dolby_autoeq_no_results">No matching headphone profiles found</string>
+    <string name="dolby_autoeq_results_count">%1$d profiles</string>
 </resources>
