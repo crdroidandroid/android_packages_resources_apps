@@ -192,5 +192,5 @@
     <!-- UDFPS animations -->
     <string name="themestore_udfps_animation_title">Animación de huella digital</string>
     <string name="themestore_udfps_animation_current">Animación de huella digital actual</string>
-    <string name="themestore_udfps_animation_footer">Fingerprint animations play around the in-display fingerprint sensor while it reads your finger on the lock screen. Tap the preview of a downloaded or installed animation to play it. They come from crDroid\'s theme repository: install one right away, or download it to install later without a connection. Touch and hold an installed animation to remove it.</string>
+    <string name="themestore_udfps_animation_footer">Las animaciones de huellas digitales se reproducen alrededor del sensor de huellas digitales en pantalla mientras lee su dedo en la pantalla de bloqueo. Toque la vista previa de una animación descargada o instalada para reproducirla. Provienen del repositorio de temas de crDroid: instale una de inmediato o descárguela para instalarla más tarde sin conexión. Mantenga presionada una animación instalada para eliminarla.</string>
 </resources>
