@@ -55,7 +55,7 @@
     <string name="dolby_disabled_title">Dolby Atmos выключен</string>
     <string name="dolby_disabled_advanced_summary">Включите Dolby Atmos, чтобы настроить настройку звука, уровень громкости и пространственный звук.</string>
     <string name="dolby_enable_action">Включить Dolby Atmos</string>
-    <string name="dolby_surround_virtualizer">Surround virtualizer</string>
+    <string name="dolby_surround_virtualizer">Виртуальный объём</string>
     <!-- Dolby profiles -->
     <string name="dolby_profile_dynamic">Динамика</string>
     <string name="dolby_profile_dynamic_summary">Автоматически подстраивается под ваш звук</string>
@@ -148,7 +148,7 @@
     <string name="dolby_app_profiles_loading">Загрузка…</string>
     <string name="dolby_app_profiles_clear_all">Очистить профили приложений</string>
     <string name="dolby_app_profiles_clear_all_message">Это приведет к удалению всех настроек профилей для приложений. Приложения будут использовать профиль по умолчанию.</string>
-    <string name="dolby_app_profiles_manage">Управление профилями приложений</string>
+    <string name="dolby_app_profiles_manage">Профили приложений</string>
     <string name="dolby_app_profiles_default">По умолчанию</string>
     <string name="dolby_app_profiles_assigned">Назначен: %1$s</string>
     <string name="dolby_app_profiles_headphone_only">Только наушники/BT</string>
