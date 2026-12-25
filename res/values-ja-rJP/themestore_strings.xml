@@ -166,29 +166,29 @@
     <!-- Wi-Fi icons -->
     <string name="themestore_wifi_title">Wi-Fi アイコンスタイル</string>
     <string name="themestore_wifi_current">現在の Wi-Fi アイコン</string>
-    <string name="themestore_wifi_footer">Wi-Fi icon styles change the Wi-Fi signal icons in the status bar and quick settings. They come from crDroid\'s theme repository: install one right away, or download it to install later without a connection. Touch and hold an installed style to remove it.</string>
+    <string name="themestore_wifi_footer">ステータスバーとクイック設定の Wi-Fi 電波アイコンを変更します。crDroid のテーマリポジトリから取得され、すぐにインストールすることも、ダウンロードして後でオフラインでインストールすることもできます。インストール済みのスタイルを長押しすると削除できます。</string>
     <!-- Icon packs -->
     <string name="themestore_iconpack_title">アイコンパック</string>
-    <string name="themestore_iconpack_current">Current icon pack</string>
-    <string name="themestore_iconpack_footer">Icon packs change the system icons in quick settings, the status bar and Settings. They come from crDroid\'s theme repository: install one right away, or download it to install later without a connection. Touch and hold an installed pack to remove it.</string>
+    <string name="themestore_iconpack_current">現在のアイコンパック</string>
+    <string name="themestore_iconpack_footer">クイック設定、ステータスバー、設定のシステムアイコンを変更します。crDroid のテーマリポジトリから取得され、すぐにインストールすることも、ダウンロードして後でオフラインでインストールすることもできます。インストール済みのパックを長押しすると削除できます。</string>
     <!-- Battery styles -->
-    <string name="themestore_battery_title">Battery icon theme</string>
-    <string name="themestore_battery_current">Current battery icon</string>
-    <string name="themestore_battery_footer">Battery icon themes redraw the status bar battery icon. While one is applied, it replaces the battery style chosen in the status bar settings. They come from crDroid\'s theme repository: install one right away, or download it to install later without a connection. Touch and hold an installed theme to remove it.</string>
+    <string name="themestore_battery_title">バッテリーアイコンのテーマ</string>
+    <string name="themestore_battery_current">現在のバッテリーアイコン</string>
+    <string name="themestore_battery_footer">ステータスバーのバッテリーアイコンのデザインを変更します。適用中は、ステータスバーの設定で選択したバッテリーのスタイルに代わって表示されます。crDroid のテーマリポジトリから取得され、すぐにインストールすることも、ダウンロードして後でオフラインでインストールすることもできます。インストール済みのテーマを長押しすると削除できます。</string>
     <!-- Charging animations -->
     <string name="themestore_charging_title">充電時のアニメーション</string>
-    <string name="themestore_charging_current">Current charging animation</string>
-    <string name="themestore_charging_footer">Charging animations play when the device is plugged in. They come from crDroid\'s theme repository: install one right away, or download it to install later without a connection. Touch and hold an installed animation to remove it.</string>
+    <string name="themestore_charging_current">現在の充電アニメーション</string>
+    <string name="themestore_charging_footer">充電器に接続したときに充電アニメーションを再生します。crDroid のテーマリポジトリから取得され、すぐにインストールすることも、ダウンロードして後でオフラインでインストールすることもできます。インストール済みのアニメーションを長押しすると削除できます。</string>
     <!-- Back gestures -->
-    <string name="themestore_backgesture_title">Back gesture arrow style</string>
-    <string name="themestore_backgesture_current">Current arrow style</string>
-    <string name="themestore_backgesture_footer">Arrow styles change the arrow shown while swiping back from the screen edge. They come from crDroid\'s theme repository: install one right away, or download it to install later without a connection. Touch and hold an installed style to remove it.</string>
+    <string name="themestore_backgesture_title">戻るジェスチャーの矢印スタイル</string>
+    <string name="themestore_backgesture_current">現在の矢印スタイル</string>
+    <string name="themestore_backgesture_footer">画面の端からスワイプして戻るときに表示される矢印を変更します。crDroid のテーマリポジトリから取得され、すぐにインストールすることも、ダウンロードして後でオフラインでインストールすることもできます。インストール済みのスタイルを長押しすると削除できます。</string>
     <!-- UDFPS icons -->
-    <string name="themestore_udfps_icon_title">Fingerprint icon</string>
-    <string name="themestore_udfps_icon_current">Current fingerprint icon</string>
-    <string name="themestore_udfps_icon_footer">Fingerprint icons replace the icon shown over the in-display fingerprint sensor. They come from crDroid\'s theme repository: install one right away, or download it to install later without a connection. Touch and hold an installed icon to remove it.</string>
+    <string name="themestore_udfps_icon_title">指紋アイコン</string>
+    <string name="themestore_udfps_icon_current">現在の指紋アイコン</string>
+    <string name="themestore_udfps_icon_footer">画面内指紋センサー上に表示されるアイコンを置き換えます。crDroid のテーマリポジトリから取得され、すぐにインストールすることも、ダウンロードして後でオフラインでインストールすることもできます。インストール済みのアイコンを長押しすると削除できます。</string>
     <!-- UDFPS animations -->
-    <string name="themestore_udfps_animation_title">Fingerprint animation</string>
-    <string name="themestore_udfps_animation_current">Current fingerprint animation</string>
-    <string name="themestore_udfps_animation_footer">Fingerprint animations play around the in-display fingerprint sensor while it reads your finger on the lock screen. Tap the preview of a downloaded or installed animation to play it. They come from crDroid\'s theme repository: install one right away, or download it to install later without a connection. Touch and hold an installed animation to remove it.</string>
+    <string name="themestore_udfps_animation_title">指紋アニメーション</string>
+    <string name="themestore_udfps_animation_current">現在の指紋アニメーション</string>
+    <string name="themestore_udfps_animation_footer">ロック画面で指を読み取っている間、画面内指紋センサーの周囲にアニメーションを再生します。ダウンロード済みまたはインストール済みのアニメーションは、プレビューをタップして再生できます。crDroid のテーマリポジトリから取得され、すぐにインストールすることも、ダウンロードして後でオフラインでインストールすることもできます。インストール済みのアニメーションを長押しすると削除できます。</string>
 </resources>
