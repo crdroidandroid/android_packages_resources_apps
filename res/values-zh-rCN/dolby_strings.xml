@@ -50,6 +50,12 @@
     <string name="dolby_notification_listener_label">杜比全景声服务</string>
     <string name="dolby_loading">加载中…</string>
     <string name="dolby_read_only">只读</string>
+    <string name="dolby_output_speaker">扬声器</string>
+    <string name="dolby_output_headphones">耳机</string>
+    <string name="dolby_disabled_title">杜比全景声已关闭</string>
+    <string name="dolby_disabled_advanced_summary">开启杜比全景声，即可自定义音频调校、音量均衡与空间音效。</string>
+    <string name="dolby_enable_action">开启杜比全景声</string>
+    <string name="dolby_surround_virtualizer">虚拟环绕声</string>
     <!-- Dolby profiles -->
     <string name="dolby_profile_dynamic">动态</string>
     <string name="dolby_profile_dynamic_summary">自动适配音频</string>
@@ -121,6 +127,10 @@
     <string name="dolby_band_tuner_decrement">−0.1 分贝</string>
     <string name="dolby_band_tuner_reset">0 分贝</string>
     <string name="dolby_band_tuner_increment">+0.1 分贝</string>
+    <string name="dolby_eq_drag_hint">拖动节点调整增益（±15 分贝）</string>
+    <string name="dolby_eq_readonly_hint">切换频段模式或选择兼容预设进行编辑</string>
+    <string name="dolby_eq_switch_to_mode">切换至 %1$s</string>
+    <string name="dolby_eq_bands_count">%1$d 频段</string>
     <!-- Dolby intelligent EQ -->
     <string name="dolby_ieq">智能均衡器</string>
     <string name="dolby_balanced">均衡</string>
@@ -151,6 +161,9 @@
     <string name="dolby_app_profiles_change">更改</string>
     <string name="dolby_app_profiles_auto_switch">自动切换配置文件</string>
     <string name="dolby_app_profiles_show_toasts">显示弹窗提示</string>
+    <string name="dolby_app_profiles_filter_all">全部 (%1$d)</string>
+    <string name="dolby_app_profiles_filter_assigned">已分配 (%1$d)</string>
+    <string name="dolby_app_profiles_subtitle">自动为各个应用适配音频配置</string>
     <!-- Preset Import/Export -->
     <string name="dolby_preset_import_export">导入 / 导出预设</string>
     <string name="dolby_preset_export_single">导出预设</string>
@@ -183,6 +196,9 @@
     <string name="dolby_batch_export">批量导出</string>
     <string name="dolby_batch_export_description">将全部 %1$s 个自定义预设导出到单个文件？</string>
     <string name="dolby_export_all">全部导出</string>
+    <string name="dolby_import_export_subtitle">备份、分享或恢复自定义均衡预设</string>
+    <string name="dolby_import_export_empty_title">暂无自定义预设</string>
+    <string name="dolby_import_export_empty_desc">在均衡器中保存均衡曲线，或导入预设文件，即可在此管理。</string>
     <!-- Dolby mid enhancer -->
     <string name="dolby_mid_enhancer">中音增强</string>
     <string name="dolby_mid_level">中音等级</string>
@@ -204,4 +220,6 @@
     <string name="dolby_autoeq_clear">清除搜索内容</string>
     <string name="dolby_autoeq_active">当前配置文件</string>
     <string name="dolby_autoeq_selected">已选配置文件</string>
+    <string name="dolby_autoeq_no_results">未找到匹配的耳机配置文件</string>
+    <string name="dolby_autoeq_results_count">%1$d 个配置</string>
 </resources>

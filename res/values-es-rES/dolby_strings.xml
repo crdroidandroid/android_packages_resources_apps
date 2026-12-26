@@ -50,6 +50,12 @@
     <string name="dolby_notification_listener_label">Servicio Dolby Atmos</string>
     <string name="dolby_loading">Cargando...</string>
     <string name="dolby_read_only">Solo lectura</string>
+    <string name="dolby_output_speaker">Altavoz</string>
+    <string name="dolby_output_headphones">Auriculares</string>
+    <string name="dolby_disabled_title">Dolby Atmos está desactivado</string>
+    <string name="dolby_disabled_advanced_summary">Active Dolby Atmos para personalizar los ajustes de audio, el nivelador de volumen y el sonido espacial.</string>
+    <string name="dolby_enable_action">Activar Dolby Atmos</string>
+    <string name="dolby_surround_virtualizer">Virtualizador de sonido envolvente</string>
     <!-- Dolby profiles -->
     <string name="dolby_profile_dynamic">Dinámico</string>
     <string name="dolby_profile_dynamic_summary">Se adapta automáticamente al audio</string>
@@ -121,6 +127,10 @@
     <string name="dolby_band_tuner_decrement">−0,1 dB</string>
     <string name="dolby_band_tuner_reset">0 dB</string>
     <string name="dolby_band_tuner_increment">+0.1 dB</string>
+    <string name="dolby_eq_drag_hint">Arrastre los nodos para ajustar la ganancia (±15 dB)</string>
+    <string name="dolby_eq_readonly_hint">Cambie el modo de bandas o seleccione un ajuste preestablecido compatible para editar</string>
+    <string name="dolby_eq_switch_to_mode">Cambiar a %1$s</string>
+    <string name="dolby_eq_bands_count">%1$d bandas</string>
     <!-- Dolby intelligent EQ -->
     <string name="dolby_ieq">Ecualizador inteligente</string>
     <string name="dolby_balanced">Equilibrado</string>
@@ -151,6 +161,9 @@
     <string name="dolby_app_profiles_change">Cambiar</string>
     <string name="dolby_app_profiles_auto_switch">Cambiar perfiles automáticamente</string>
     <string name="dolby_app_profiles_show_toasts">Mostrar notificaciones emergentes</string>
+    <string name="dolby_app_profiles_filter_all">Todos (%1$d)</string>
+    <string name="dolby_app_profiles_filter_assigned">Asignados (%1$d)</string>
+    <string name="dolby_app_profiles_subtitle">Adapte automáticamente los perfiles de audio para cada aplicación</string>
     <!-- Preset Import/Export -->
     <string name="dolby_preset_import_export">Importar/Exportar preajustes</string>
     <string name="dolby_preset_export_single">Exportar preajuste</string>
@@ -183,6 +196,9 @@
     <string name="dolby_batch_export">Exportación por lotes</string>
     <string name="dolby_batch_export_description">¿Exportar todos los preajustes personalizados de %1$s a un solo archivo?</string>
     <string name="dolby_export_all">Exportar todo</string>
+    <string name="dolby_import_export_subtitle">Realice copias de seguridad, comparta o restaure ajustes preestablecidos personalizados del ecualizador</string>
+    <string name="dolby_import_export_empty_title">Aún no hay ajustes preestablecidos personalizados</string>
+    <string name="dolby_import_export_empty_desc">Guarde una curva de ecualización en el ecualizador o importe un archivo de ajuste preestablecido para administrarlo aquí.</string>
     <!-- Dolby mid enhancer -->
     <string name="dolby_mid_enhancer">Realzador de medios</string>
     <string name="dolby_mid_level">Nivel de medios</string>
@@ -204,4 +220,6 @@
     <string name="dolby_autoeq_clear">Borrar búsqueda</string>
     <string name="dolby_autoeq_active">Perfil activo</string>
     <string name="dolby_autoeq_selected">Perfil seleccionado</string>
+    <string name="dolby_autoeq_no_results">No se encontraron perfiles de auriculares compatibles</string>
+    <string name="dolby_autoeq_results_count">%1$d perfiles</string>
 </resources>
