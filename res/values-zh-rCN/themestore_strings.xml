@@ -190,5 +190,5 @@
     <!-- UDFPS animations -->
     <string name="themestore_udfps_animation_title">指纹动画</string>
     <string name="themestore_udfps_animation_current">当前指纹动画</string>
-    <string name="themestore_udfps_animation_footer">Fingerprint animations play around the in-display fingerprint sensor while it reads your finger on the lock screen. Tap the preview of a downloaded or installed animation to play it. They come from crDroid\'s theme repository: install one right away, or download it to install later without a connection. Touch and hold an installed animation to remove it.</string>
+    <string name="themestore_udfps_animation_footer">锁屏上识别指纹时，屏下指纹区域会播放指纹动画。点击已下载或已安装动画的预览图即可播放。资源来自 crDroid 主题仓库：可立即安装，也可先下载，之后离线安装。长按已安装动画可将其移除。</string>
 </resources>
