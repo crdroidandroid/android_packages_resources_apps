@@ -72,8 +72,8 @@
     <string name="themestore_font_error_storage">Sistem yazı tipini kaydedemedi. Depolamada boş yer olduğunu kontrol edip tekrar deneyin.</string>
     <!-- Online fonts (Google Fonts) -->
     <string name="themestore_online_fonts_title">Çevrimiçi yazı tipleri</string>
-    <string name="themestore_online_fonts_browse">Google Fonts\'a göz at</string>
-    <string name="themestore_online_fonts_browse_summary">Google\'ın 1.800\'den fazla ücretsiz yazı tipini keşfedin ve telefonunuza yepyeni bir görünüm kazandırın</string>
+    <string name="themestore_online_fonts_browse">Google Fonts kataloğuna göz at</string>
+    <string name="themestore_online_fonts_browse_summary">Google tarafından sunulan 1.800+ ücretsiz yazı tipini keşfedin ve telefonunuza yepyeni bir görünüm kazandırın</string>
     <string name="themestore_online_fonts_search">Yazı tipi ara</string>
     <string name="themestore_online_fonts_sort_name">A–Z</string>
     <string name="themestore_online_fonts_category_sans">Sans serif</string>
@@ -99,57 +99,57 @@
     <string name="themestore_font_weight_semi_bold">Yarı kalın</string>
     <string name="themestore_font_weight_bold">Kalın</string>
     <string name="themestore_font_weight_extra_bold">Çok kalın</string>
-    <string name="themestore_font_weight_black">Black</string>
-    <string name="themestore_font_variant_italic">Italic</string>
-    <string name="themestore_font_variant_weight_italic">%1$s italic</string>
+    <string name="themestore_font_weight_black">En kalın</string>
+    <string name="themestore_font_variant_italic">İtalik</string>
+    <string name="themestore_font_variant_weight_italic">%1$s italik</string>
     <string name="themestore_font_overlay_reset_failed">Özel yazı tipi yüklendi fakat yazı tipi stili Varsılana geri ayarlanamadı</string>
     <!-- System emoji -->
-    <string name="themestore_emoji_title">System emoji</string>
-    <string name="themestore_emoji_presets_section">Emoji styles</string>
-    <string name="themestore_emoji_downloading">Downloading %1$s… %2$d%%</string>
-    <string name="themestore_emoji_download_only">Download, apply later</string>
-    <string name="themestore_emoji_error_download">Couldn\'t download the emoji font. Check your connection and try again.</string>
-    <string name="themestore_emoji_error_checksum">The downloaded emoji font didn\'t match the expected file. Try again later.</string>
-    <string name="themestore_emoji_custom_section">Custom emoji</string>
-    <string name="themestore_emoji_replace_custom">Install another emoji font</string>
-    <string name="themestore_emoji_current">Current emoji</string>
-    <string name="themestore_emoji_add">Choose custom emoji font</string>
-    <string name="themestore_emoji_removing">Removing custom emoji…</string>
-    <string name="themestore_emoji_updating_apps">Updating emoji in apps…</string>
-    <string name="themestore_emoji_install_message">These emoji replace the system emoji in every app that uses the system font. Restarting now restarts SystemUI and closes all running apps so they pick up the new emoji. If you restart later, each app switches the next time it starts.</string>
-    <string name="themestore_emoji_remove_title">Remove custom emoji?</string>
-    <string name="themestore_emoji_remove_message">The system emoji come back once SystemUI and apps restart. Restarting now closes all running apps. Emoji fonts copied into apps are deleted so those apps fetch their own again, and affected apps are force stopped.</string>
-    <string name="themestore_emoji_pending_systemui_body">%1$s emoji are set. SystemUI and running apps keep the previous emoji until they restart. Restarting closes all running apps.</string>
-    <string name="themestore_emoji_apps_section">Third-party apps</string>
-    <string name="themestore_emoji_apps_summary">Some apps ship or download their own emoji (Facebook, Messenger, and apps using Google\'s downloadable emoji). Resetting them copies your emoji font over theirs.</string>
-    <string name="themestore_emoji_apps_reset">Reset third-party apps</string>
-    <string name="themestore_emoji_apps_confirm">This copies your emoji font over every emoji font stored in app data, stops Facebook and Messenger from downloading their own, clears the caches of those apps and Gboard, and turns off the Google Play services font provider. Affected apps are force stopped. Run it again after those apps update.</string>
-    <string name="themestore_emoji_apps_restore_summary">If apps such as Gboard, Facebook or Messenger still show emoji from a font you removed, restoring them deletes the copied emoji fonts so each app fetches its own again.</string>
-    <string name="themestore_emoji_apps_restore">Restore third-party apps</string>
-    <string name="themestore_emoji_apps_restore_confirm">This deletes every emoji font stored in app data, lets Facebook and Messenger download their own again, clears the caches of those apps and Gboard, and turns the Google Play services font provider back on. Affected apps are force stopped.</string>
-    <string name="themestore_emoji_apps_restored">Apps that had a copied emoji font now fetch their own again.</string>
+    <string name="themestore_emoji_title">Sistem emojisi</string>
+    <string name="themestore_emoji_presets_section">Emoji stilleri</string>
+    <string name="themestore_emoji_downloading">%1$s indiriliyor… %%%2$d</string>
+    <string name="themestore_emoji_download_only">İndir, sonra uygula</string>
+    <string name="themestore_emoji_error_download">Emoji yazı tipi indirilemedi. Bağlantınızı kontrol edip tekrar deneyin.</string>
+    <string name="themestore_emoji_error_checksum">İndirilen emoji yazı tipi beklenen dosyayla eşleşmedi. Daha sonra tekrar deneyin.</string>
+    <string name="themestore_emoji_custom_section">Özel emoji</string>
+    <string name="themestore_emoji_replace_custom">Başka bir emoji yazı tipi yükle</string>
+    <string name="themestore_emoji_current">Geçerli emoji</string>
+    <string name="themestore_emoji_add">Özel emoji yazı tipi seç</string>
+    <string name="themestore_emoji_removing">Özel emoji kaldırılıyor…</string>
+    <string name="themestore_emoji_updating_apps">Uygulamalardaki emojiler güncelleniyor…</string>
+    <string name="themestore_emoji_install_message">Bu emojiler, sistem yazı tipini kullanan her uygulamada sistem emojilerinin yerini alır. Şimdi yeniden başlatmak SystemUI arayüzünü yeniden başlatır ve yeni emojileri almaları için çalışan tüm uygulamaları kapatır. Daha sonra yeniden başlatırsanız, her uygulama bir sonraki açılışında geçiş yapar.</string>
+    <string name="themestore_emoji_remove_title">Özel emoji kaldırılsın mı?</string>
+    <string name="themestore_emoji_remove_message">SystemUI ve uygulamalar yeniden başlatıldığında sistem emojileri geri döner. Şimdi yeniden başlatmak çalışan tüm uygulamaları kapatır. Uygulamalara kopyalanan emoji yazı tipleri silinir, böylece bu uygulamalar kendi emojilerini tekrar alır ve etkilenen uygulamalar zorla durdurulur.</string>
+    <string name="themestore_emoji_pending_systemui_body">%1$s emojileri ayarlandı. SystemUI ve çalışan uygulamalar yeniden başlatılana kadar önceki emojileri korur. Yeniden başlatmak çalışan tüm uygulamaları kapatır.</string>
+    <string name="themestore_emoji_apps_section">Üçüncü taraf uygulamalar</string>
+    <string name="themestore_emoji_apps_summary">Bazı uygulamalar kendi emojilerini içerir veya indirir (Facebook, Messenger ve Google\'ın indirilebilir emojilerini kullanan uygulamalar). Bunları sıfırlamak, emoji yazı tipinizi onlarınkinin üzerine kopyalar.</string>
+    <string name="themestore_emoji_apps_reset">Üçüncü taraf uygulamaları sıfırla</string>
+    <string name="themestore_emoji_apps_confirm">Bu işlem emoji yazı tipinizi uygulama verilerinde depolanan her emoji yazı tipinin üzerine kopyalar, Facebook ve Messenger uygulamalarının kendi emojilerini indirmesini durdurur, bu uygulamaların ve Gboard klavyesinin önbelleğini temizler ve Google Play hizmetleri yazı tipi sağlayıcısını kapatır. Etkilenen uygulamalar zorla durdurulur. Bu uygulamalar güncellendikten sonra tekrar çalıştırın.</string>
+    <string name="themestore_emoji_apps_restore_summary">Gboard, Facebook veya Messenger gibi uygulamalar kaldırdığınız bir yazı tipindeki emojileri göstermeye devam ediyorsa, bunları geri yüklemek kopyalanan emoji yazı tiplerini silerek her uygulamanın kendi emojilerini tekrar almasını sağlar.</string>
+    <string name="themestore_emoji_apps_restore">Üçüncü taraf uygulamaları geri yükle</string>
+    <string name="themestore_emoji_apps_restore_confirm">Bu işlem uygulama verilerinde depolanan her emoji yazı tipini siler, Facebook ve Messenger uygulamalarının kendi emojilerini tekrar indirmesine izin verir, bu uygulamaların ve Gboard klavyesinin önbelleğini temizler ve Google Play hizmetleri yazı tipi sağlayıcısını tekrar açar. Etkilenen uygulamalar zorla durdurulur.</string>
+    <string name="themestore_emoji_apps_restored">Kopyalanmış emoji yazı tipine sahip uygulamalar artık kendi emojilerini tekrar alıyor.</string>
     <plurals name="themestore_emoji_apps_done">
-        <item quantity="one">Replaced %1$d emoji font in app data. Apps that use downloadable emoji now fall back to the system emoji.</item>
-        <item quantity="other">Replaced %1$d emoji fonts in app data. Apps that use downloadable emoji now fall back to the system emoji.</item>
+        <item quantity="one">Uygulama verilerindeki %1$d emoji yazı tipi değiştirildi. İndirilebilir emoji kullanan uygulamalar artık sistem emojilerine dönüyor.</item>
+        <item quantity="other">Uygulama verilerindeki %1$d emoji yazı tipi değiştirildi. İndirilebilir emoji kullanan uygulamalar artık sistem emojilerine dönüyor.</item>
     </plurals>
-    <string name="themestore_emoji_footer">Emoji styles are downloaded from crDroid\'s theme repository and kept on the device, so you can switch between them without downloading again. You can also add your own .ttf emoji font of up to 128 MB, for example from an emoji Magisk module (system/fonts/NotoColorEmoji.ttf). Any emoji a font lacks still come from the system emoji.</string>
-    <string name="themestore_emoji_error_title">Couldn\'t change the emoji</string>
-    <string name="themestore_emoji_error_invalid_file">This file isn\'t an emoji font the system can use. Choose a .ttf font of up to 128 MB that contains color emoji.</string>
-    <string name="themestore_emoji_error_not_installed">Install a custom emoji font first.</string>
-    <string name="themestore_emoji_error_generic">Couldn\'t change the emoji (error %1$d)</string>
+    <string name="themestore_emoji_footer">Emoji stilleri crDroid tema deposundan indirilir ve cihazda saklanır, böylece tekrar indirmeden aralarında geçiş yapabilirsiniz. Ayrıca örneğin bir emoji Magisk modülünden (system/fonts/NotoColorEmoji.ttf) en fazla 128 MB boyutunda kendi .ttf emoji yazı tipinizi de ekleyebilirsiniz. Bir yazı tipinde eksik olan emojiler yine sistem emojilerinden alınır.</string>
+    <string name="themestore_emoji_error_title">Emoji değiştirilemedi</string>
+    <string name="themestore_emoji_error_invalid_file">Bu dosya sistemin kullanabileceği bir emoji yazı tipi değil. Renkli emoji içeren en fazla 128 MB boyutunda bir .ttf yazı tipi seçin.</string>
+    <string name="themestore_emoji_error_not_installed">Önce özel bir emoji yazı tipi yükleyin.</string>
+    <string name="themestore_emoji_error_generic">Emoji değiştirilemedi (hata %1$d)</string>
     <!-- Clock style -->
     <string name="themestore_clock_title">Özel saat stili</string>
     <string name="themestore_clock_swipe_hint">Saat stillerini ön izlemek için sola veya sağa kaydırın</string>
-    <string name="themestore_clock_browse_all">Browse All Clocks</string>
-    <string name="themestore_clock_applied"><xliff:g id="clock_name" example="OnePlus Clock">%1$s</xliff:g> applied</string>
+    <string name="themestore_clock_browse_all">Tüm Saatlere Göz At</string>
+    <string name="themestore_clock_applied"><xliff:g id="clock_name" example="OnePlus Clock">%1$s</xliff:g> uygulandı</string>
     <string name="themestore_clock_font_title">Saat yazı tipi stili</string>
     <string name="themestore_clock_color_mode_title">Özel saat renk modu</string>
     <string name="themestore_clock_opacity_title">Özel saat saydamlığı</string>
     <string name="themestore_clock_opacity_summary">Özel saat stilinin şeffaflığını ayarla</string>
     <string name="themestore_clock_size_title">Saat boyutu</string>
     <string name="themestore_clock_size_summary">Kilit ekranı saatinin boyutunu ayarla</string>
-    <string name="themestore_clock_dynamic_size_title">Dynamic clock size</string>
-    <string name="themestore_clock_dynamic_size_summary">Enlarge the clock when there are no notifications or media on the lock screen. Very large clock styles keep their size</string>
+    <string name="themestore_clock_dynamic_size_title">Dinamik saat boyutu</string>
+    <string name="themestore_clock_dynamic_size_summary">Kilit ekranında bildirim veya medya yokken saati büyüt. Çok büyük saat stilleri boyutlarını korur</string>
     <string name="themestore_clock_margin_top_title">Özel saat yüksekliği</string>
     <string name="themestore_clock_margin_top_summary">Özel saat stilinin yüksekliğini ayarla</string>
     <string name="themestore_clock_aod_anim_title">Özel AOD saat animasyonu</string>
@@ -163,34 +163,34 @@
     <string name="themestore_color_picker_reset">Varsayılana sıfırla</string>
     <!-- Signal icons -->
     <string name="themestore_signal_title">Sinyal simgesi stili</string>
-    <string name="themestore_signal_current">Current signal icons</string>
-    <string name="themestore_signal_footer">Signal icon styles change the mobile network bars in the status bar and quick settings. They come from crDroid\'s theme repository: install one right away, or download it to install later without a connection. Touch and hold an installed style to remove it.</string>
+    <string name="themestore_signal_current">Geçerli sinyal simgeleri</string>
+    <string name="themestore_signal_footer">Sinyal simgesi stilleri, durum çubuğundaki ve hızlı ayarlardaki mobil ağ çubuklarını değiştirir. crDroid tema deposundan gelirler: hemen bir tane yükleyin veya bağlantı olmadan daha sonra yüklemek üzere indirin. Yüklü bir stili kaldırmak için dokunup basılı tutun.</string>
     <!-- Wi-Fi icons -->
     <string name="themestore_wifi_title">WiFi simge stili</string>
-    <string name="themestore_wifi_current">Current Wi-Fi icons</string>
-    <string name="themestore_wifi_footer">Wi-Fi icon styles change the Wi-Fi signal icons in the status bar and quick settings. They come from crDroid\'s theme repository: install one right away, or download it to install later without a connection. Touch and hold an installed style to remove it.</string>
+    <string name="themestore_wifi_current">Geçerli Wi-Fi simgeleri</string>
+    <string name="themestore_wifi_footer">Wi-Fi simgesi stilleri, durum çubuğundaki ve hızlı ayarlardaki Wi-Fi sinyal simgelerini değiştirir. crDroid tema deposundan gelirler: hemen bir tane yükleyin veya bağlantı olmadan daha sonra yüklemek üzere indirin. Yüklü bir stili kaldırmak için dokunup basılı tutun.</string>
     <!-- Icon packs -->
     <string name="themestore_iconpack_title">Simge paketi</string>
-    <string name="themestore_iconpack_current">Current icon pack</string>
-    <string name="themestore_iconpack_footer">Icon packs change the system icons in quick settings, the status bar and Settings. They come from crDroid\'s theme repository: install one right away, or download it to install later without a connection. Touch and hold an installed pack to remove it.</string>
+    <string name="themestore_iconpack_current">Geçerli simge paketi</string>
+    <string name="themestore_iconpack_footer">Simge paketleri hızlı ayarlardaki, durum çubuğundaki ve Ayarlar menüsündeki sistem simgelerini değiştirir. crDroid tema deposundan gelirler: hemen bir tane yükleyin veya bağlantı olmadan daha sonra yüklemek üzere indirin. Yüklü bir paketi kaldırmak için dokunup basılı tutun.</string>
     <!-- Battery styles -->
-    <string name="themestore_battery_title">Battery icon theme</string>
-    <string name="themestore_battery_current">Current battery icon</string>
-    <string name="themestore_battery_footer">Battery icon themes redraw the status bar battery icon. While one is applied, it replaces the battery style chosen in the status bar settings. They come from crDroid\'s theme repository: install one right away, or download it to install later without a connection. Touch and hold an installed theme to remove it.</string>
+    <string name="themestore_battery_title">Pil simgesi teması</string>
+    <string name="themestore_battery_current">Geçerli pil simgesi</string>
+    <string name="themestore_battery_footer">Pil simgesi temaları durum çubuğundaki pil simgesini yeniden çizer. Biri uygulandığında, durum çubuğu ayarlarında seçilen pil stilinin yerini alır. crDroid tema deposundan gelirler: hemen bir tane yükleyin veya bağlantı olmadan daha sonra yüklemek üzere indirin. Yüklü bir temayı kaldırmak için dokunup basılı tutun.</string>
     <!-- Charging animations -->
     <string name="themestore_charging_title">Şarj animasyonu</string>
-    <string name="themestore_charging_current">Current charging animation</string>
-    <string name="themestore_charging_footer">Charging animations play when the device is plugged in. They come from crDroid\'s theme repository: install one right away, or download it to install later without a connection. Touch and hold an installed animation to remove it.</string>
+    <string name="themestore_charging_current">Geçerli şarj animasyonu</string>
+    <string name="themestore_charging_footer">Şarj animasyonları cihaz şarja takıldığında oynatılır. crDroid tema deposundan gelirler: hemen bir tane yükleyin veya bağlantı olmadan daha sonra yüklemek üzere indirin. Yüklü bir animasyonu kaldırmak için dokunup basılı tutun.</string>
     <!-- Back gestures -->
-    <string name="themestore_backgesture_title">Back gesture arrow style</string>
-    <string name="themestore_backgesture_current">Current arrow style</string>
-    <string name="themestore_backgesture_footer">Arrow styles change the arrow shown while swiping back from the screen edge. They come from crDroid\'s theme repository: install one right away, or download it to install later without a connection. Touch and hold an installed style to remove it.</string>
+    <string name="themestore_backgesture_title">Geri hareketi ok stili</string>
+    <string name="themestore_backgesture_current">Geçerli ok stili</string>
+    <string name="themestore_backgesture_footer">Ok stilleri, ekran kenarından geri kaydırırken gösterilen oku değiştirir. crDroid tema deposundan gelirler: hemen bir tane yükleyin veya bağlantı olmadan daha sonra yüklemek üzere indirin. Yüklü bir stili kaldırmak için dokunup basılı tutun.</string>
     <!-- UDFPS icons -->
-    <string name="themestore_udfps_icon_title">Fingerprint icon</string>
-    <string name="themestore_udfps_icon_current">Current fingerprint icon</string>
-    <string name="themestore_udfps_icon_footer">Fingerprint icons replace the icon shown over the in-display fingerprint sensor. They come from crDroid\'s theme repository: install one right away, or download it to install later without a connection. Touch and hold an installed icon to remove it.</string>
+    <string name="themestore_udfps_icon_title">Parmak izi simgesi</string>
+    <string name="themestore_udfps_icon_current">Geçerli parmak izi simgesi</string>
+    <string name="themestore_udfps_icon_footer">Parmak izi simgeleri, ekran içi parmak izi sensörü üzerinde gösterilen simgeyi değiştirir. crDroid tema deposundan gelirler: hemen bir tane yükleyin veya bağlantı olmadan daha sonra yüklemek üzere indirin. Yüklü bir simgeyi kaldırmak için dokunup basılı tutun.</string>
     <!-- UDFPS animations -->
-    <string name="themestore_udfps_animation_title">Fingerprint animation</string>
-    <string name="themestore_udfps_animation_current">Current fingerprint animation</string>
-    <string name="themestore_udfps_animation_footer">Fingerprint animations play around the in-display fingerprint sensor while it reads your finger on the lock screen. Tap the preview of a downloaded or installed animation to play it. They come from crDroid\'s theme repository: install one right away, or download it to install later without a connection. Touch and hold an installed animation to remove it.</string>
+    <string name="themestore_udfps_animation_title">Parmak izi animasyonu</string>
+    <string name="themestore_udfps_animation_current">Geçerli parmak izi animasyonu</string>
+    <string name="themestore_udfps_animation_footer">Parmak izi animasyonları, kilit ekranında parmağınız okunurken ekran içi parmak izi sensörü etrafında oynatılır. Oynatmak için indirilen veya yüklenen bir animasyonun önizlemesine dokunun. crDroid tema deposundan gelirler: hemen bir tane yükleyin veya bağlantı olmadan daha sonra yüklemek üzere indirin. Yüklü bir animasyonu kaldırmak için dokunup basılı tutun.</string>
 </resources>
