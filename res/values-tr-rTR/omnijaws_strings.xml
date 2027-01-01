@@ -10,14 +10,14 @@
     <string name="omnijaws_weather_config_title">Servis ayarları</string>
     <string name="omnijaws_category_general">Genel</string>
     <string name="omnijaws_category_api">API</string>
-    <string name="omnijaws_category_notifications">Notifications</string>
-    <string name="omnijaws_notify_forecast_title">Daily forecast</string>
-    <string name="omnijaws_notify_forecast_summary">Today\'s forecast in the morning and tomorrow\'s in the evening</string>
-    <string name="omnijaws_notify_ongoing_title">Persistent notification</string>
-    <string name="omnijaws_notify_ongoing_summary">Show the current weather in the notification shade</string>
-    <string name="omnijaws_channel_forecast">Daily forecast</string>
-    <string name="omnijaws_channel_ongoing">Current weather</string>
-    <string name="omnijaws_notification_precip_chance"><xliff:g id="percent" example="40">%1$d</xliff:g>%% chance of precipitation</string>
+    <string name="omnijaws_category_notifications">Bildirimler</string>
+    <string name="omnijaws_notify_forecast_title">Günlük hava tahmini</string>
+    <string name="omnijaws_notify_forecast_summary">Sabah bugünün, akşam yarının hava tahmini</string>
+    <string name="omnijaws_notify_ongoing_title">Kalıcı bildirim</string>
+    <string name="omnijaws_notify_ongoing_summary">Mevcut hava durumunu bildirim panelinde göster</string>
+    <string name="omnijaws_channel_forecast">Günlük hava tahmini</string>
+    <string name="omnijaws_channel_ongoing">Mevcut hava durumu</string>
+    <string name="omnijaws_notification_precip_chance">%%<xliff:g id="percent" example="40">%1$d</xliff:g> yağış olasılığı</string>
     <string name="omnijaws_enable_title">Etkinleştir</string>
     <string name="omnijaws_provider_title">Hava durumu sağlayıcısı</string>
     <string name="omnijaws_units_title">Birim</string>
@@ -37,24 +37,24 @@
     <string name="omnijaws_weather_custom_location_missing">Özel konum ayarla</string>
     <string name="omnijaws_grant_location_permission_title">Konum izni verin</string>
     <string name="omnijaws_grant_location_permission_summary">Otomatik konum için gerekli</string>
-    <string name="omnijaws_grant_background_location_title">Allow location all the time</string>
-    <string name="omnijaws_grant_background_location_summary">Needed to keep the widget and lock screen weather updated in the background</string>
+    <string name="omnijaws_grant_background_location_title">Konuma her zaman izin ver</string>
+    <string name="omnijaws_grant_background_location_summary">Widget ve kilit ekranı hava durumunu arka planda güncel tutmak için gereklidir</string>
     <string name="omnijaws_weather_icon_pack_title">Durum simge paketi</string>
-    <string name="omnijaws_weather_icon_pack_more">Get more</string>
+    <string name="omnijaws_weather_icon_pack_more">Daha fazlasını edin</string>
     <string name="omnijaws_icon_theme_title">Simge teması</string>
-    <string name="omnijaws_widget_sub_locality_title">Show area</string>
-    <string name="omnijaws_widget_sub_locality_summary">Show the neighbourhood below the city name</string>
-    <string name="omnijaws_theme_system">Follow system</string>
+    <string name="omnijaws_widget_sub_locality_title">Bölgeyi göster</string>
+    <string name="omnijaws_widget_sub_locality_summary">Şehir adının altında mahalleyi göster</string>
+    <string name="omnijaws_theme_system">Sistemi takip et</string>
     <string name="omnijaws_theme_light">Açık</string>
     <string name="omnijaws_theme_dark">Koyu</string>
-    <string name="omnijaws_icons_dark">Dark icons</string>
-    <string name="omnijaws_icons_light">Light icons</string>
+    <string name="omnijaws_icons_dark">Koyu simgeler</string>
+    <string name="omnijaws_icons_light">Açık simgeler</string>
     <!-- OWM / Pirate Weather / Visual Crossing API -->
     <string name="omnijaws_owm_key">Özel OWM anahtarı</string>
     <string name="omnijaws_pirate_weather_key">Pirate Weather API Anahtarı</string>
     <string name="omnijaws_provider_disabled">Sağlayıcı devre dışı bırakıldı</string>
-    <string name="omnijaws_api_key_note">Pirate Weather and Visual Crossing need an API key to work, and a custom OWM key is recommended for OpenWeatherMap. Tap \"Last update time\" to force an update and test your key.</string>
-    <string name="omnijaws_api_links_note"><![CDATA[Get API keys: <a href="https://pirate-weather.apiable.io/products/weather-data/plans">Pirate Weather</a> | <a href="https://openweathermap.org/price">OpenWeatherMap</a> | <a href="https://www.visualcrossing.com/">Visual Crossing</a>]]></string>
+    <string name="omnijaws_api_key_note">Pirate Weather ve Visual Crossing çalışmak için bir API anahtarı gerektirir; OpenWeatherMap için özel bir OWM anahtarı önerilir. Güncellemeyi zorlamak ve anahtarınızı test etmek için \"Son güncelleme zamanı\" seçeneğine dokunun.</string>
+    <string name="omnijaws_api_links_note"><![CDATA[API anahtarları alın: <a href="https://pirate-weather.apiable.io/products/weather-data/plans">Pirate Weather</a> | <a href="https://openweathermap.org/price">OpenWeatherMap</a> | <a href="https://www.visualcrossing.com/">Visual Crossing</a>]]></string>
     <!-- Dashboard -->
     <string name="omnijaws_menu_title">Menü</string>
     <string name="omnijaws_update_title">Güncelle</string>
@@ -66,11 +66,11 @@
     <string name="omnijaws_forecast_card_hourly_title">Saatlik tahmin</string>
     <string name="omnijaws_forecast_card_title">Günlük hava durumu</string>
     <string name="omnijaws_forecast_today">Bugün</string>
-    <string name="omnijaws_forecast_yesterday">Yesterday</string>
-    <string name="omnijaws_forecast_tomorrow">Tomorrow</string>
+    <string name="omnijaws_forecast_yesterday">Dün</string>
+    <string name="omnijaws_forecast_tomorrow">Yarın</string>
     <!-- Multi-day forecast view toggle -->
-    <string name="omnijaws_forecast_view_line">Line</string>
-    <string name="omnijaws_forecast_view_list">List</string>
+    <string name="omnijaws_forecast_view_line">Çizgi</string>
+    <string name="omnijaws_forecast_view_list">Liste</string>
     <!-- Detail card titles -->
     <string name="omnijaws_detail_feels_like">gibi hissettiriyor</string>
     <string name="omnijaws_detail_uv_index">UV indeksi</string>
@@ -80,7 +80,7 @@
     <string name="omnijaws_detail_visibility">Görüş Mesafesi</string>
     <string name="omnijaws_detail_sunrise_sunset">Gün Doğumu &amp; Gün Batımı</string>
     <string name="omnijaws_detail_dew_point">Çiğ noktası</string>
-    <string name="omnijaws_detail_air_quality">Air quality</string>
+    <string name="omnijaws_detail_air_quality">Hava kalitesi</string>
     <!-- UV index levels -->
     <string name="omnijaws_uv_level_low">Düşük</string>
     <string name="omnijaws_uv_level_moderate">Orta</string>
@@ -91,15 +91,15 @@
     <string name="omnijaws_aqi_level_good">İyi</string>
     <string name="omnijaws_aqi_level_moderate">Orta</string>
     <!-- Air quality levels, US AQI -->
-    <string name="omnijaws_aqi_level_sensitive">Unhealthy for sensitive groups</string>
-    <string name="omnijaws_aqi_level_unhealthy">Unhealthy</string>
-    <string name="omnijaws_aqi_level_very_unhealthy">Very unhealthy</string>
-    <string name="omnijaws_aqi_level_hazardous">Hazardous</string>
+    <string name="omnijaws_aqi_level_sensitive">Hassas gruplar için sağlıksız</string>
+    <string name="omnijaws_aqi_level_unhealthy">Sağlıksız</string>
+    <string name="omnijaws_aqi_level_very_unhealthy">Çok sağlıksız</string>
+    <string name="omnijaws_aqi_level_hazardous">Tehlikeli</string>
     <!-- Air quality levels, India National AQI -->
-    <string name="omnijaws_aqi_level_satisfactory">Satisfactory</string>
+    <string name="omnijaws_aqi_level_satisfactory">Tatmin edici</string>
     <string name="omnijaws_aqi_level_poor">Kötü</string>
-    <string name="omnijaws_aqi_level_very_poor">Very poor</string>
-    <string name="omnijaws_aqi_level_severe">Severe</string>
+    <string name="omnijaws_aqi_level_very_poor">Çok kötü</string>
+    <string name="omnijaws_aqi_level_severe">Şiddetli</string>
     <!-- Particulate concentrations in micrograms per cubic metre. %1$d = value -->
     <string name="omnijaws_aqi_pm25_format">PM2.5 %1$d \u00b5g/m\u00b3</string>
     <string name="omnijaws_aqi_pm10_format">PM10 %1$d \u00b5g/m\u00b3</string>
@@ -136,8 +136,8 @@
     <!-- Widget -->
     <string name="omnijaws_weather_widget">Hava durumu aracı</string>
     <string name="omnijaws_weather_widget_desc">"Mevcut hava durumu ve çok günlük hava tahmini"</string>
-    <string name="omnijaws_weather_pebble_widget">Weather pebble</string>
-    <string name="omnijaws_weather_pebble_widget_desc">Current temperature and condition</string>
+    <string name="omnijaws_weather_pebble_widget">Hava durumu kapsülü</string>
+    <string name="omnijaws_weather_pebble_widget_desc">Mevcut sıcaklık ve durum</string>
     <string name="omnijaws_service_disabled">Servis kapalı</string>
     <string name="omnijaws_service_error_long">Hava verisi yüklenirken hata</string>
     <string name="omnijaws_service_error_location">Herhangi bir konum yok</string>
@@ -200,30 +200,30 @@
     <string name="omnijaws_weather_47">Yerel gök gürültülü sağanak yağışlar</string>
     <string name="omnijaws_weather_3200">Kullanılamıyor</string>
     <!-- HourlyForecastCard: label for the current hour column -->
-    <string name="omnijaws_hourly_now">Now</string>
-    <string name="omnijaws_hourly_tab_temperature">Temperature</string>
-    <string name="omnijaws_hourly_tab_precipitation">Precipitation</string>
+    <string name="omnijaws_hourly_now">Şimdi</string>
+    <string name="omnijaws_hourly_tab_temperature">Sıcaklık</string>
+    <string name="omnijaws_hourly_tab_precipitation">Yağış</string>
     <!-- DetailCards: visibility units -->
     <string name="omnijaws_unit_km">km</string>
-    <string name="omnijaws_unit_mi">mi</string>
+    <string name="omnijaws_unit_mi">mil</string>
     <!-- WeatherDashboardScreen: specific failure reasons -->
-    <string name="omnijaws_error_network">Could not reach the weather service</string>
-    <string name="omnijaws_error_location">Your location is not available</string>
-    <string name="omnijaws_error_disabled">The weather service is turned off</string>
-    <string name="omnijaws_error_location_services_off">Location is turned off</string>
-    <string name="omnijaws_error_location_services_off_summary">Turn on location to see the weather where you are, or pick a location manually</string>
-    <string name="omnijaws_error_location_permission">Location access is needed</string>
-    <string name="omnijaws_error_location_permission_summary">Allow location access to see the weather where you are, or pick a location manually</string>
-    <string name="omnijaws_action_open_location_settings">Open location settings</string>
-    <string name="omnijaws_action_grant_location_permission">Allow location access</string>
-    <string name="omnijaws_action_pick_location">Pick a location manually</string>
-    <string name="omnijaws_error_custom_location_missing">No location selected</string>
-    <string name="omnijaws_error_custom_location_missing_summary">Choose a location to see its weather, or turn off custom location in settings</string>
-    <string name="omnijaws_action_choose_location">Choose location</string>
-    <string name="omnijaws_error_api_key_missing">An API key is needed</string>
-    <string name="omnijaws_error_api_key_missing_summary">The selected weather provider needs an API key. Add one in Settings or choose another provider.</string>
-    <string name="omnijaws_error_api_key_invalid">The API key was rejected</string>
-    <string name="omnijaws_error_api_key_invalid_summary">Check the API key and its plan in Settings, or choose another provider.</string>
-    <string name="omnijaws_error_rate_limited">Too many weather requests</string>
-    <string name="omnijaws_error_rate_limited_summary">The weather provider is limiting requests. Try again later.</string>
+    <string name="omnijaws_error_network">Hava durumu hizmetine ulaşılamadı</string>
+    <string name="omnijaws_error_location">Konumunuz kullanılamıyor</string>
+    <string name="omnijaws_error_disabled">Hava durumu hizmeti kapalı</string>
+    <string name="omnijaws_error_location_services_off">Konum kapalı</string>
+    <string name="omnijaws_error_location_services_off_summary">Bulunduğunuz yerin hava durumunu görmek için konumu açın veya elle bir konum seçin</string>
+    <string name="omnijaws_error_location_permission">Konum erişimi gerekiyor</string>
+    <string name="omnijaws_error_location_permission_summary">Bulunduğunuz yerin hava durumunu görmek için konum erişimine izin verin veya elle bir konum seçin</string>
+    <string name="omnijaws_action_open_location_settings">Konum ayarlarını aç</string>
+    <string name="omnijaws_action_grant_location_permission">Konum erişimine izin ver</string>
+    <string name="omnijaws_action_pick_location">Elle bir konum seç</string>
+    <string name="omnijaws_error_custom_location_missing">Konum seçilmedi</string>
+    <string name="omnijaws_error_custom_location_missing_summary">Hava durumunu görmek için bir konum seçin veya ayarlardan özel konumu kapatın</string>
+    <string name="omnijaws_action_choose_location">Konum seç</string>
+    <string name="omnijaws_error_api_key_missing">API anahtarı gerekiyor</string>
+    <string name="omnijaws_error_api_key_missing_summary">Seçilen hava durumu sağlayıcısı bir API anahtarı gerektiriyor. Ayarlar bölümünden bir anahtar ekleyin veya başka bir sağlayıcı seçin.</string>
+    <string name="omnijaws_error_api_key_invalid">API anahtarı reddedildi</string>
+    <string name="omnijaws_error_api_key_invalid_summary">Ayarlar bölümünden API anahtarını ve planını kontrol edin veya başka bir sağlayıcı seçin.</string>
+    <string name="omnijaws_error_rate_limited">Çok fazla hava durumu isteği</string>
+    <string name="omnijaws_error_rate_limited_summary">Hava durumu sağlayıcısı istekleri sınırlıyor. Daha sonra tekrar deneyin.</string>
 </resources>
