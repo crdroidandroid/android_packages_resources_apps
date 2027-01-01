@@ -7,7 +7,7 @@
     <!-- Dolby Atmos -->
     <string name="dolby_title">Dolby Atmos</string>
     <string name="dolby_summary">Sürükleyici ses deneyimi yaşayın</string>
-    <string name="dolby_enable">Dolby Atmos\'u kullan</string>
+    <string name="dolby_enable">Dolby Atmos kullan</string>
     <string name="dolby_profile_title">Bir profil seçin</string>
     <string name="dolby_preset">Ekolayzer</string>
     <string name="dolby_low">Düşük</string>
@@ -53,8 +53,8 @@
     <string name="dolby_output_speaker">Hoparlör</string>
     <string name="dolby_output_headphones">Kulaklık</string>
     <string name="dolby_disabled_title">Dolby Atmos kapalı</string>
-    <string name="dolby_disabled_advanced_summary">Ses ayarını, ses düzeyi dengeleyiciyi ve uzamsal sesi özelleştirmek için Dolby Atmos\'u açın.</string>
-    <string name="dolby_enable_action">Dolby Atmos\'u aç</string>
+    <string name="dolby_disabled_advanced_summary">Ses ayarını, ses düzeyi dengeleyiciyi ve uzamsal sesi özelleştirmek için Dolby Atmos özelliğini açın.</string>
+    <string name="dolby_enable_action">Dolby Atmos özelliğini aç</string>
     <string name="dolby_surround_virtualizer">Surround sanallaştırıcı</string>
     <!-- Dolby profiles -->
     <string name="dolby_profile_dynamic">Dinamik</string>
@@ -179,10 +179,10 @@
     <string name="dolby_preset_import_failed">İçe aktarma başarısız</string>
     <!-- Notification Access -->
     <string name="dolby_notification_access_required">Bildirim Erişimi Gerekli</string>
-    <string name="dolby_notification_access_required_desc">Dolby Atmos\'un arka planda çalışmaya devam etmesi ve otomatik profil geçişine izin vermesi için bildirim erişimini etkinleştirin.</string>
+    <string name="dolby_notification_access_required_desc">Dolby Atmos hizmetinin arka planda çalışmaya devam etmesi ve otomatik profil geçişine izin vermesi için bildirim erişimini etkinleştirin.</string>
     <string name="dolby_enable_notification_access">Bildirim Erişimini Etkinleştir</string>
-    <string name="dolby_enable_notification_access_desc">Dolby Atmos\'un arka planda çalışmaya devam etmesi ve otomatik profil geçişine izin vermesi için bildirim erişimini etkinleştirin.</string>
-    <string name="dolby_notification_access_permission_details">Bu izin Dolby Atmos\'un şunları yapmasına olanak tanır:\n\n• Arka planda kesintisiz çalışma\n• Ses profillerini otomatik olarak değiştirme\n• Ön plandaki uygulamaları izleme\n\nBildirimleriniz okunmaz veya değiştirilmez.</string>
+    <string name="dolby_enable_notification_access_desc">Dolby Atmos hizmetinin arka planda çalışmaya devam etmesi ve otomatik profil geçişine izin vermesi için bildirim erişimini etkinleştirin.</string>
+    <string name="dolby_notification_access_permission_details">Bu izin Dolby Atmos için şunlara olanak tanır:\n\n• Arka planda kesintisiz çalışma\n• Ses profillerini otomatik olarak değiştirme\n• Ön plandaki uygulamaları izleme\n\nBildirimleriniz okunmaz veya değiştirilmez.</string>
     <string name="dolby_open_settings">Ayarları Aç</string>
     <!--import export -->
     <string name="dolby_import_export_presets">Ön Ayarları İçe/Dışa Aktar</string>
@@ -198,7 +198,7 @@
     <string name="dolby_export_all">Tümünü Dışa Aktar</string>
     <string name="dolby_import_export_subtitle">Özel EQ ön ayarlarını yedekleyin, paylaşın veya geri yükleyin</string>
     <string name="dolby_import_export_empty_title">Henüz özel ön ayar yok</string>
-    <string name="dolby_import_export_empty_desc">Burada yönetmek için Ekolayzer\'de bir EQ eğrisi kaydedin veya bir ön ayar dosyası içe aktarın.</string>
+    <string name="dolby_import_export_empty_desc">Burada yönetmek için Ekolayzer ekranında bir EQ eğrisi kaydedin veya bir ön ayar dosyası içe aktarın.</string>
     <!-- Dolby mid enhancer -->
     <string name="dolby_mid_enhancer">Orta frekans güçlendirici</string>
     <string name="dolby_mid_level">Orta frekans düzeyi</string>
