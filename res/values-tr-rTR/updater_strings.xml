@@ -24,7 +24,7 @@
     <string name="updater_download_mirror_auto">Kullanılabilir sunucuyu otomatik seç</string>
     <string name="updater_download_mirror_fastest">Test et ve en hızlı sunucuyu kullan</string>
     <string name="updater_download_mirror_choose">Kullanılabilir sunucuları göster</string>
-    <string name="updater_download_mirror_dialog_message">Otomatik seçim, SourceForge\'un bir sunucu seçmesine izin verir. Test etme seçeneği her indirmeden önce birkaç sunucuyu dener ve birkaç MB ek veri kullanarak en hızlısını seçer. Kullanılabilir sunucuları göster seçeneği, İndir\'e dokunduğunuzda sunucuları listeler.</string>
+    <string name="updater_download_mirror_dialog_message">Otomatik seçim, SourceForge tarafından bir sunucu seçilmesine izin verir. Test etme seçeneği her indirmeden önce birkaç sunucuyu dener ve birkaç MB ek veri kullanarak en hızlısını seçer. Kullanılabilir sunucuları göster seçeneği, İndir düğmesine dokunduğunuzda sunucuları listeler.</string>
     <string name="updater_download_mirror_list_title">Kullanılabilir sunucular</string>
     <string name="updater_download_mirror_loading">Sunucular yükleniyor…</string>
     <string name="updater_download_mirror_list_failed">Sunucular yüklenemedi. Otomatik seçimle indiriliyor.</string>
