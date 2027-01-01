@@ -192,5 +192,5 @@
     <!-- UDFPS animations -->
     <string name="themestore_udfps_animation_title">Ujjlenyomat animáció</string>
     <string name="themestore_udfps_animation_current">Aktuális ujjlenyomat animáció</string>
-    <string name="themestore_udfps_animation_footer">Az ujjlenyomat-animációk a kijelzőbe épített ujjlenyomat-olvasó körül jelennek meg, miközben az a lezárási képernyőn leolvassa az ujját. Töltsön le egy animációt az előnézet megtekintéséhez, majd koppintson az előnézetre a lejátszáshoz. Az animációk a crDroid tématárából származnak: telepítheti őket azonnal, vagy letöltheti későbbi telepítésre akár internetkapcsolat nélkül is. A már telepített animációkat hosszan megnyomva távolíthatja el.</string>
+    <string name="themestore_udfps_animation_footer">Az ujjlenyomat-animációk a kijelzőbe épített ujjlenyomat-érzékelő körül jelennek meg, miközben az olvassa az ujját a lezárt képernyőn. Koppintson egy letöltött vagy telepített animáció előnézetére a lejátszáshoz. Ezek a crDroid tématárából származnak: telepíthet egyet azonnal, vagy letöltheti, hogy később, internetkapcsolat nélkül telepítse. Érintse meg és tartsa lenyomva a telepített animációt az eltávolításához.</string>
 </resources>

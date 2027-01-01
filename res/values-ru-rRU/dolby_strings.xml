@@ -26,8 +26,8 @@
     <string name="dolby_bass_enhancer">Усиление басов</string>
     <string name="dolby_bass_level">Глубина басов</string>
     <string name="dolby_bass_curve">Характер басов</string>
-    <string name="dolby_bass_curve_balanced">Сбалансированный</string>
-    <string name="dolby_bass_curve_sub_boost">Усиление саббаса</string>
+    <string name="dolby_bass_curve_balanced">Баланс</string>
+    <string name="dolby_bass_curve_sub_boost">Саббас</string>
     <string name="dolby_bass_curve_punch">Удар</string>
     <string name="dolby_treble_enhancer">Чёткость высоких частот</string>
     <string name="dolby_treble_level">Яркость звучания</string>
@@ -50,6 +50,12 @@
     <string name="dolby_notification_listener_label">Служба Dolby Atmos</string>
     <string name="dolby_loading">Загрузка…</string>
     <string name="dolby_read_only">Только чтение</string>
+    <string name="dolby_output_speaker">Динамик</string>
+    <string name="dolby_output_headphones">Наушники</string>
+    <string name="dolby_disabled_title">Dolby Atmos выключен</string>
+    <string name="dolby_disabled_advanced_summary">Включите Dolby Atmos, чтобы настроить настройку звука, уровень громкости и пространственный звук.</string>
+    <string name="dolby_enable_action">Включить Dolby Atmos</string>
+    <string name="dolby_surround_virtualizer">Виртуальный объём</string>
     <!-- Dolby profiles -->
     <string name="dolby_profile_dynamic">Динамика</string>
     <string name="dolby_profile_dynamic_summary">Автоматически подстраивается под ваш звук</string>
@@ -121,6 +127,10 @@
     <string name="dolby_band_tuner_decrement">−0.1 дБ</string>
     <string name="dolby_band_tuner_reset">0 дБ</string>
     <string name="dolby_band_tuner_increment">+0.1 дБ</string>
+    <string name="dolby_eq_drag_hint">Перетаскивайте узлы для настройки усиления (±15 дБ)</string>
+    <string name="dolby_eq_readonly_hint">Переключите режим диапазона или выберите для редактирования совместимый шаблон</string>
+    <string name="dolby_eq_switch_to_mode">Переключиться на %1$s</string>
+    <string name="dolby_eq_bands_count">%1$d полос</string>
     <!-- Dolby intelligent EQ -->
     <string name="dolby_ieq">Умный эквалайзер</string>
     <string name="dolby_balanced">Сбалансированный</string>
@@ -138,7 +148,7 @@
     <string name="dolby_app_profiles_loading">Загрузка…</string>
     <string name="dolby_app_profiles_clear_all">Очистить профили приложений</string>
     <string name="dolby_app_profiles_clear_all_message">Это приведет к удалению всех настроек профилей для приложений. Приложения будут использовать профиль по умолчанию.</string>
-    <string name="dolby_app_profiles_manage">Управление профилями приложений</string>
+    <string name="dolby_app_profiles_manage">Профили приложений</string>
     <string name="dolby_app_profiles_default">По умолчанию</string>
     <string name="dolby_app_profiles_assigned">Назначен: %1$s</string>
     <string name="dolby_app_profiles_headphone_only">Только наушники/BT</string>
@@ -151,6 +161,9 @@
     <string name="dolby_app_profiles_change">Изменить</string>
     <string name="dolby_app_profiles_auto_switch">Автопереключение</string>
     <string name="dolby_app_profiles_show_toasts">Уведомления</string>
+    <string name="dolby_app_profiles_filter_all">Все (%1$d)</string>
+    <string name="dolby_app_profiles_filter_assigned">Назначено (%1$d)</string>
+    <string name="dolby_app_profiles_subtitle">Автонастройка аудиопрофиля для каждого приложения</string>
     <!-- Preset Import/Export -->
     <string name="dolby_preset_import_export">Импорт/Экспорт шаблонов</string>
     <string name="dolby_preset_export_single">Экспортировать</string>
@@ -183,6 +196,9 @@
     <string name="dolby_batch_export">Пакетный экспорт</string>
     <string name="dolby_batch_export_description">Экспортировать все ваши шаблоны (%1$s) в один файл?</string>
     <string name="dolby_export_all">Экспортировать всё</string>
+    <string name="dolby_import_export_subtitle">Резервное копирование, обмен или восстановление своих шаблонов эквалайзера</string>
+    <string name="dolby_import_export_empty_title">Пользовательских шаблонов пока нет</string>
+    <string name="dolby_import_export_empty_desc">Сохраните кривую эквалайзера в разделе «Эквалайзер» или импортируйте файл шаблона, чтобы управлять ею здесь.</string>
     <!-- Dolby mid enhancer -->
     <string name="dolby_mid_enhancer">Усиление средних частот</string>
     <string name="dolby_mid_level">Уровень средних частот</string>
@@ -204,4 +220,6 @@
     <string name="dolby_autoeq_clear">Очистить поиск</string>
     <string name="dolby_autoeq_active">Активный профиль</string>
     <string name="dolby_autoeq_selected">Выбранный профиль</string>
+    <string name="dolby_autoeq_no_results">Подходящие профили наушников не найдены</string>
+    <string name="dolby_autoeq_results_count">%1$d профилей</string>
 </resources>

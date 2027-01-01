@@ -33,7 +33,7 @@
     <string name="generic_pause">一時停止</string>
     <string name="generic_resume">再開</string>
     <string name="generic_stop">停止</string>
-    <string name="generic_close">Close</string>
+    <string name="generic_close">閉じる</string>
     <string name="generic_default">デフォルト</string>
     <string name="generic_selected">選択中</string>
     <string name="generic_custom">カスタム</string>

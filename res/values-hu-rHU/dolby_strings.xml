@@ -50,6 +50,12 @@
     <string name="dolby_notification_listener_label">Dolby Atmos szolgáltatás</string>
     <string name="dolby_loading">Betöltés...</string>
     <string name="dolby_read_only">Csak olvasható</string>
+    <string name="dolby_output_speaker">Hangszóró</string>
+    <string name="dolby_output_headphones">Fejhallgató</string>
+    <string name="dolby_disabled_title">A Dolby Atmos ki van kapcsolva</string>
+    <string name="dolby_disabled_advanced_summary">Kapcsolja be a Dolby Atmos funkciót a hangzásbeállítások, a hangerőszintező és a térhatású hangzás testreszabásához.</string>
+    <string name="dolby_enable_action">Kapcsolja be a Dolby Atmos-t</string>
+    <string name="dolby_surround_virtualizer">Virtuális térhatás-képző</string>
     <!-- Dolby profiles -->
     <string name="dolby_profile_dynamic">Dinamikus</string>
     <string name="dolby_profile_dynamic_summary">Automatikusan alkalmazkodik a hanganyaghoz</string>
@@ -121,6 +127,10 @@
     <string name="dolby_band_tuner_decrement">−0.1 dB</string>
     <string name="dolby_band_tuner_reset">0 dB</string>
     <string name="dolby_band_tuner_increment">+0.1 dB</string>
+    <string name="dolby_eq_drag_hint">Húzza a csomópontokat az erősítés (±15 dB) alakításához</string>
+    <string name="dolby_eq_readonly_hint">Váltson sávmódot, vagy válasszon ki egy kompatibilis előbeállítást a szerkesztéshez</string>
+    <string name="dolby_eq_switch_to_mode">Váltás erre: %1$s</string>
+    <string name="dolby_eq_bands_count">%1$d sávok</string>
     <!-- Dolby intelligent EQ -->
     <string name="dolby_ieq">Intelligens hangszínszabályozó</string>
     <string name="dolby_balanced">Kiegyensúlyozott</string>
@@ -151,6 +161,9 @@
     <string name="dolby_app_profiles_change">Módosítás</string>
     <string name="dolby_app_profiles_auto_switch">Profilok automatikus váltása</string>
     <string name="dolby_app_profiles_show_toasts">Értesítések megjelenítése</string>
+    <string name="dolby_app_profiles_filter_all">Összes (%1$d)</string>
+    <string name="dolby_app_profiles_filter_assigned">Hozzárendelve (%1$d)</string>
+    <string name="dolby_app_profiles_subtitle">Hangprofilok automatikus testreszabása az egyes alkalmazásokhoz</string>
     <!-- Preset Import/Export -->
     <string name="dolby_preset_import_export">Előbeállítások importálása/exportálása</string>
     <string name="dolby_preset_export_single">Előbeállítás exportálása</string>
@@ -183,6 +196,9 @@
     <string name="dolby_batch_export">Kötegelt exportálás</string>
     <string name="dolby_batch_export_description">Exportálja az összes %1$s egyéni előbeállítást egyetlen fájlba?</string>
     <string name="dolby_export_all">Összes exportálása</string>
+    <string name="dolby_import_export_subtitle">Egyéni EQ-beállítások biztonsági mentése, megosztása vagy visszaállítása</string>
+    <string name="dolby_import_export_empty_title">Még nincsenek egyéni előbeállítások</string>
+    <string name="dolby_import_export_empty_desc">Mentsen el egy EQ-görbét az hangszínszabályzóban, vagy importáljon egy előre beállított fájlt az itt történő kezeléshez.</string>
     <!-- Dolby mid enhancer -->
     <string name="dolby_mid_enhancer">Középtartomány-kiemelő</string>
     <string name="dolby_mid_level">Középhangok szintje</string>
@@ -204,4 +220,6 @@
     <string name="dolby_autoeq_clear">Keresés törlése</string>
     <string name="dolby_autoeq_active">Aktív profil</string>
     <string name="dolby_autoeq_selected">Kiválasztott profil</string>
+    <string name="dolby_autoeq_no_results">Nem található megfelelő fejhallgató-profil</string>
+    <string name="dolby_autoeq_results_count">%1$d profilok</string>
 </resources>

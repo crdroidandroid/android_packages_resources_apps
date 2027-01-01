@@ -196,5 +196,5 @@
     <!-- UDFPS animations -->
     <string name="themestore_udfps_animation_title">Animacja odcisku palca</string>
     <string name="themestore_udfps_animation_current">Bieżąca animacja odcisku palca</string>
-    <string name="themestore_udfps_animation_footer">Animacje odcisku palca wyświetlają się wokół wbudowanego w wyświetlacz czujnika linii papilarnych podczas skanowania palca na ekranie blokady. Pobierz animację, aby wyświetlić jej podgląd, a następnie dotknij podglądu, aby ją odtworzyć. Pochodzą one z repozytorium motywów crDroid: zainstaluj animację od razu lub pobierz ją, aby zainstalować później bez połączenia z internetem. Aby usunąć zainstalowaną animację, dotknij ją i przytrzymaj.</string>
+    <string name="themestore_udfps_animation_footer">Animacje związane z czytnikiem linii papilarnych wyświetlają się wokół wbudowanego w wyświetlacz czujnika linii papilarnych podczas skanowania palca na ekranie blokady. Aby odtworzyć animację, dotknij jej podglądu po pobraniu lub zainstalowaniu. Pochodzą one z repozytorium motywów crDroid: zainstaluj animację od razu lub pobierz ją, aby zainstalować później bez połączenia z internetem. Aby usunąć zainstalowaną animację, dotknij jej i przytrzymaj.</string>
 </resources>
